@@ -1,0 +1,223 @@
+[gd_scene load_steps=17 format=3 uid="uid://dvoih3t8mfggj"]
+
+[ext_resource type="Script" uid="uid://b3no5ujusalos" path="res://assets/effects/Light effect boat/light_burst.gd" id="1_c78gj"]
+[ext_resource type="Texture2D" uid="uid://ctba4qsaxlyax" path="res://assets/packs/pack22/630.png" id="2_c78gj"]
+[ext_resource type="Texture2D" uid="uid://btohpddc2jcvb" path="res://assets/packs/pack21/atlas_17.4/688.png" id="3_b4ii1"]
+[ext_resource type="Texture2D" uid="uid://bn1bjkftqb0dh" path="res://assets/packs/pack21/atlas_17.4/692.png" id="4_g754g"]
+[ext_resource type="Texture2D" uid="uid://bkac6p1edo2s0" path="res://assets/packs/pack21/atlas_17.4/694.png" id="5_kks1a"]
+[ext_resource type="Texture2D" uid="uid://dpyyl6w5e0mmf" path="res://assets/packs/pack2/output/atlas_1.2/7.png" id="6_nd1q5"]
+[ext_resource type="Texture2D" uid="uid://rafuet643qr5" path="res://assets/packs/pack2/output/atlas_1.2/8.png" id="7_wjt77"]
+[ext_resource type="Texture2D" uid="uid://bi5ich0vc0nd0" path="res://assets/packs/pack2/output/atlas_1.2/9.png" id="8_0waco"]
+[ext_resource type="Texture2D" uid="uid://ck8omchr8opsq" path="res://assets/packs/pack2/output/atlas_1.2/10.png" id="9_7ddtu"]
+[ext_resource type="Texture2D" uid="uid://3k3lqgh665nb" path="res://assets/packs/pack22/631.png" id="11_kks1a"]
+[ext_resource type="Texture2D" uid="uid://dn86j7fcer8hk" path="res://assets/packs/pack22/632.png" id="12_nd1q5"]
+[ext_resource type="Texture2D" uid="uid://40q5uorvkws2" path="res://assets/packs/pack22/633.png" id="13_wjt77"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s8htb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_b4ii1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_g754g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_kks1a")
+}],
+"loop": true,
+"name": &"fire_animation",
+"speed": 3.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_de25k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_nd1q5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wjt77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0waco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7ddtu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0waco"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_c78gj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kks1a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_nd1q5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wjt77")
+}],
+"loop": true,
+"name": &"fire_animation",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7ddtu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_nd1q5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wjt77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0waco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7ddtu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="LightBurst" type="Node2D"]
+script = ExtResource("1_c78gj")
+
+[node name="light_center" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(747, 411)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_center"]
+self_modulate = Color(2.1074393, 2.1074393, 0.46767488, 0.23137255)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="light_down" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(747, 496)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_down"]
+self_modulate = Color(2.107, 2.107, 0.468, 0.231)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="light_left" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(1160, 587)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_left"]
+self_modulate = Color(2.107, 2.107, 0.468, 0.231)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="light_right" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(1161, 665)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_right"]
+self_modulate = Color(2.107, 2.107, 0.468, 0.231)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="light_center2" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(749, 321)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_center2"]
+self_modulate = Color(2.1074393, 2.1074393, 0.46767488, 0.23137255)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="light_center3" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(748, 228)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_center3"]
+self_modulate = Color(2.1074393, 2.1074393, 0.46767488, 0.23137255)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="light_center4" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(748, 91)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_center4"]
+self_modulate = Color(2.1074393, 2.1074393, 0.46767488, 0.23137255)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="light_center5" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(752, 917)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_center5"]
+self_modulate = Color(2.1074393, 2.1074393, 0.46767488, 0.23137255)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="light_center6" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(752, 831)
+sprite_frames = SubResource("SpriteFrames_s8htb")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="light_center6"]
+self_modulate = Color(2.1074393, 2.1074393, 0.46767488, 0.23137255)
+z_index = 5
+sprite_frames = SubResource("SpriteFrames_de25k")
+autoplay = "default"
+
+[node name="fire_center" type="AnimatedSprite2D" parent="."]
+z_index = 5
+position = Vector2(748, 495)
+sprite_frames = SubResource("SpriteFrames_0waco")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="fire_center"]
+self_modulate = Color(2.1074393, 0.8052734, 0.46767488, 0.23137255)
+sprite_frames = SubResource("SpriteFrames_7ddtu")
+autoplay = "default"

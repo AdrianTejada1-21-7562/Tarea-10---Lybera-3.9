@@ -1,0 +1,1697 @@
+<?xml version="1.0" encoding="utf-8"?><xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file datatype="plaintext" original="extremeclienttexts" product-version="1710" source-language="en" target-language="ms">
+    <header/>
+    <body><trans-unit approved="yes" id="id_about" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">About TibiaME</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Mengenai TibiaME</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_accept" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Accept</source>        
+        <note from="developer" xml:lang="en">This is displayed in premium dialogs, to accept something</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Terima</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_add_character" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Add</source>
+        <note from="developer" xml:lang="en">This is in the 'Continue' menu, when adding a new character</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tambah</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_add_character_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Add Character</source>
+        <note from="developer" xml:lang="en">This is the header of the adding character dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tambah watak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_armor" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Armour</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game main menu, to display the body view</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Perisai</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_back" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Back</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the back button</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Kembali</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_backpack" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Backpack</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to display the backpack view</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Beg galas</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_cancel" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Cancel</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the cancel button</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Batal</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_chat_with" maxwidth="8" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">With</source>
+        <note from="developer" xml:lang="en">This is displayed in the private chat console and states the addressee.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Dengan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_cipsoft_message" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">CipSoft message</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, if a message is waiting for the player, to display the message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Mesej CipSoft</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connect_to_game_server" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connecting to game server</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menyambung ke pelayan permainan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connect_to_login_server" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connecting to login server</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menyambung ke pelayan log masuk</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_game_server_established" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to game server established</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sambungan ke pelayan permainan dibuat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_game_server_failed" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to game server failed!</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sambungan ke pelayan permainan gagal!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_game_server_lost" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to game server lost!</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sambungan ke pelayan permainan hilang!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_login_server_established" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to login server established</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sambungan ke pelayan log masuk dibuat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_login_server_failed" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to login server failed!</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sambungan ke pelayan log masuk gagal!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_login_server_lost" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to login server lost!</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sambungan ke pelayan log masuk hilang!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_continue_game" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Continue Game</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Teruskan Permainan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_copyright_cipsoft" maxwidth="40" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Copyright© 2009-2024 CipSoft GmbH</source>
+        <note from="developer" xml:lang="en">This is displayed in about menu</note>
+        <target state="translated" xml:lang="ms" xml:space="preserve">Copyright© 2009-2024 CipSoft GmbH</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_custom_login_server" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Custom login server</source>
+        <note from="developer" xml:lang="en">only for developers</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Custom login server</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_decline" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Decline</source>
+        <note from="developer" xml:lang="en">This is displayed in premium dialogs, to decline something</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menolak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_drop" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Drop</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, the 'Drop' command</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Jatuh</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_email_support" maxwidth="40" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Email: support@tibiame.com</source>
+        <note from="developer" xml:lang="en">This is displayed in about menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Email: support@tibiame.com</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_enter_password" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Enter password</source>
+        <note from="developer" xml:lang="en">This is displayed in new game and password menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Masukkan kata laluan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_exit" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Exit</source>
+        <note from="developer" xml:lang="en">This is displayed in main menu and in in-game main menu, to exit the game</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Keluar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_reset_go" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Reset Now</source>
+        <note from="developer" xml:lang="en">This is in the 'Settings' menu, to start game reset </note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Set semula sekarang</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_info" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Info</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the info menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Maklumat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_ingame_menu" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Menu</source>
+        <note from="developer" xml:lang="en">This is the header of the ingame menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menu</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_1" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Dark forces threaten the peaceful people of Aurea, a little island located near the rim of the Tibian Ocean. King Ayion, the island's ruler, has called together all the heroes of Tibia to aid him and his people in their struggle.</source>
+        <note from="developer" xml:lang="en">This is the first part of the intro text, translate in a slight storytelling style</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Kuasa jahat mengancam keamanan penduduk Aurea, sebuah pulau kecil yang terletak berdekatan Laut Tibian. Raja Ayion, pemerintah pulau ini, telah memanggil semua pahlawan Tibia untuk membantunya serta rakyatnya di dalam usaha mereka.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_2" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Having recently completed your adventurer training, you jumped at the opportunity to earn your spurs.</source>
+        <note from="developer" xml:lang="en">This is the second a part of the intro text, translate in a slight storytelling style</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Baru-baru kamu telah melengkapkan latihan pengembaraan, kamu mendapat peluang untuk mendapat dorongan.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_3" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ready for action and with the promised money and honour before your eyes, you took the next ship to Aurea.</source>
+        <note from="developer" xml:lang="en">This is the third part of the intro text, translate in a slight storytelling style</note>  
+        <target xml:lang="ms" xml:space="preserve" state="final">Bersedia untuk beraksi dan dengan wang yang dijanjikan dan juga penghormatan di hadapan mata, kamu menaiki kapal seterusnya ke Aurea.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_4" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">But then a severe storm gathered and destroyed your ship, leaving the crew shipwrecked.</source>
+        <note from="developer" xml:lang="en">This is the fourth part of the intro text, translate in a slight storytelling style</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tetapi kemudiannya satu ribut yang teruk telah memusnahkan kapal kamu, meninggalkan anak kapal di dalam kesusahan.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_5" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">With your last breath, you have reached the shore of an unknown island...</source>
+        <note from="developer" xml:lang="en">This is the last part of the intro text, translate in a slight storytelling style</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Dengan tenaga yang ada, kamu tiba di pesisir pantai sebuah pulau yang tidak diketahui...</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Language</source>
+        <note from="developer" xml:lang="en">This is in the 'Settings' menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Bahasa</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_lefthanded_mode" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Left-handed mode</source>
+        <note from="developer" xml:lang="en">This is in the 'Settings' menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Mod tangan kiri</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_image_source_cache" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Advanced Caching</source>
+        <note from="developer" xml:lang="en">This is in the 'Settings' menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Cache tingkat lanjut</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_load_packs" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Loading game data</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Memuat data permainan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_login" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Login</source>
+        <note from="developer" xml:lang="en">This is the header of the login status dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Log masuk</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_login_server" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Login Server</source>
+        <note from="developer" xml:lang="en">only for developers</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Login server</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_logout" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Logout</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game main menu, to logout from game</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Log keluar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_look" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Look</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, the 'Look' command</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Lihat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_minimap" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Map</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to display the automap</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Peta</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_motd_received" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Message of the day received</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Mesej untuk hari ini diterima</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_name" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Name</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Nama</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_new_game" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">New Game</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Permainan baru</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_new_game_vocation" maxwidth="21" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Choose your character</source>
+        <note from="developer" xml:lang="en">This is header of the new game vocation menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Pilih watak kamu</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_news" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">News</source>
+        <note from="developer" xml:lang="en">This is displayed as headline for the Message of the day</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Berita</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_next" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Next</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the next button</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Seterusnya</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the no button</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tidak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_ok" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ok</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the ok button</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ok</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_on_world_worldnr_u" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">on world %u</source>
+        <note from="developer" xml:lang="en">This is displayed in the quick login menu to indicate on which world the player lives. The name is always at the start.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">pada dunia %u</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_options" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Settings</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tetapan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_packcount_d_updates_found" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%d updates found</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">%u kemas kini ditemui</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_password" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Password</source>
+        <note from="developer" xml:lang="en">This is header of the password dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Kata laluan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_please_wait" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please wait...</source>
+        <note from="developer" xml:lang="en">This is displayed when the game has lag</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sila tunggu...</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Premium &amp; Platinum</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the premium menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Premium &amp; Platinum</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_premium_daysleft_daysleft_d" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Day(s) left: %d</source>
+        <note from="developer" xml:lang="en">This is the second part of the premium status, if you have premium time you get the numer of days left</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Hari tinggal: %d</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_abotype_automatic" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Auto extended</source>
+        <note from="developer" xml:lang="en">This is the second part of the premium status, if you have a recurring order (automatically renewal of premium time) you get this</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Auto lanjutan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_abotype_manual" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Manually extended</source>
+        <note from="developer" xml:lang="en">This is the first part of the premium status, states that you have manual premium, use the translation of 'premium' from the glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Lanjutan manual</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_premium_abotype_unlimited" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Unlimited Premium</source>
+        <note from="developer" xml:lang="en">This is the second part of the premium status, if you have a unlimited premium</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Premium tanpa had</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_premium_country" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Set Country</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to change or set your country</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tetapkan negara</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_info" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">About</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to display the premium info</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Mengenai</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_menu" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Premium Menu</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to premium menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menu premium</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_status" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Premium Status</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to change to premium staus</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Status premium</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_subscribe" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Subscribe</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to subscribe to the game, use subscribe from the glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Melanggan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_unsubscribe" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Unsubscribe</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to subscribe to the game, use unsubscribe from the glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tidak melanggan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_preparing_download" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Preparing download</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menyediakan muat turun</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_private_chat" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Private Chat</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the private chat</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Perbualan peribadi</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_quick_login" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Quick Login</source>
+        <note from="developer" xml:lang="en">This is the header of the quick login menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Log masuk pantas</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_really_delete_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please Confirm</source>
+        <note from="developer" xml:lang="en">This is the header of the delete confirmation dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sila sahkan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_really_delete_text" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Are you sure you want to delete all game data and your settings on your device?</source>
+        <note from="developer" xml:lang="en">This is the text of the delete confirmation dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Adakah anda pasti anda mahu memadam semua data permainan dan tetapan pada peranti anda?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_really_delete_character_entry_text" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Remove this character from the local list? All data is stored online. Character will not be deleted!</source>
+        <note from="developer" xml:lang="en">This is in the 'Continue' menu, when removing a character from the list</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Singkirkan watak ini dari senarai tempatan? Data disimpan atas talian. Watak tidak akan dipadam!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_password" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Repeat Password</source>
+        <note from="developer" xml:lang="en">This is displayed in the new game menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ulang kata laluan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_reset" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Reset</source>
+        <note from="developer" xml:lang="en">This is displayed in the settings dialog, to reset the game</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menetap semula</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_restart" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Restart</source>
+        <note from="developer" xml:lang="en">This is displayed in the death dialog, to restart the game</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Mula semula</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_save" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Save</source>
+        <note from="developer" xml:lang="en">This is displayed in the settings dialog, to save the changes</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Simpan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_fps" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Show Fps</source>
+        <note from="developer" xml:lang="en">Only for developers</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Show fps</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sure_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please Confirm</source>
+        <note from="developer" xml:lang="en">This is the header of all confirmation dialogs</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sila sahkan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sure_save_and_logout_text" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Save game and logout?</source>
+        <note from="developer" xml:lang="en">This is the text of the save and logout confirmation dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Simpan permainan dan log keluar?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_take" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Take</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, the 'Take' command</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ambil</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_touch_to_continue" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Touch to continue</source>
+        <note from="developer" xml:lang="en">This is displayed in the presents and splash screen</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sentuh untuk meneruskan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_downloading_game_data_counter_d_of_maxcounter_d" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Downloading game data %d of %d</source>
+        <note from="developer" xml:lang="en">This is displayed while downloading packs. first %d is the current game data pack, second %d ist total amount of game data packs. Do not change order.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Memuat turun data permainan %d daripada %d</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_use" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Use</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, the 'Use' command</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Guna</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_use_walklock" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Use Walklock</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Gunakan kunci jalan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_value" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Value</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Nilai</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_warrior_female" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Female warrior</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pahlawan perempuan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_warrior_male" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Male warrior</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pahlawan lelaki</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_website" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Web: www.tibiame.com</source>
+        <note from="developer" xml:lang="en">This is in the about menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Web: www.tibiame.com</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_wizard_female" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Female wizard</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ahli magis perempuan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_wizard_male" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Male wizard</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ahli magis lelaki</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Dunia</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_chat" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Talk</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the chat</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Bual</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_message_received" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Received location of game server</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Terima lokasi pelayan permainan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_yes" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Yes</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the yes button</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ya</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_you_died" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You are dead!</source>
+        <note from="developer" xml:lang="en">This is displayed when the player dies</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Nahas kamu!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_name_empty" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please enter name!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sila masukkan nama!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_empty" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please enter world number!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sila masukkan nombor dunia!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_password_empty" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please enter password!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sila masukkan kata laluan!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_password_not_equal" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Passwords do not match!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when the two passwords are not equal</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Kata laluan tidak sepadan!</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_character_already_exist" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Character already exists!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when the new character already exist</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Watak telah wujud!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_invalid_world" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Invalid world number!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when world is invalid</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Nombor dunia tidak sah!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_countrycode_s" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Language: %s</source>
+        <note from="developer" xml:lang="en">This is in the about menu. $s is the chosen language.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Bahasa: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_previous" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Previous</source>
+		<note from="developer" xml:lang="en">This is used in all menu as the previous button</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sebelum</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_savepassword" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Save password:</source>
+        <note from="developer" xml:lang="en">This is in the password menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Simpan kata laluan:</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_savepassword_quicklogin" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Quicklogin only</source>
+        <note from="developer" xml:lang="en">This is in the password menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Logmasukpantas saja</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_autologout" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Automatic Logout</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Log keluar automatik</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_energysave" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Energy Saving</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Penjimatan tenaga</target>
+</trans-unit>
+
+
+
+<trans-unit approved="yes" id="id_value_on" maxwidth="10" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">On</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, a switch turned on</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Hidup</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_value_off" maxwidth="10" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Off</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, a switch turned off</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Mati</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_start_game" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Play Now!</source>
+        <note from="developer" xml:lang="en">This is in the 'New game'/'Continue Game', when starting the game</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Bermain sekarang!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_slot_contains_no_item" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Slot contains no item!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when accessing an empty item slot in backpack, body or depot</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Slot tidak mengandungi item!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_slot_is_occupied" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Slot not empty!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when accessing an empty item slot in backpack, body or depot</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Slot tidak kosong!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no_free_backpack_position_found" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Backpack is full!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when trying to take or retrieve an item while the backpack is full</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Beg galas penuh!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no_free_depot_position_found" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Depot is full!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when trying to store an item while the depot is full</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Depot penuh!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_npc_farewell" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Farewell!</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game npc talk menu, say 'Farewell' to the NPC in a slight fantasy style</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Selamat tinggal!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_low_memory_warning" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Low memory!</source>
+        <note from="developer" xml:lang="en">This is displayed, when the memory of the device is low</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Memori rendah!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_use_walklock_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">If turned on, your character will automatically walk in the given direction.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Jika dihidupkan, watak anda akan secara automatik berjalan dalam arah yang diberikan.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_lefthanded_mode_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Change the user interface into left-handed mode.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menukar antara muka pengguna kepada mod tangan kiri.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_image_source_cache_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">If turned on, playing the game uses more of your device's memory, but the overall performance improves.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Jika dihidupkan, bermain game akan menggunakan lebih banyak memori perangkat Anda, tetapi kinerja secara keseluruhan meningkat.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_autologout_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">If turned on, you will be logged out automatically after one minute of inactivity in the game.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Jika dihidupkan, anda akan log keluar secara automatik selepas satu minit tidak aktif di dalam permainan.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_energysave_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">If turned on, TibiaME will use the energy saving settings of your device.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Jika dihidupkan, TibiaME akan menggunakan tetapan penjimatan tenaga peranti anda.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_fps_help" maxwidth="150" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Show fps and memory consumption</source>
+        <note from="developer" xml:lang="en">Only for developer</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Show fps and memory consumption</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_help" maxwidth="150" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Sets the language of TibiaME</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Sets the language of TibiaME</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_login_server_help" maxwidth="150" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Sets specific login server</source>
+        <note from="developer" xml:lang="en">Only for developer</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Sets specific login server</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_custom_login_server_help" maxwidth="150" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Sets custom login server address</source>
+        <note from="developer" xml:lang="en">Only for developer</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Sets custom login server address</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_reset_help" maxwidth="150" size-unit="char" translate="false">
+        <source xml:lang="en" xml:space="preserve">Reset your application to default in case you encounter a problem. All your game data and settings will be deleted.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="needs-translation">Menetap semula aplikasi anda kepada lalai sekiranya anda mengalami masalah. Semua data permainan anda dan juga tetapan akan dipadam.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sms_send_failed" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">SMS could not be sent!</source>
+        <note from="developer" xml:lang="en">This is the sms sending failed message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">SMS tidak dapat dihantar!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sms_send_success" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">SMS has been sent.</source>
+        <note from="developer" xml:lang="en">This is the sms sending successful message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">SMS telah dihantar.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_playername_s_lives_on_world_worldnr_u" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%s lives on world %u</source>
+        <note from="developer" xml:lang="en">This is part of the following sentence: [$s=Name] lives on world [%d=Worldnumber]. Do not change order.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">%s tinggal di dunia %u</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_random_name_proposals" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Random name proposals</source>
+        <note from="developer" xml:lang="en">This is displayed in the name proposals menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Cadangan nama rawak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_name_proposals" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Name Proposals</source>
+        <note from="developer" xml:lang="en">This is the header of the name propsals menu</note>
+        <note from="developer" xml:lang="en"/>
+        <target xml:lang="ms" xml:space="preserve" state="final">Cadangan nama</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_name_not_available" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Name not available!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Nama tidak tersedia!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_random" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Random</source>
+        <note from="developer" xml:lang="en">This is displayed in the new game menu, to get random name proposals</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Rawak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_choose_world_first" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please choose world first!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sila pilih dunia dahulu!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error_report_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Select how TibiaME sends error reports to CipSoft. Choose between always, never or ask.</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pilih bagaimana TibiaME menghantar laporan ralat kepada CipSoft. Pilih di antara selalu, tidak pernah atau tanya.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error_report" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Send error reports</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Hantar laporan ralat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_setting_never" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Never</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, how to send error messages as well as in the password dialog on whether or not to save the password</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tidak pernah</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_setting_always" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Always</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, how to send error messages as well as in the password dialog on whether or not to save the password</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Selalu</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_setting_ask" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ask</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, how to send error messages</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tanya</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error_report_header" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Send error report?</source>
+        <note from="developer" xml:lang="en">This is the header of the error report confirmation dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Hantar laporan ralat?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error_report_text" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">An error occurred during the last session. Do you want to send an error report to CipSoft?</source>
+        <note from="developer" xml:lang="en">This is the text of the error report confirmation dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ralat berlaku semasa sesi terakhir. Anda mahu menghantar laporan ralat kepada CipSoft?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_character_s_on_world_worldnr_d" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Entering game with character %s on world %d.</source>
+        <note from="developer" xml:lang="en">This is in the login dialog, %s is the charactername, %d is the worldnumber. Do not change order.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Masukkan permainan dengan watak %s pada dunia %d.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_could_not_write_data" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Cannot write game data. Please check if there is enough space left on your device.</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tidak dapat menulis data permainan. Sila periksa jika ruang mencukupi pada peranti anda.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_no" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No</source>
+        <note from="developer" xml:lang="en">This is displayed in premium status menu, to display the premium status</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tidak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_yes" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Yes</source>
+        <note from="developer" xml:lang="en">This is displayed in premium status menu, to display the premium status</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ya</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_value_s" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Premium: %s</source>
+        <note from="developer" xml:lang="en">This is displayed in premium status menu, to display the premium type</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Premium %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_playerinfo" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Player Info</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to display the player info dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Maklumat pemain</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_guild_chat" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Guild Chat</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the guild chat</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Bual persatuan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_depot_store" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Store</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game depot action menu, the 'Store' command</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Simpan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_depot_retrieve" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Retrieve</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game depot action menu, the 'Retrieve' command</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ambil semula</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_press_key_to_continue" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Press key to continue</source>
+        <note from="developer" xml:lang="en">This is displayed in the presents and splash screen</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tekan kekunci untuk meneruskan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_chat_select" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Private Chat</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the chat</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Bual Peribadi</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_enter_name" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Enter Name</source>
+        <note from="developer" xml:lang="en">This is in the private chat dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Masukkan nama</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_enter_message" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Enter Message</source>
+        <note from="developer" xml:lang="en">This is in the chat dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Masukkan mesej</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_game_server_preloading" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Preparing game data</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Menyediakan data permainan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_version_major_d_minor_d_text_s" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Version: %d.%02d%s</source>
+        <note from="developer" xml:lang="en">This is in the about menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Version: %d.%02d%s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_target_reached" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You have reached your destination.</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Anda telah sampai ke destinasi anda.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_go_to_text_s" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Go to %s.</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pergi ke %s.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_floor_up" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">up</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">atas</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_floor_down" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">down</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">bawah</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_go_number_d_levels_direction_s" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Go %d level(s) %s.</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pergi %d peringkat %s.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_you_are_distance_d_steps_away" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You are %d step(s) away.</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Anda %d langkah di belakang.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_page_pagenr_d" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Page: %d</source>
+        <note from="developer" xml:lang="en">This is the depot dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Halaman: %d</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_depot_previous" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Previous</source>
+        <note from="developer" xml:lang="en">This is in the depot dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sebelum</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_depot_next" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Next</source>
+        <note from="developer" xml:lang="en">This is in the depot dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Seterus</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_directional_marker" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Directions</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tunjuk Arah</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_directional_marker_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Provides hints for your destination in active Quests or Tutorials.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Berikan petunjuk untuk destinasi anda dalam Kembara atau Tutorial aktif.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_page_d" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Page %d</source>
+        <note from="developer" xml:lang="en">Used in the depot-shop, showing the page# currently displayed</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Halaman %d</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_teaser_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Congratulations!</source>
+        <note from="developer" xml:lang="en">This is the headline of the premium teaser</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tahniah!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_teaser_text" maxwidth="1000" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You mastered the first levels and are now ready to take the next step! Subscribe today and enjoy many great premium features like new areas, stamina bonus (50%% more EP for 2 hours when your stamina is full), and many other benefits!</source>
+        <note from="developer" xml:lang="en">This is the content of the premium teaser, you get it if you have no premium character reach level 5</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Anda telah mahir peringkat pertama dan kini sedia untuk ke langkah seterusnya! Melanggan hari ini dan nikmati banyak ciri premium seperti kawasan baru, stamina bonus (50%% lebih EP selama 2 jam apabila stamina anda penuh), dan banyak faedah lain!</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_keeprunning" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Background</source>
+        <note from="developer" xml:lang="en">name of an option in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Latar belakang</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_keeprunning_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">iOS 4 only. When the home-button is pressed, the game will remain in the background. Use with caution.</source>
+        <note from="developer" xml:lang="en">full description of an option in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">iOS 4 sahaja. Apabila butang utama ditekan, permainan akan kekal berada di latar belakang. Gunakan dengan berhati-hati.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_music_control" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">iPod Library</source>
+        <note from="developer" xml:lang="en">Button in the in-game menu. Will open a new dialog to control the background music</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pustaka iPod</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_your_playlists" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Your Playlists</source>
+        <note from="developer" xml:lang="en">Header of the playlists-window</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Senarai main anda</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_powersaving_on" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Energy saving activated</source>
+        <note from="developer" xml:lang="en">Message that pops up if the user activated energy saving</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Penjimatan tenaga diaktifkan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_powersaving_off" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Energy saving deactivated</source>
+        <note from="developer" xml:lang="en">Message that pops up if the user deactivated energy saving</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Penjimatan tenaga dinyahaktifkan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_playing" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Playing</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that music is currently playing</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Memainkan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_paused" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Paused</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that music playback is currently paused</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Jeda</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_stopped" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Stopped</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that music playback is stopped completely</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Berhenti</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_unknown" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">State unknown</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that music playback is in an unknown state. Hopefully this text won't be visible to the user, but if it is, it shouldn't be too alarming</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tak diketahui</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_off" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Off</source>
+        <note from="developer" xml:lang="en">Button-Label indication songs are not repeated.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Dimatikan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_one" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Song</source>
+        <note from="developer" xml:lang="en">Button-Label indicating the current song is repeated infinitely</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Lagu</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_all" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">All</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that the whole playlist will be played and then repeated</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Semua</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_default" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Default</source>
+        
+        <target xml:lang="ms" xml:space="preserve" state="final">Lalai</target>
+<note from="developer" xml:lang="en">The iPhone/iPod touch/iPad has a system-wide user-preference which repeat mode (off, song or all) the user prefers. This button-label indicates that that repeat mode is active</note></trans-unit>
+<trans-unit approved="yes" id="id_shuffle_off" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Off</source>
+        <note from="developer" xml:lang="en">Button-Label indicating songs are not shuffled (thus they are played in order)</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Dimatikan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_shuffle_default" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Default</source>
+        
+        <target xml:lang="ms" xml:space="preserve" state="final">Lalai</target>
+<note from="developer" xml:lang="en">The iPhone/iPod touch/iPad has a system-wide user-preference which shuffle mode (off, song, album) the user prefers. This button-label indicates that that shuffle mode is active</note></trans-unit>
+<trans-unit approved="yes" id="id_shuffle_songs" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Songs</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that all songs of the playlist are played in random order</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Lagu</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_shuffle_albums" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Albums</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that the albums of the playlist are played in random order but the songs within each album are played in order</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Album</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Error</source>
+        <note from="developer" xml:lang="en">Header for a dialog indicating that something related to payments went wrong</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ralat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_subscribed_payment_option_invalid" maxwidth="500" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">The subscribed payment option is not or no longer valid.</source>
+        <note from="developer" xml:lang="en">An error message indicating that the payment plan the user chose is not valid. This may indicate that he had a valid payment plan that has been deactivated/replaced.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pilihan bayaran langganan tiada atau tidak lagi sah.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_payment_options" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Payment Options</source>
+        <note from="developer" xml:lang="en">Header for a payment dialog listing all available payment plans via the iphone appstore</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pilihan bayaran</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_low_memory_our_fault" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">TibiaME seems to be using too much memory. Please report this as a bug. If this problem occurs again, please try closing tasks running in the background and restarting your device.</source>
+        <note from="developer" xml:lang="en">This is a fatal error message indicating memory is running out and TibiaME itself is using more than it should.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">TibiaME menggunakan terlalu banyak memori. Sila laporkan ini sebagai pepijat. Jika masalah ini berlaku lagi, sila cuba tutup tugasan yang berjalan di latar belakang dan mula semula peranti anda.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_failed_to_copy_data_file_s_s" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Failed to install data file %s: %s</source>
+        <note from="developer" xml:lang="en">This is a fatal error message indicating an important data file could not be installed. The first placeholder is replaced by the file name, the second by the error message.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Gagal memasang fail data %s: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_cant_continue" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">
+TibiaME cannot continue, please close it using the home button.</source>
+        <note from="developer" xml:lang="en">This text is automatically appended to every fatal error message. It informs the user that the game can't continue and that he needs to restart. Please keep the line break intact.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">
+TibiaME tidak boleh meneruskan, sila tutup menggunakan butang utama.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_musicctrl_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">iPod Control</source>
+        <note from="developer" xml:lang="en">Header for the music control dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Kawalan iPod</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_appstore_payment_pending" maxwidth="250" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You seem to have a pending appstore payment on your apple account, potentially for a different character. Please finish that payment before starting a new one.</source>
+        <note from="developer" xml:lang="en">Warns the player if he clicks &quot;subscribe&quot; while an appstore payment is being processed.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Anda kelihatan mempunyai kedai aplikasi tunda pada akaun apple anda, berpotensi untuk aksara lain. Sila selesaikan bayaran tersebut sebelum memulakan yang baru.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_unknown" maxwidth="15" size-unit="char" size_unit="char">
+        <source xml:lang="en" xml:space="preserve">Unknown</source>
+        <note from="developer" xml:lang="en">This label indicates that the repeat mode for the media player is unknown. Usually this should never be visible to the user unless apple adds new modi.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tidak diketahui</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_shuffle_unknown" maxwidth="15" size-unit="char" size_unit="char">
+        <source xml:lang="en" xml:space="preserve">Unknown</source>
+        <note from="developer" xml:lang="en">This label indicates that the shuffle mode for the media player is unknown. Usually this should never be visible to the user unless apple adds new modi.</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tidak diketahui</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_appstore_not_supported" maxwidth="250" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">The device reported it is not able to make appstore payments. Please check your parental settings and that your account is configured to make payments.</source>
+        <note from="developer" xml:lang="en">Error message informing the user that he can not use the appstore</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Peranti melaporkan tidak dapat membuat bayaran kedai aplikasi. Sila periksa tetapan induk anda dan akaun anda dikonfigurasikan untuk membuat bayaran.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_unknown" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Unknown error in In App Purchase: %s
+This error may be temporary. Do you want to try again?</source>
+        <target state="final" xml:lang="ms" xml:space="preserve">Kesilapan dalam Pembelian App: %s
+Ralat ini boleh bersifat sementara. Cuba lagi?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_clientinvalid" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Client invalid for In App Purchase: %s</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pelanggan tidak sah untuk Dalam Pembelian Aplikasi: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_paymentinvalid" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">In App Purchase invalid: %s</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pembelian Dalam Aplikasi tidak sah: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_paymentnotallowed" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">In App Purchase not allowed: %s</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pembelian Dalam Aplikasi tidak dibenarkan: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_undocumented" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">An In App Purchase error occured: %s</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ralat Pembelian Dalam Aplikasi berlaku: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_nsurlerror_notconnected" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Network connection not online. This may be a temporary error. %s</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sambungan rangkaian tidak dalam talian. Ini mungkin ralat sementara. %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_nsurlerror_default" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Network connection to iTunes failed (errorcode %d): %s
+This may be a temporary error. Try again?</source>
+        <target state="final" xml:lang="ms" xml:space="preserve">Sambungan kepada iTunes gagal (kodralat %d): %s
+Ini mungkin ralat sementara. Cuba lagi?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_inapperror_default" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">In App Purchase failed with errorcode %d: %s</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pembelian Dalam Aplikasi gagal dengan kodralat %d: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_inapperror_failedandcanceled" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%s. Transaction has been canceled.</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">%s. Transaksi telah dibatalkan.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_inapperror_failedretry" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%s. Do you want to try again?</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">%s. Anda mahu mencuba semula?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_retry" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Retry</source>
+        <target xml:lang="ms" xml:space="preserve" state="final">Cuba semula</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_low_memory_their_fault" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Out of memory. Please close some applications and start TibiaME again.</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Kehabisan memori. Sila tutup beberapa aplikasi dan mula semua TibiaME.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_uid_uid_x" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">UID: %x</source>
+        <note from="developer" xml:lang="en">Only for developer</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">UID: %x</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_copyright_notice" maxwidth="200" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Copyright Notice: http://www.tibiame.com/download/copyright/tibiame_copyright.txt</source>
+        <target state="final" xml:lang="ms" xml:space="preserve">Copyright Notice: http://www.tibiame.com/download/copyright/tibiame_copyright.txt</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_close" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Close</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the close button</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Tutup</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_updating_ui" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Updating UI</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Mengemas kini UI</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_outfit_shop_title" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Customize Outfit</source>
+        <note from="developer" xml:lang="en">This is header of the new game outfit menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Sesuaikan perkakasan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_warrior_description" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Warriors are real close combat fighters. They have a lot of hitpoints.</source>
+        <note from="developer" xml:lang="en">Warrior vocation description for the new game dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Pahlawan ialah pejuang pertarungan yang terdekat. Mereka ada banyak mata pukulan.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_wizard_description" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Wizards use powerful spells for distance attacks. They have a lot of mana.</source>
+        <note from="developer" xml:lang="en">Wizard vocation description for the new game dialog</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Ahli Magis menggunakan jampi yang berkuasa untuk serangan jarak jauh. Mereka ada banyak mana.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_summary_s_warrior" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%s
+Warrior</source>
+        <note xml:lang="en" from="developer">Label for character in summary in character creation</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">%s
+Pahlawan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_summary_s_wizard" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%s
+Wizard</source>
+        <note xml:lang="en" from="developer">Label for character in summary in character creation</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">%s
+Ahli Magis</target>
+</trans-unit>
+<trans-unit approved="yes" id="network_not_reachable" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Network not reachable</source>
+        <note from="developer" xml:lang="en">Message informing the user that a network connection is not available</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Rangkaian tidak dapat disambungkan</target>
+</trans-unit>
+<trans-unit approved="yes" id="connected_through_cellular" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connected through cellular</source>
+        <note from="developer" xml:lang="en">Message informing the user that he is now connected through a cellular network</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Disambungkan melalui rangkaian selular</target>
+</trans-unit>
+<trans-unit approved="yes" id="connected_through_wifi" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connected through WiFi</source>
+        <note from="developer" xml:lang="en">Message informing the user that he is now connected via wireless network</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Disambungkan melalui jaringan tanpa wayar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_ambient_volume" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Music Volume</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Kelantangan muzik</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sound_effect_volume" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Sound Volume</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Kelantangan bunyi</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_ambient_volume_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Adjusts the volume of music.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Laraskan kelantangan muzik</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sound_effect_volume_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Adjusts the volume of sound effects.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target xml:lang="ms" xml:space="preserve" state="final">Laraskan kelantangan kesan bunyi</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_click_to_continue" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Click to continue</source>
+        <note from="developer" xml:lang="en">This is displayed in the presents and splash screen</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Klik untuk meneruskan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_new_cipsoft_message_key" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">An important message from CipSoft for you has arrived. Please press '*' to continue.</source>
+        <note from="developer" xml:lang="en">This message is beeing displayed if a message is waiting while playing the game</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Kamu ada mesej penting daripada CipSoft. Sila tejan '*' untuk sambung.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_support" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Support</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the support menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Support</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_forum" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Forum</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the forum menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Forum</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_open_pending_dialog" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">CipSoft Message</source>
+        <note from="developer" xml:lang="en">This is displayed in game view, to open the pending dialog</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Mesej CipSoft</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_pre" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World </source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Dunia </target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_empty_maxworld_u" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World (max %u)</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Dunia (max %u)</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_choose_outfit" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Choose Outfit!</source>
+        <note from="developer" xml:lang="en">This is a header of outfit dialog</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Pilih Pakaian!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_choose_color" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Choose Color!</source>
+        <note from="developer" xml:lang="en">This is a header of outfit dialog</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Pilih Warna!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_hair" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Hair</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Rambut</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_head" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Head</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Kepala</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_body" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Body</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Badan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_store" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Marketplace</source>
+        <note from="developer" xml:lang="en">Entry in the ingame menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Pasaran</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_characterinfo" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Character Info</source>
+        <note from="developer" xml:lang="en">Entry in the ingame menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Info Watak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_forum" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Guild Forum</source>
+        <target state="final" xml:lang="ms" xml:space="preserve">Forum Persatuan</target>
+<note xml:lang="en" from="developer">Entry in the ingame menu</note></trans-unit>
+<trans-unit approved="yes" id="id_support" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Support</source>
+        <target state="final" xml:lang="ms" xml:space="preserve">Support</target>
+<note xml:lang="en" from="developer">Entry in the ingame menu</note></trans-unit>
+<trans-unit approved="yes" id="id_scroll_up" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Scroll Up</source>
+        <note from="developer" xml:lang="en">Entry in the ingame menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Skrol ke bawah</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_scroll_down" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Scroll Down</source>
+        <note from="developer" xml:lang="en">Entry in the ingame menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Skrol ke bawah</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_en" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">English</source>
+        <note from="developer" xml:lang="en">The name of the language</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Inggeris</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_de" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">German</source>
+        <note from="developer" xml:lang="en">The name of the language</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Jerman</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_ms" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Malay</source>
+        <note from="developer" xml:lang="en">The name of the language</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Melayu</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_pt" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Portuguese</source>
+        <note from="developer" xml:lang="en">The name of the language</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Portugis</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_weapon_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Weapon</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Senjata</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_head_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Helmet</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Topi keledar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_neck_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Amulet</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Azimat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_body_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Armour</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Perisai</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_buckler_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Shield</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Pelindung</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_legs_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Legs</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Kaki</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_finger_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ring</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Cincin</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_characterportrait_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Character Info</source>
+        <note from="developer" xml:lang="en">Tooltip for game view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Maklumat Watak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skill1_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Attack Skill</source>
+        <note from="developer" xml:lang="en">Tooltip for game view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Kemahiran Menyerang</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skill2_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Defense Skill</source>
+        <note from="developer" xml:lang="en">Tooltip for game view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Kemahiran Pertahanan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_letterindicator_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No unread letters</source>
+        <note from="developer" xml:lang="en">Tooltip for letter indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Tiada surat yang belum dibaca</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_letterindicator_unread_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Unread letter</source>
+        <note from="developer" xml:lang="en">Tooltip for letter indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Surat belum dibaca</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Normal Zone</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Zon Biasa</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_protection_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Protection Zone</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Zon Perlindungan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_pvpfighting_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">PvP Fighting Zone</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">PvP Zon Pertarungan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_pvparena_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">PvP Arena</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Arena PvP</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_boostindicator_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No active Boost</source>
+        <note from="developer" xml:lang="en">Tooltip for boost indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Tiada Rangsangan aktif</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_boostindicator_ep_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Experience Boost</source>
+        <note from="developer" xml:lang="en">Tooltip for boost indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">EP Boost</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_boostindicator_gold_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Gold Boost</source>
+        <note from="developer" xml:lang="en">Tooltip for boost indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Boost Emas</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_boostindicator_epgold_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ep &amp; Gold Boost</source>
+        <note from="developer" xml:lang="en">Tooltip for boost indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">EP &amp; Emas Boost</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_aolindicator_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No Life Insurance</source>
+        <note from="developer" xml:lang="en">Tooltip for life insurance indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Tiada Insurans Nyawa</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_aolindicator_exist_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Life Insurance</source>
+        <note from="developer" xml:lang="en">Tooltip for life insurance indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Insurans Nyawa</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_toggleconsole_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Toggle Console</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Togol Konsol</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showmenu_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Menu</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Menu</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_worldchat_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World Chat</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Bual Dunia</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_privatechat_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Private Chat</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Bual Peribadi</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_guildchat_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Guild Chat</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Bual Persatuan</target>
+</trans-unit>
+
+
+
+<trans-unit approved="yes" id="id_screencompatibilitymode" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Screen Compatibility</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Keserasian Skrin</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_screencompatibilitymode_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Reduces screen resolution to provide better performance and lower memory usage</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Mengurangkan resolusi skrin untuk menyediakan prestasi yang lebih dan penggunaan memori yang lebih rendah</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_screencompatibilitymode_center" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Center</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Pusat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_screencompatibilitymode_zoom" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Zoom</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Zum</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_gameviewzoommode" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Zoom</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Zoom</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_gameviewzoommode_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Magnify the content of the game window. Will result in a smaller view range but can improve client performance.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Memperbesar konten jendela permainan. Akan menghasilkan rentang tampilan yang lebih kecil tetapi dapat meningkatkan kinerja klien.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no_free_extended_inventory_position_found" maxwidth="10" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Inventory is full!</source>
+        <note from="developer" xml:lang="en">This is displayed in depot dialog view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Inventori adalah penuh!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no_free_depotmail_position_found" maxwidth="10" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Depotmail is full!</source>
+        <note from="developer" xml:lang="en">This is displayed in depot dialog view</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Depotmail adalah penuh!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_additional_charges_may_apply" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Additional charges may apply depending on connectivity used to acquire data.</source>
+        <note from="developer" xml:lang="en">This is an information message</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Caj tambahan mungkin dikenakan bergantung pada kesambungan yang digunakan untuk memperoleh data.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_age_confirm" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">I certify that I am at least 13 years of age.</source>
+        <note from="developer" xml:lang="en">This is a confirmation text</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Saya mengakui bahawa saya sekurang-kurangnya berumur 13 tahun.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_age_not_checked" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You must be 13 years or older to play this game.</source>
+        <note from="developer" xml:lang="en">This is an information message</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Kamu perlu berumur 13 tahun atau lebih untuk bermain permainan ini.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_add_character_name" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Add Character</source>
+        <note from="developer" xml:lang="en">The name of an unknown Charakter</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Tambah watak</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_worldnr" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World %u</source>
+        <note from="developer" xml:lang="en">This is displayed in the main menu to indicate on which world the player lives</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Dunia %u</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_level_levelnr_u" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">level %u</source>
+        <note from="developer" xml:lang="en">This is displayed in the main menu to indicate which level the player has</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">tahap %u</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_analogstick" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Analogstick</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Menunjukkan Joystick</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_analogstick_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Enables/Disables analogstick control.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Membolehkan / Melumpuhkan kawalan Joystick.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_existing_character_description" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Add existing character.</source>
+        <note from="developer" xml:lang="en">Wizard vocation description for the new game dialog</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Tambah tua watak.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showextendedinventory_tooltip" maxwidth="30" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Extended Inventory</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="ms" xml:space="preserve">Menunjukkan Inventori Diperpanjang</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showquestlog_tooltip" maxwidth="30" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Questlog</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="ms" xml:space="preserve">Menunjukkan Questlog</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_questlog_button" size-unit="char" maxwidth="15">
+        <source xml:lang="en" xml:space="preserve">Quest Log</source>
+        <note xml:lang="en" from="developer">Button text on fallback questlock button in tablet UI</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Log Kembara</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showchat_tooltip" maxwidth="20" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Show Chat</source>
+      <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="ms" xml:space="preserve">Menunjukkan Bual</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showmarketplace_tooltip" maxwidth="20" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Show Marketplace</source>
+      <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="ms" xml:space="preserve">Menunjukkan Pasaran</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_buycipcredits_tooltip" maxwidth="30" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Buy Platinum/Premium</source>
+      <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="ms" xml:space="preserve">Beli Platinum/Premium</target>
+</trans-unit>
+
+<trans-unit approved="yes" id="id_open_rewardedvideo_dialog" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Rewarded Video</source>
+        <note from="developer" xml:lang="en">This is displayed in game view, to open the rewarded video dialog</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Video ganjaran</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_open_offerwall_dialog" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Offerwall</source>
+        <note from="developer" xml:lang="en">This is displayed in game view, to open the offerwall dialog</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Offerwall</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_extras" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Extras</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Tambahan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_pet_info" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Pet Info</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Maklumat haiwan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_pet_info_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Provides information about your pet.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Menyediakan maklumat mengenai haiwan kesayangan anda.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_guildmember_info" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Guild Info</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Maklumat kesatuan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_guildmember_info_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Provides information about your guild members.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Menyediakan maklumat tentang ahli kesatuan anda.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_adindicator" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ad Indicator</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Penunjuk pengiklanan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_adindicator_help" maxwidth="150" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Set visibility of the ad indicator.</source>
+      <note from="developer" xml:lang="en">This is in the settings menu</note>
+      <target state="final" xml:lang="ms" xml:space="preserve">Penglihatan penunjuk pengiklanan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_adindicator_freeplayers" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Free Players</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+      <target state="final" xml:lang="ms" xml:space="preserve">Pemain percuma</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_pvguild_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">PvP Guild</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">PvP kesatuan</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_privacypolicy" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Privacy Policy</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Privacy Policy</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_dialog_client_rules" maxwidth="20" size-unit="char"><source xml:lang="en" xml:space="preserve">TibiaME Rules
+-last updated May 05, 2009-
+
+TibiaME is an online role playing game in which thousands of players from all over the world meet everyday. In order to ensure that this game is fun for everyone, CipSoft expects all players to behave in a reasonable and friendly manner.
+
+
+CipSoft employs &quot;gamemasters&quot; who have the power to stop destructive behavior in the game by penalizing, banishing or deleting characters. Such behavior includes, but is not limited to, the following offenses:
+
+1. Charactername rules
+a) Names which contain seriously offensive, insulting, racist, extremely right-wing or sexist language.
+b) Names that obviously were created to fake official positions (e.g.&quot;Gamemaster&quot;).
+
+2. Statements
+a) Seriously offensive statements.
+b) Repeating identical or similar statements within a short period of time or use of nonsensical or badly formatted text (&quot;spamming&quot;).
+c) Advertising content which is not related to the game or offering TibiaME items or characters for real money.
+
+3. Cheating
+a) Exploiting obvious errors of the game (&quot;bugs&quot;) or intentional abuse of weaknesses in the gameplay.
+b) Using tools to automatically perform or repeat certain actions without any interaction by the player or manipulating the client program or using additional software to play the game.
+
+4. Login Information
+a) Offering character data to other players or accepting other players' character data (&quot;character-trading / sharing&quot;). You may not give your username or password to anybody. You are responsible for the confidentiality. Violation of this rule will lead to temporary or total loss of support for certain support tasks for this character (e.g. &quot;password-recovery&quot;).
+b) Trying to steal other players' character data (&quot;hacking&quot;).
+c) If you have the suspicion that your character is being or has been hacked, you must immediately notify CipSoft by emailing support@tibiame.com.
+
+5. Characters and virtual goods
+a) All characters, virtual goods and in-game currencies are the property of CipSoft.
+b) You may not offer, purchase, sell, trade or gift any virtual items from the game in the &quot;real world&quot;.
+
+6) Destructive behavior
+a) You may not disrupt the Game experience with your behavior.
+
+
+A violation of the TibiaME Rules may lead to temporary banishment of characters with or without giving notice. In severe cases permanent removal of characters without any compensation or notice may be considered. Violation can also lead to temporary or total loss of support for certain support tasks. The sanction is based on the seriousness of the rule violation and the previous record of the player. It is determined by the gamemaster imposing the banishment.
+
+
+These rules may be changed at any time. All changes will be announced on the official web- and wapsite.
+
+
+Please press Ok/Accept to accept the TibiaME rules.
+</source>
+        <!-- too long <source xml:lang="en" xml:space="preserve"></source>-->
+        <note xml:lang="en" from="developer">Rules: Server will sent the string id, client will display this text </note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Peraturan TibiaME
+-terakhir dikemas kini 05 Mei, 2009-
+
+TibiaME iadalah permainan peranan dalam talian yang mana beribu-ribu pemain daripada seluruh dunia bertemu setiap hari. Untuk memastikan bahawa permainan ini seronok untuk setiap orang, CipSoft mengharapkan semua pemain bertindak dengan sewajarnya dan dengan berpatutan.
+
+
+CipSoft menggunakan khidmat &quot;gamemasters&quot; yang mempunyai kuasa untuk menghentikan kelakuan yang tidak sewajarnya dalam permainan dengan mendenda, mengusir atau memadam watak. Kelakuan sedemikian termasuk tetapi tidak terhad kepada kesalahan-kesalahan berikut:
+
+1. Peraturan Nama Watak
+a) Nama yang mengandungi bahasa yang mengandungi kesalahan besar, mencaci, bersikap perkauman, haluan kanan secara ekstrem atau seksis.
+b) Nama yang dihasilkan dengan jelas untuk memalsukan jawatan rasmi (cth.&quot;Gamemaster&quot;).
+
+2. Pernyataan
+a) Pernyataan yang kurang sopan.
+b) Mengulangi pernyataan yang berulang atau sama dalam tempoh masa yang pendek atau penggunaan teks format yang tidak munasabah atau tidak elok (&quot;spam&quot;).
+c) Mengiklankan kandungan yang tidak berkaitan dengan permainan atau menawarkan item atau aksara TibiaME untuk wang sebenar.
+
+3. Menipu
+a) Mengeksploitasikan ralat jelas permainan (&quot;pepijat&quot;) atau penyalahgunaan kelemahan dalam permainan.
+b) Menggunakan alat untuk melaksanakan atau mengulang tindakan tertentu tanpa sebarang interaksi oleh pemain atau memanipulasi program pelanggan atau menggunakan perisian tambahan untuk permainan.
+
+4. Maklumat Log Masuk
+a) Menawarkan data watak kepada pemain lain atau menerima data watak pemain lain(&quot;pertukaran / perkongsian watak&quot;). Anda tidak boleh memberikan nama pengguna atau kata laluan anda kepada orang lain. Anda bertanggungjawab di atas kerahsiaan. Penyalahgunaan peraturan ini akan membawa kepada kehilangan sokongan sementara atau sepenuhnya untuk tugasan sokongan tertentu untuk watak ini (cth. &quot;pemulihan kata laluan&quot;).
+b) Cuba untuk mencuri data watak pemain yang lain (&quot;menggodam&quot;).
+c) Jika anda meragui bahawa watak anda sedang atau pernah digodam, anda perlu memaklumkan CipSoft dengan segera dengan menulis ke support@tibiame.com.
+
+5. Watak dan barangan maya
+a) Semua watak, barangan maya dan mata wang dalam permainan adalah hak milik CipSoft.
+b) Anda tidak boleh menawarkan, membeli, menjual, mendagangkan atau menghadiahkan sebarang item maya daripada permainan dalam &quot;dunia nyata&quot;.
+
+6. Kelakuan yang membinasakan
+a) Anda tidak boleh mengganggu pengalaman Permainan dengan kelakuan anda.
+
+
+Pelanggaran Peraturan TibiaME boleh menyebabkan watak anda dihalang sementara dengan atau tanpa memberikan notis. Dalam kes yang serius pembuangan watak tanpa sebarang pampasan atau pemberitahuan akan dipertimbangkan. Pelanggaran juga boleh menyebabkan kehilangan sokongan secara sementara atau sepenuhnya untuk tugasan sokongan tertentu. Keizinan ini berdasarkan pada keseriusan pelanggaran peraturan ini dan rekod pemain sebelum ini. Ia ditentukan oleh gamemaster menjatuhkan halangan.
+
+
+Peraturan ini akan ditukar pada bila-bila masa. Semua perubahan akan diumumkan pada laman web dan wap rasmi.
+
+
+Sila tekan Ok/Terima untuk menerima peraturan TibiaME.
+</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_change_ui_to_phone" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Change user interface to phone style</source>
+        
+        <target state="final" xml:lang="ms" xml:space="preserve">Mengubah antarmuka pengguna ke gaya telepon</target>
+<note xml:lang="en" from="developer">This is displayed in the settings dialog, to change UI to phone</note></trans-unit>
+<trans-unit approved="yes" id="id_change_ui_to_tablet" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Change user interface back to tablet style</source>
+        
+        <target state="final" xml:lang="ms" xml:space="preserve">Mengubah antarmuka pengguna kembali ke gaya tablet</target>
+<note xml:lang="en" from="developer">This is displayed in the settings dialog, to change UI to phone</note></trans-unit>
+<trans-unit approved="yes" id="id_change_ui_now" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Change Now</source>
+        
+        <target state="final" xml:lang="ms" xml:space="preserve">Ubah Sekarang</target>
+<note xml:lang="en" from="developer">This is the text on action button displayed in the settings dialog, to change UI</note></trans-unit>
+<trans-unit approved="yes" id="id_change_ui_help" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">If you experience problems with the user interface, you can try changing the UI style here.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="ms" xml:space="preserve">Jika Anda mengalami masalah dengan antarmuka pengguna, Anda dapat mencoba mengubah gaya UI di sini.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_really_change_ui" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please Confirm</source>
+        
+        <target state="final" xml:lang="ms" xml:space="preserve">Sila sahkan</target>
+<note xml:lang="en" from="developer">This is the header of the change UI confirmation dialog</note></trans-unit>
+<trans-unit approved="yes" id="id_really_change_ui_text" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Are you sure you want to change the user interface? You may need to download the graphical assets again on your next log in.</source>
+        
+        <target state="final" xml:lang="ms" xml:space="preserve">Apakah Anda yakin ingin mengubah antarmuka pengguna? Anda mungkin perlu mengunduh aset grafis lagi pada saat masuk berikutnya.</target>
+<note xml:lang="en" from="developer">This is the text of the change UI confirmation dialog</note></trans-unit>
+</body>
+
+</file>
+</xliff>

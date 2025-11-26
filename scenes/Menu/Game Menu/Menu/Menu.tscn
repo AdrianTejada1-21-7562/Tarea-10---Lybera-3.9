@@ -1,0 +1,198 @@
+[gd_scene load_steps=22 format=3 uid="uid://nj1fv4bmxnyi"]
+
+[ext_resource type="Script" uid="uid://coiy45fp7ug6f" path="res://scenes/Menu/Game Menu/Menu/menu.gd" id="1_3cg65"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="1_p8i5q"]
+[ext_resource type="Texture2D" uid="uid://dj4sk15lckox7" path="res://assets/packs/pack1/9gridbackdrop_header.png" id="2_3cg65"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="3_0jqft"]
+[ext_resource type="Texture2D" uid="uid://jc3xmfe3aiga" path="res://assets/packs/pack1/9grid_textfield_listitem_idle.png" id="4_6wd3f"]
+[ext_resource type="Texture2D" uid="uid://dwwutrleaolpd" path="res://assets/packs/pack1/9grid_textfield_listitem_highlighted_active.png" id="5_lteep"]
+[ext_resource type="Texture2D" uid="uid://vjeu1efao5ma" path="res://assets/packs/pack1/9grid_textfield_listitem_active.png" id="6_wg4ol"]
+[ext_resource type="Texture2D" uid="uid://b468lr7qg5mvh" path="res://assets/packs/pack2/atlas_5.4.png" id="7_4krvh"]
+[ext_resource type="Texture2D" uid="uid://rx0btppr0h20" path="res://assets/packs/pack1/Settings_idle_100.png" id="8_016rw"]
+[ext_resource type="PackedScene" uid="uid://bj1og0f7fmgj8" path="res://scenes/Menu/Game Menu/Information character menu/information character menu.tscn" id="9_0jqft"]
+[ext_resource type="Texture2D" uid="uid://h77bapit0p44" path="res://assets/packs/pack1/tile_button_close_idle_100.png" id="11_asrlf"]
+[ext_resource type="Texture2D" uid="uid://b1fitbb2k87pg" path="res://assets/packs/pack1/tile_button_close_active_100.png" id="12_ufykx"]
+[ext_resource type="PackedScene" uid="uid://bu2fwoa0m2y64" path="res://scenes/Menu/Game Menu/Ayuda menu/ayuda menu.tscn" id="15_6wd3f"]
+[ext_resource type="PackedScene" uid="uid://di1tbrtl44lu6" path="res://scenes/Menu/options/options.tscn" id="16_lteep"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_kep8h"]
+texture = ExtResource("4_6wd3f")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c227x"]
+texture = ExtResource("5_lteep")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iv0sm"]
+texture = ExtResource("6_wg4ol")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_a5nue"]
+texture = ExtResource("6_wg4ol")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4cc6a"]
+atlas = ExtResource("7_4krvh")
+region = Rect2(305, 1, 64, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5v76i"]
+atlas = ExtResource("7_4krvh")
+region = Rect2(222, 0, 80, 46)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6kjxa"]
+atlas = ExtResource("7_4krvh")
+region = Rect2(1, 0, 68, 72)
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3cg65")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -401.0
+offset_top = -374.0
+offset_right = 401.0
+offset_bottom = 374.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("1_p8i5q")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Configuracion label" type="NinePatchRect" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_3cg65")
+patch_margin_left = 25
+patch_margin_top = 10
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Label" type="Label" parent="Panel/MarginContainer/VBoxContainer/Configuracion label"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -69.0
+offset_top = -11.5
+offset_right = 69.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_0jqft")
+text = "Menu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Information character button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_kep8h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_c227x")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iv0sm")
+theme_override_styles/focus = SubResource("StyleBoxTexture_a5nue")
+text = "Informacion del personaje"
+icon = SubResource("AtlasTexture_4cc6a")
+alignment = 0
+expand_icon = true
+
+[node name="Help button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_kep8h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_c227x")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iv0sm")
+theme_override_styles/focus = SubResource("StyleBoxTexture_a5nue")
+text = "Ayuda"
+icon = SubResource("AtlasTexture_5v76i")
+alignment = 0
+expand_icon = true
+
+[node name="Options button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_kep8h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_c227x")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iv0sm")
+theme_override_styles/focus = SubResource("StyleBoxTexture_a5nue")
+text = "Configuracion"
+icon = ExtResource("8_016rw")
+alignment = 0
+expand_icon = true
+
+[node name="Close button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_kep8h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_c227x")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iv0sm")
+theme_override_styles/focus = SubResource("StyleBoxTexture_a5nue")
+text = "Cerrar sesion"
+icon = SubResource("AtlasTexture_6kjxa")
+alignment = 0
+expand_icon = true
+
+[node name="Exit menu button" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -62.0
+offset_top = 10.0
+offset_right = -22.0
+offset_bottom = 50.0
+grow_horizontal = 0
+texture_normal = ExtResource("11_asrlf")
+texture_pressed = ExtResource("12_ufykx")
+texture_hover = ExtResource("12_ufykx")
+
+[node name="Menus" type="Node" parent="."]
+
+[node name="InformationCharacterMenu" parent="Menus" instance=ExtResource("9_0jqft")]
+visible = false
+
+[node name="AyudaMenu" parent="Menus" instance=ExtResource("15_6wd3f")]
+visible = false
+
+[node name="Options" parent="Menus" instance=ExtResource("16_lteep")]
+visible = false
+
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Information character button" to="." method="_on_information_character_button_pressed"]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Help button" to="." method="_on_help_button_pressed"]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Options button" to="." method="_on_options_button_pressed"]
+[connection signal="pressed" from="Panel/MarginContainer/VBoxContainer/Close button" to="." method="_on_close_button_pressed"]
+[connection signal="pressed" from="Panel/Exit menu button" to="." method="_on_exit_menu_button_pressed"]

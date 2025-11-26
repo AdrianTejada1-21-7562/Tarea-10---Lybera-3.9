@@ -1,0 +1,1642 @@
+<?xml version="1.0" encoding="utf-8"?><xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file datatype="plaintext" original="extremeclienttexts" product-version="0" source-language="en" target-language="es">
+    <header />
+    <body><trans-unit approved="yes" id="id_privacypolicy" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Privacy Policy</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Política de privacidad</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_about" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">About TibiaME</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Acerca de TibiaME</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_accept" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Accept</source>        
+        <note from="developer" xml:lang="en">This is displayed in premium dialogs, to accept something</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Acepta</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_add_character" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Add</source>
+        <note from="developer" xml:lang="en">This is in the 'Continue' menu, when adding a new character</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Añade</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_add_character_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Add Character</source>
+        <note from="developer" xml:lang="en">This is the header of the adding character dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Añadir carácter</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_armor" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Armour</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game main menu, to display the body view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Armadura</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_back" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Back</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the back button</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Volver</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_backpack" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Backpack</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to display the backpack view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mochila</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no_free_extended_inventory_position_found" maxwidth="10" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Inventory is full!</source>
+        <note from="developer" xml:lang="en">This is displayed in depot dialog view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡El inventario está lleno!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no_free_depotmail_position_found" maxwidth="10" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Depotmail is full!</source>
+        <note from="developer" xml:lang="en">This is displayed in depot dialog view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Depotmail está lleno!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_cancel" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Cancel</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the cancel button</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Cancelar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_chat_with" maxwidth="8" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">With</source>
+        <note from="developer" xml:lang="en">This is displayed in the private chat console and states the addressee.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Con</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_cipsoft_message" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">CipSoft message</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, if a message is waiting for the player, to display the message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mensaje CipSoft</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connect_to_game_server" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connecting to game server</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Conexión al servidor del juego</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connect_to_login_server" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connecting to login server</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Conexión al servidor de inicio de sesión</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_game_server_established" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to game server established</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Conexión con el servidor del juego establecida</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_game_server_preloading" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Preparing game data</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Preparar los datos del juego</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_game_server_failed" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to game server failed!</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Ha fallado la conexión con el servidor del juego!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_game_server_lost" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to game server lost!</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Se ha perdido la conexión con el servidor del juego!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_login_server_established" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to login server established</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Conexión con el servidor de inicio de sesión establecida</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_login_server_failed" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to login server failed!</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ha fallado la conexión con el servidor de inicio de sesión</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_connection_to_login_server_lost" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connection to login server lost!</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Se ha perdido la conexión con el servidor de inicio de sesión</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_continue_game" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Continue Game</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Continuar el juego</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_copyright_cipsoft" maxwidth="40" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Copyright© 2009-2024 CipSoft GmbH</source>
+        <note from="developer" xml:lang="en">This is displayed in about menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Copyright© 2009-2024 CipSoft GmbH</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_custom_login_server" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Custom login server</source>
+        <note from="developer" xml:lang="en">only for developers</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Custom login server</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_decline" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Decline</source>
+        <note from="developer" xml:lang="en">This is displayed in premium dialogs, to decline something</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Disminución</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_drop" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Drop</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, the 'Drop' command</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Drop</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_email_support" maxwidth="40" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Email: support@tibiame.com</source>
+        <note from="developer" xml:lang="en">This is displayed in about menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Email: support@tibiame.com</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_enter_password" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Enter password</source>
+        <note from="developer" xml:lang="en">This is displayed in new game and password menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Introduce la contraseña</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_exit" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Exit</source>
+        <note from="developer" xml:lang="en">This is displayed in main menu and in in-game main menu, to exit the game</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Salir</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_reset_go" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Reset Now</source>
+        <note from="developer" xml:lang="en">This is in the 'Settings' menu, to start game reset </note>
+        <target state="final" xml:lang="es" xml:space="preserve">Reinicia ahora</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_info" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Info</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the info menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Información</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_ingame_menu" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Menu</source>
+        <note from="developer" xml:lang="en">This is the header of the ingame menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Menú</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_1" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Dark forces threaten the peaceful people of Aurea, a little island located near the rim of the Tibian Ocean. King Ayion, the island's ruler, has called together all the heroes of Tibia to aid him and his people in their struggle.</source>
+        <note from="developer" xml:lang="en">This is the first part of the intro text, translate in a slight storytelling style</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Fuerzas oscuras amenazan al pacífico pueblo de Aurea, una pequeña isla situada cerca del borde del Océano Tibiano. El rey Ayion, soberano de la isla, ha convocado a todos los héroes de Tibia para que le ayuden a él y a su pueblo en su lucha.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_2" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Having recently completed your adventurer training, you jumped at the opportunity to earn your spurs.</source>
+        <note from="developer" xml:lang="en">This is the second a part of the intro text, translate in a slight storytelling style</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Habiendo completado recientemente tu formación de aventurero, aprovechaste la oportunidad de ganarte tus espuelas.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_3" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ready for action and with the promised money and honour before your eyes, you took the next ship to Aurea.</source>
+        <note from="developer" xml:lang="en">This is the third part of the intro text, translate in a slight storytelling style</note>  
+        <target state="final" xml:lang="es" xml:space="preserve">Listo para la acción y con el dinero y el honor prometidos ante tus ojos, tomaste el siguiente barco hacia Aurea.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_4" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">But then a severe storm gathered and destroyed your ship, leaving the crew shipwrecked.</source>
+        <note from="developer" xml:lang="en">This is the fourth part of the intro text, translate in a slight storytelling style</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Pero entonces se desató una fuerte tormenta que destruyó tu barco y dejó a la tripulación naufragando.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_intro_page_5" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">With your last breath, you have reached the shore of an unknown island...</source>
+        <note from="developer" xml:lang="en">This is the last part of the intro text, translate in a slight storytelling style</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Con tu último aliento, has llegado a la orilla de una isla desconocida...</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Language</source>
+        <note from="developer" xml:lang="en">This is in the 'Settings' menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Idioma</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_lefthanded_mode" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Left-handed mode</source>
+        <note from="developer" xml:lang="en">This is in the 'Settings' menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Modo zurdo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_image_source_cache" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Use cache for images</source>
+        <note from="developer" xml:lang="en">This is in the 'Settings' menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Utiliza la caché para las imágenes</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_load_packs" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Loading game data</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Cargar datos del juego</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_login" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Login</source>
+        <note from="developer" xml:lang="en">This is the header of the login status dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Iniciar sesión</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_login_server" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Login Server</source>
+        <note from="developer" xml:lang="en">only for developers</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Login Server</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_logout" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Logout</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game main menu, to logout from game</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Cerrar sesión</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_look" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Look</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, the 'Look' command</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mira</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_minimap" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Map</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to display the automap</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mapa</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_playerinfo" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Player Info</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to display the player info dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Información del jugador</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_motd_received" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Message of the day received</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mensaje del día recibido</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_name" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Name</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Nombre</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_new_cipsoft_message_key" maxwidth="300" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">An important message from CipSoft for you has arrived. Please press '*' to continue.</source>
+        <note from="developer" xml:lang="en">This message is beeing displayed if a message is waiting while playing the game</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ha llegado un mensaje importante de CipSoft para ti. Por favor, pulsa '*' para continuar.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_new_game" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">New Game</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Nuevo juego</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_new_game_vocation" maxwidth="21" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Choose your character</source>
+        <note from="developer" xml:lang="en">This is header of the new game vocation menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Elige tu personaje</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_news" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">News</source>
+        <note from="developer" xml:lang="en">This is displayed as headline for the Message of the day</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Noticias</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_next" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Next</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the next button</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Siguiente</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the no button</note>
+        <target state="final" xml:lang="es" xml:space="preserve">No</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_ok" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ok</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the ok button</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ok</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_add_character_name" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Add Character</source>
+        <note from="developer" xml:lang="en">The name of an unknown Charakter</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Añadir carácter</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_worldnr" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">world %u</source>
+        <note from="developer" xml:lang="en">This is displayed in the main menu to indicate on which world the player lives</note>
+        <target state="final" xml:lang="es" xml:space="preserve">mundo %u</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_level_levelnr_u" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">level %u</source>
+        <note from="developer" xml:lang="en">This is displayed in the main menu to indicate which level the player has</note>
+        <target state="final" xml:lang="es" xml:space="preserve">nivel %u</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_on_world_worldnr_u" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">on world %u</source>
+        <note from="developer" xml:lang="en">This is displayed in the quick login menu to indicate on which world the player lives. The name is always at the start.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">en el mundo %u</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_options" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Settings</source>
+        <note from="developer" xml:lang="en">This is in the main menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ajustes</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_packcount_d_updates_found" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%d updates found</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">%d actualizaciones encontradas</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_password" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Password</source>
+        <note from="developer" xml:lang="en">This is header of the password dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Contraseña</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_please_wait" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please wait...</source>
+        <note from="developer" xml:lang="en">This is displayed when the game has lag</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por favor, espera...</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Premium &amp; Platinum</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the premium menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Premium &amp; Platino</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_support" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Support</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the support menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ayuda</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_forum" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Guild Forum</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the forum menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Foro del Gremio</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_open_pending_dialog" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">CipSoft Message</source>
+        <note from="developer" xml:lang="en">This is displayed in game view, to open the pending dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mensaje CipSoft</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_open_rewardedvideo_dialog" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Rewarded Video</source>
+        <note from="developer" xml:lang="en">This is displayed in game view, to open the rewarded video dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Vídeo recompensado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_open_offerwall_dialog" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Offerwall</source>
+        <note from="developer" xml:lang="en">This is displayed in game view, to open the offerwall dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Offerwall</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_no" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No</source>
+        <note from="developer" xml:lang="en">This is displayed in premium status menu, to display the premium status</note>
+        <target state="final" xml:lang="es" xml:space="preserve">No</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_yes" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Yes</source>
+        <note from="developer" xml:lang="en">This is displayed in premium status menu, to display the premium status</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sí</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_value_s" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Premium: %s</source>
+        <note from="developer" xml:lang="en">This is displayed in premium status menu, to display the premium type</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Prima: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_daysleft_daysleft_d" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Day(s) left: %d</source>
+        <note from="developer" xml:lang="en">This is the second part of the premium status, if you have premium time you get the numer of days left</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Día(s) restante(s): %d</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_abotype_automatic" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Auto extended</source>
+        <note from="developer" xml:lang="en">This is the second part of the premium status, if you have a recurring order (automatically renewal of premium time) you get this</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Auto extendido</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_abotype_manual" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Manually extended</source>
+        <note from="developer" xml:lang="en">This is the first part of the premium status, states that you have manual premium, use the translation of 'premium' from the glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Extendido manualmente</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_abotype_unlimited" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Unlimited Premium</source>
+        <note from="developer" xml:lang="en">This is the second part of the premium status, if you have a unlimited premium</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Premium ilimitado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_country" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Set Country</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to change or set your country</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Establecer país</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_info" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">About</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to display the premium info</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Acerca de</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_menu" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Premium Menu</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to premium menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Menú Premium</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_status" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Premium Status</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to change to premium staus</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Estatus Premium</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_subscribe" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Subscribe</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to subscribe to the game, use subscribe from the glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Suscríbete</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_unsubscribe" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Unsubscribe</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game premium menu, to subscribe to the game, use unsubscribe from the glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Anular suscripción</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_preparing_download" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Preparing download</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Preparando la descarga</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_guild_chat" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Guild Chat</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the guild chat</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Chat del gremio</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_private_chat" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Private Chat</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the private chat</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Chat Privado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_quick_login" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Quick Login</source>
+        <note from="developer" xml:lang="en">This is the header of the quick login menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Acceso rápido</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_really_delete_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please Confirm</source>
+        <note from="developer" xml:lang="en">This is the header of the delete confirmation dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por favor, confirma</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_really_delete_text" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Are you sure you want to delete all game data and your settings on your device?</source>
+        <note from="developer" xml:lang="en">This is the text of the delete confirmation dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¿Estás seguro de que quieres borrar todos los datos del juego y los ajustes de tu dispositivo?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_really_delete_character_entry_text" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Remove this character from the local list? All data is stored online. Character will not be deleted!</source>
+        <note from="developer" xml:lang="en">This is in the 'Continue' menu, when removing a character from the list</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¿Quitar este personaje de la lista local? Todos los datos se almacenan en línea. ¡El personaje no se eliminará!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_password" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Repeat Password</source>
+        <note from="developer" xml:lang="en">This is displayed in the new game menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Repite la contraseña</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_reset" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Reset</source>
+        <note from="developer" xml:lang="en">This is displayed in the settings dialog, to reset the game</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Restablece</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_restart" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Restart</source>
+        <note from="developer" xml:lang="en">This is displayed in the death dialog, to restart the game</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Reinicia</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_save" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Save</source>
+        <note from="developer" xml:lang="en">This is displayed in the settings dialog, to save the changes</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Guarda</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_fps" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Show Fps</source>
+        <note from="developer" xml:lang="en">Only for developers</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Show Fps</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sure_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please Confirm</source>
+        <note from="developer" xml:lang="en">This is the header of all confirmation dialogs</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por favor, confirma</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sure_save_and_logout_text" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Save game and logout?</source>
+        <note from="developer" xml:lang="en">This is the text of the save and logout confirmation dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¿Guardar partida y cerrar sesión?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_take" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Take</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, the 'Take' command</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Toma</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_depot_store" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Store</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game depot action menu, the 'Store' command</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Tienda</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_depot_retrieve" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Retrieve</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game depot action menu, the 'Retrieve' command</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Recuperar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_touch_to_continue" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Touch to continue</source>
+        <note from="developer" xml:lang="en">This is displayed in the presents and splash screen</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Toca para continuar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_click_to_continue" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Click to continue</source>
+        <note from="developer" xml:lang="en">This is displayed in the presents and splash screen</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Pulsa para continuar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_press_key_to_continue" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Press key to continue</source>
+        <note from="developer" xml:lang="en">This is displayed in the presents and splash screen</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Pulsa la tecla para continuar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_downloading_game_data_counter_d_of_maxcounter_d" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Downloading game data %d of %d</source>
+        <note from="developer" xml:lang="en">This is displayed while downloading packs. first %d is the current game data pack, second %d ist total amount of game data packs. Do not change order.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Descargando datos del juego %d de %d</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_use" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Use</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, the 'Use' command</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Utiliza</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_use_walklock" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Use Walklock</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Utiliza Walklock</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_analogstick" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Analogstick</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mostrar palanca analógica</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_value" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Value</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Valor</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_warrior_female" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Female warrior</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mujer guerrera</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_warrior_male" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Male warrior</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Guerrero masculino</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_website" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Web: www.tibiame.com</source>
+        <note from="developer" xml:lang="en">This is in the about menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Web: www.tibiame.com</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_wizard_female" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Female wizard</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Hechicera</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_wizard_male" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Male wizard</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mago masculino</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mundo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_pre" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World </source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mundo </target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_empty_maxworld_u" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World (max %u)</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mundo (máx %u)</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_choose_outfit" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Choose Outfit!</source>
+        <note from="developer" xml:lang="en">This is a header of outfit dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Elige el atuendo!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_choose_color" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Choose Color!</source>
+        <note from="developer" xml:lang="en">This is a header of outfit dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Elige el color!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_hair" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Hair</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Pelo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_head" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Head</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Cabeza</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_body" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Body</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Cuerpo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_extras" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Extras</source>
+        <note from="developer" xml:lang="en">Use translation from glossary</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Extras</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_chat" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Talk</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the chat</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Habla con</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_chat_select" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Private Chat</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game action menu, to change to the chat</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Chat Privado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_message_received" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Received location of game server</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ubicación recibida del servidor del juego</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_yes" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Yes</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the yes button</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sí</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_you_died" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You are dead!</source>
+        <note from="developer" xml:lang="en">This is displayed when the player dies</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Estás muerto!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_name_empty" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please enter name!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por favor, ¡introduce tu nombre!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_world_empty" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please enter world number!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por favor, ¡introduce el número mundial!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_password_empty" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please enter password!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por favor, ¡introduce la contraseña!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_password_not_equal" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Passwords do not match!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when the two passwords are not equal</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Las contraseñas no coinciden!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_character_already_exist" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Character already exists!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when the new character already exist</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡El personaje ya existe!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_invalid_world" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Invalid world number!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when world is invalid</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Número mundial no válido!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_countrycode_s" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Language: %s</source>
+        <note from="developer" xml:lang="en">This is in the about menu. $s is the chosen language.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Idioma: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_previous" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Previous</source>
+      <note from="developer" xml:lang="en">This is used in all menu as the previous button</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Anterior</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_version_major_d_minor_d_text_s" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Version: %d.%02d%s</source>
+        <note from="developer" xml:lang="en">This is in the about menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Version: %d.%02d%s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_savepassword" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Save password:</source>
+        <note from="developer" xml:lang="en">This is in the password menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Guarda la contraseña:</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_savepassword_quicklogin" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Quicklogin only</source>
+        <note from="developer" xml:lang="en">This is in the password menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sólo Quicklogin</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_autologout" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Automatic Logout</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Cierre de sesión automático</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_energysave" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Energy Saving</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ahorro de energía</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_en" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">English</source>
+        <note from="developer" xml:lang="en">The name of the language</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Inglés</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_de" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">German</source>
+        <note from="developer" xml:lang="en">The name of the language</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Alemán</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_ms" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Malay</source>
+        <note from="developer" xml:lang="en">The name of the language</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Malayo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_pt" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Portuguese</source>
+        <note from="developer" xml:lang="en">The name of the language</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Portugués</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_value_on" maxwidth="10" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">On</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, a switch turned on</note>
+        <target state="final" xml:lang="es" xml:space="preserve">En</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_value_off" maxwidth="10" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Off</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, a switch turned off</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Fuera de</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_start_game" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Play Now!</source>
+        <note from="developer" xml:lang="en">This is in the 'New game'/'Continue Game', when starting the game</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Juega ahora!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_slot_contains_no_item" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Slot contains no item!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when accessing an empty item slot in backpack, body or depot</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡La ranura no contiene ningún objeto!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_slot_is_occupied" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Slot not empty!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when accessing an empty item slot in backpack, body or depot</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Ranura no vacía!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no_free_backpack_position_found" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Backpack is full!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when trying to take or retrieve an item while the backpack is full</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡La mochila está llena!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_no_free_depot_position_found" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Depot is full!</source>
+        <note from="developer" xml:lang="en">This is an error message that is displayed, when trying to store an item while the depot is full</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡El depósito está lleno!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_npc_farewell" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Farewell!</source>
+        <note from="developer" xml:lang="en">This is displayed in in-game npc talk menu, say 'Farewell' to the NPC in a slight fantasy style</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Adiós!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_low_memory_warning" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Low memory!</source>
+        <note from="developer" xml:lang="en">This is displayed, when the memory of the device is low</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Poca memoria!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_analogstick_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Enables/Disables analogstick control.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Activa/Desactiva el control del joystick analógico.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_use_walklock_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">If turned on, your character will automatically walk in the given direction.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Si está activado, tu personaje caminará automáticamente en la dirección indicada.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_lefthanded_mode_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Change the user interface into left-handed mode.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Cambia la interfaz de usuario al modo zurdo.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_image_source_cache_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Use caching to improve performance. Uses more RAM.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Utiliza caché para mejorar el rendimiento. Utiliza más RAM.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_autologout_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">If turned on, you will be logged out automatically after one minute of inactivity in the game.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Si está activada, se cerrará automáticamente tu sesión tras un minuto de inactividad en el juego.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_energysave_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">If turned on, TibiaME will use the energy saving settings of your device.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Si está activada, TibiaME utilizará la configuración de ahorro de energía de tu dispositivo.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_fps_help" maxwidth="150" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Show fps and memory consumption</source>
+        <note from="developer" xml:lang="en">Only for developer</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Show fps and memory consumption</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_language_help" maxwidth="150" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Sets the language of TibiaME</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sets the language of TibiaME</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_login_server_help" maxwidth="150" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Sets specific login server</source>
+        <note from="developer" xml:lang="en">Only for developer</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sets specific login server</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_custom_login_server_help" maxwidth="150" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Sets custom login server address</source>
+        <note from="developer" xml:lang="en">Only for developer</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sets custom login server address</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_reset_help" maxwidth="150" size-unit="char" translate="false">
+        <source xml:lang="en" xml:space="preserve">Reset your application to default in case you encounter a problem. All your game data and settings will be deleted.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="needs-translation" xml:lang="es" xml:space="preserve">Restablece tu aplicación a los valores predeterminados en caso de que encuentres algún problema. Se borrarán todos tus datos y ajustes del juego.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sms_send_failed" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">SMS could not be sent!</source>
+        <note from="developer" xml:lang="en">This is the sms sending failed message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡No se ha podido enviar el SMS!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sms_send_success" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">SMS has been sent.</source>
+        <note from="developer" xml:lang="en">This is the sms sending successful message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Se ha enviado el SMS.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_playername_s_lives_on_world_worldnr_u" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%s lives on world %u</source>
+        <note from="developer" xml:lang="en">This is part of the following sentence: [$s=Name] lives on world [%d=Worldnumber]. Do not change order.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">%s vive en el mundo %u</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_random_name_proposals" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Random name proposals</source>
+        <note from="developer" xml:lang="en">This is displayed in the name proposals menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Propuestas de nombre al azar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_name_proposals" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Name Proposals</source>
+        <note from="developer" xml:lang="en">This is the header of the name propsals menu</note>
+        <note from="developer" xml:lang="en" />
+        <target state="final" xml:lang="es" xml:space="preserve">Nombre Propuestas</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_name_not_available" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Name not available!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Nombre no disponible!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_random" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Random</source>
+        <note from="developer" xml:lang="en">This is displayed in the new game menu, to get random name proposals</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Al azar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_choose_world_first" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Please choose world first!</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por favor, ¡elige primero el mundo!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error_report_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Select how TibiaME sends error reports to CipSoft. Choose between always, never or ask.</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Selecciona cómo TibiaME envía los informes de error a CipSoft. Elige entre siempre, nunca o preguntar.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error_report" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Send error reports</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Enviar informes de error</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_setting_never" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Never</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, how to send error messages as well as in the password dialog on whether or not to save the password</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Nunca</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_setting_always" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Always</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, how to send error messages as well as in the password dialog on whether or not to save the password</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Siempre</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_setting_ask" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ask</source>
+        <note from="developer" xml:lang="en">This is in the settings menu, how to send error messages</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Pregunta a</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error_report_header" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Send error report?</source>
+        <note from="developer" xml:lang="en">This is the header of the error report confirmation dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¿Enviar informe de error?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error_report_text" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">An error occurred during the last session. Do you want to send an error report to CipSoft?</source>
+        <note from="developer" xml:lang="en">This is the text of the error report confirmation dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Se ha producido un error durante la última sesión. ¿Quieres enviar un informe de error a CipSoft?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_character_s_on_world_worldnr_d" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Entering game with character %s on world %d.</source>
+        <note from="developer" xml:lang="en">This is in the login dialog, %s is the charactername, %d is the worldnumber. Do not change order.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Entrando en el juego con el personaje %s en el mundo %d.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_could_not_write_data" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Cannot write game data. Please check if there is enough space left on your device.</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">No se pueden escribir los datos del juego. Por favor, comprueba si queda espacio suficiente en tu dispositivo.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_additional_charges_may_apply" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Additional charges may apply depending on connectivity used to acquire data.</source>
+        <note from="developer" xml:lang="en">This is an information message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Pueden aplicarse cargos adicionales en función de la conectividad utilizada para adquirir los datos.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_age_confirm" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">I certify that I am at least 13 years of age.</source>
+        <note from="developer" xml:lang="en">This is a confirmation text</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Certifico que tengo al menos 13 años de edad.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_age_not_checked" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You must be 13 years or older to play this game.</source>
+        <note from="developer" xml:lang="en">This is an information message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Debes tener 13 años o más para jugar a este juego.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_enter_name" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Enter Name</source>
+        <note from="developer" xml:lang="en">This is in the private chat dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Introduce el nombre</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_enter_message" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Enter Message</source>
+        <note from="developer" xml:lang="en">This is in the chat dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Introducir mensaje</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_target_reached" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You have reached your destination.</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Has llegado a tu destino.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_go_to_text_s" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Go to %s.</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ir a %s.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_floor_up" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">up</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">arriba</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_floor_down" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">down</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">abajo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_go_number_d_levels_direction_s" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Go %d level(s) %s.</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Pasa %d nivel(es) %s.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_you_are_distance_d_steps_away" maxwidth="40" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You are %d step(s) away.</source>
+        <note from="developer" xml:lang="en">This is a directional marker message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Estás a %d paso(s).</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_page_pagenr_d" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Page: %d</source>
+        <note from="developer" xml:lang="en">This is the depot dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Página: %d</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_depot_previous" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Previous</source>
+        <note from="developer" xml:lang="en">This is in the depot dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Anterior</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_depot_next" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Next</source>
+        <note from="developer" xml:lang="en">This is in the depot dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Siguiente</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_directional_marker" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Directions</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mostrar direcciones</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_directional_marker_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Provides hints for your destination in active Quests or Tutorials.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Proporciona pistas sobre tu destino en las Misiones o Tutoriales activos.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_pet_info" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Pet Info</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mostrar información sobre mascotas</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_pet_info_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Provides information about your pet.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Proporciona información sobre tu mascota.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_guildmember_info" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Guild Info</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mostrar información del gremio</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_show_guildmember_info_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Provides information about your guild members.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Proporciona información sobre los miembros de tu gremio.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_adindicator" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ad Indicator</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Indicador de anuncios</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_adindicator_help" maxwidth="150" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Set visibility of the ad indicator.</source>
+      <note from="developer" xml:lang="en">This is in the settings menu</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Establece la visibilidad del indicador de anuncios.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_adindicator_freeplayers" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Free Players</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Jugadores libres</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_screencompatibilitymode" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Screen Compatibility</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Compatibilidad de pantalla</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_screencompatibilitymode_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Reduces screen resolution to provide better performance and lower memory usage</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Reduce la resolución de la pantalla para ofrecer un mejor rendimiento y un menor uso de memoria</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_screencompatibilitymode_center" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Center</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Centro</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_screencompatibilitymode_zoom" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Zoom</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Zoom</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_page_d" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Page %d</source>
+        <note from="developer" xml:lang="en">Used in the depot-shop, showing the page# currently displayed</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Página %d</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_teaser_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Congratulations!</source>
+        <note from="developer" xml:lang="en">This is the headline of the premium teaser</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Enhorabuena!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_premium_teaser_text" maxwidth="1000" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You mastered the first levels and are now ready to take the next step! Subscribe today and enjoy many great premium features like new areas, stamina bonus (50%% more EP for 2 hours when your stamina is full), and many other benefits!</source>
+        <note from="developer" xml:lang="en">This is the content of the premium teaser, you get it if you have no premium character reach level 5</note>
+        <target state="final" xml:lang="es" xml:space="preserve">¡Has dominado los primeros niveles y ahora estás listo para dar el siguiente paso! Suscríbete hoy mismo y disfruta de muchas funciones premium fantásticas, como nuevas zonas, bonificación de resistencia (50%% más de PE durante 2 horas cuando tu resistencia esté llena), ¡y muchas otras ventajas!</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_retry" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Retry</source>
+        <target state="final" xml:lang="es" xml:space="preserve">Reintentar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_keeprunning" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Background</source>
+        <note from="developer" xml:lang="en">name of an option in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Antecedentes</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_keeprunning_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">iOS 4 only. When the home-button is pressed, the game will remain in the background. Use with caution.</source>
+        <note from="developer" xml:lang="en">full description of an option in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">sólo para iOS 4. Cuando se pulsa el botón de inicio, el juego permanecerá en segundo plano. Utilízalo con precaución.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_music_control" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">iPod Library</source>
+        <note from="developer" xml:lang="en">Button in the in-game menu. Will open a new dialog to control the background music</note>
+        <target state="final" xml:lang="es" xml:space="preserve">biblioteca del iPod</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_your_playlists" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Your Playlists</source>
+        <note from="developer" xml:lang="en">Header of the playlists-window</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Tus listas de reproducción</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_powersaving_on" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Energy saving activated</source>
+        <note from="developer" xml:lang="en">Message that pops up if the user activated energy saving</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ahorro de energía activado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_powersaving_off" maxwidth="50" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Energy saving deactivated</source>
+        <note from="developer" xml:lang="en">Message that pops up if the user deactivated energy saving</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ahorro de energía desactivado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_playing" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Playing</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that music is currently playing</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Jugando a</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_paused" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Paused</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that music playback is currently paused</note>
+        <target state="final" xml:lang="es" xml:space="preserve">En pausa</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_stopped" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Stopped</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that music playback is stopped completely</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Detenido</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_unknown" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">State unknown</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that music playback is in an unknown state. Hopefully this text won't be visible to the user, but if it is, it shouldn't be too alarming</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Estado desconocido</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_off" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Off</source>
+        <note from="developer" xml:lang="en">Button-Label indication songs are not repeated.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Fuera de</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_one" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Song</source>
+        <note from="developer" xml:lang="en">Button-Label indicating the current song is repeated infinitely</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Canción</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_all" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">All</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that the whole playlist will be played and then repeated</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Todos</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_default" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Default</source>
+        <note from="developer" xml:lang="en">The iPhone/iPod touch/iPad has a system-wide user-preference which repeat mode (off, song or all) the user prefers. This button-label indicates that that repeat mode is active</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por defecto</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_repeat_unknown" maxwidth="15" size-unit="char" size_unit="char">
+        <source xml:lang="en" xml:space="preserve">Unknown</source>
+        <note from="developer" xml:lang="en">This label indicates that the repeat mode for the media player is unknown. Usually this should never be visible to the user unless apple adds new modi.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Desconocido</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_shuffle_off" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Off</source>
+        <note from="developer" xml:lang="en">Button-Label indicating songs are not shuffled (thus they are played in order)</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Fuera de</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_shuffle_default" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Default</source>
+        <note from="developer" xml:lang="en">The iPhone/iPod touch/iPad has a system-wide user-preference which shuffle mode (off, song, album) the user prefers. This button-label indicates that that shuffle mode is active</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Por defecto</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_shuffle_songs" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Songs</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that all songs of the playlist are played in random order</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Canciones</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_shuffle_albums" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Albums</source>
+        <note from="developer" xml:lang="en">Button-Label indicating that the albums of the playlist are played in random order but the songs within each album are played in order</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Álbumes</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_shuffle_unknown" maxwidth="15" size-unit="char" size_unit="char">
+        <source xml:lang="en" xml:space="preserve">Unknown</source>
+        <note from="developer" xml:lang="en">This label indicates that the shuffle mode for the media player is unknown. Usually this should never be visible to the user unless apple adds new modi.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Desconocido</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_error" maxwidth="15" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Error</source>
+        <note from="developer" xml:lang="en">Header for a dialog indicating that something related to payments went wrong</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Error</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_subscribed_payment_option_invalid" maxwidth="500" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">The subscribed payment option is not or no longer valid.</source>
+        <note from="developer" xml:lang="en">An error message indicating that the payment plan the user chose is not valid. This may indicate that he had a valid payment plan that has been deactivated/replaced.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">La opción de pago suscrita no es o ha dejado de ser válida.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_payment_options" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Payment Options</source>
+        <note from="developer" xml:lang="en">Header for a payment dialog listing all available payment plans via the iphone appstore</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Formas de pago</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_low_memory_our_fault" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">TibiaME seems to be using too much memory. Please report this as a bug. If this problem occurs again, please try closing tasks running in the background and restarting your device.</source>
+        <note from="developer" xml:lang="en">This is a fatal error message indicating memory is running out and TibiaME itself is using more than it should.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">TibiaME parece estar utilizando demasiada memoria. Por favor, informa de esto como un error. Si este problema se repite, prueba a cerrar las tareas que se ejecutan en segundo plano y a reiniciar el dispositivo.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_failed_to_copy_data_file_s_s" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Failed to install data file %s: %s</source>
+        <note from="developer" xml:lang="en">This is a fatal error message indicating an important data file could not be installed. The first placeholder is replaced by the file name, the second by the error message.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Error al instalar el archivo de datos %s: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_cant_continue" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">
+TibiaME cannot continue, please close it using the home button.</source>
+        <note from="developer" xml:lang="en">This text is automatically appended to every fatal error message. It informs the user that the game can't continue and that he needs to restart. Please keep the line break intact.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">
+TibiaME no puede continuar, por favor ciérralo usando el botón de inicio.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_musicctrl_header" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">iPod Control</source>
+        <note from="developer" xml:lang="en">Header for the music control dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">control del iPod</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_appstore_payment_pending" maxwidth="250" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">You seem to have a pending appstore payment on your apple account, potentially for a different character. Please finish that payment before starting a new one.</source>
+        <note from="developer" xml:lang="en">Warns the player if he clicks "subscribe" while an appstore payment is being processed.</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Parece que tienes un pago pendiente de appstore en tu cuenta de apple, potencialmente para un personaje diferente. Por favor, finaliza ese pago antes de iniciar uno nuevo.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_appstore_not_supported" maxwidth="250" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">The device reported it is not able to make appstore payments. Please check your parental settings and that your account is configured to make payments.</source>
+        <note from="developer" xml:lang="en">Error message informing the user that he can not use the appstore</note>
+        <target state="final" xml:lang="es" xml:space="preserve">El dispositivo ha informado de que no puede realizar pagos en la tienda de aplicaciones. Comprueba la configuración parental y que tu cuenta está configurada para realizar pagos.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_unknown" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Unknown error in In App Purchase: %s
+This error may be temporary. Do you want to try again?</source>
+        <target state="final" xml:lang="es" xml:space="preserve">Error desconocido en In App Purchase: %s
+Este error puede ser temporal. ¿Quieres volver a intentarlo?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_clientinvalid" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Client invalid for In App Purchase: %s</source>
+        <target state="final" xml:lang="es" xml:space="preserve">Cliente no válido para In App Purchase: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_paymentinvalid" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">In App Purchase invalid: %s</source>
+        <target state="final" xml:lang="es" xml:space="preserve">In App Purchase inválido: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_paymentnotallowed" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">In App Purchase not allowed: %s</source>
+        <target state="final" xml:lang="es" xml:space="preserve">In App Purchase no permitido: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skerror_undocumented" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">An In App Purchase error occured: %s</source>
+        <target state="final" xml:lang="es" xml:space="preserve">Se ha producido un error en la compra desde la aplicación: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_nsurlerror_notconnected" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Network connection not online. This may be a temporary error. %s</source>
+        <target state="final" xml:lang="es" xml:space="preserve">La conexión de red no está en línea. Puede tratarse de un error temporal. %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_nsurlerror_default" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Network connection to iTunes failed (errorcode %d): %s
+This may be a temporary error. Try again?</source>
+        <target state="final" xml:lang="es" xml:space="preserve">Ha fallado la conexión de red con iTunes (código de error %d): %s
+Puede tratarse de un error temporal. ¿Inténtalo de nuevo?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_inapperror_default" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">In App Purchase failed with errorcode %d: %s</source>
+        <target state="final" xml:lang="es" xml:space="preserve">Error en la compra desde la aplicación con el código de error %d: %s</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_inapperror_failedandcanceled" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%s. Transaction has been canceled.</source>
+        <target state="final" xml:lang="es" xml:space="preserve">%s. La transacción ha sido cancelada.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_inapperror_failedretry" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">%s. Do you want to try again?</source>
+        <target state="final" xml:lang="es" xml:space="preserve">%s. ¿Quieres volver a intentarlo?</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_low_memory_their_fault" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Out of memory. Please close some applications and start TibiaME again.</source>
+        <note from="developer" xml:lang="en">This is an error message</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sin memoria. Por favor, cierra algunas aplicaciones e inicia TibiaME de nuevo.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_uid_uid_x" maxwidth="20" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">UID: %x</source>
+        <note from="developer" xml:lang="en">Only for developer</note>
+        <target state="final" xml:lang="es" xml:space="preserve">UID: %x</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_copyright_notice" maxwidth="200" size-unit="char" translate="no">
+        <source xml:lang="en" xml:space="preserve">Copyright Notice: http://www.tibiame.com/download/copyright/tibiame_copyright.txt</source>
+        <target state="final" xml:lang="es" xml:space="preserve">Copyright Notice: http://www.tibiame.com/download/copyright/tibiame_copyright.txt</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_close" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Close</source>
+        <note from="developer" xml:lang="en">This is used in all menu as the close button</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Cerrar</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_updating_ui" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Updating UI</source>
+        <note from="developer" xml:lang="en">This is displayed while waiting for the game to connect to the server</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Actualizar la IU</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_outfit_shop_title" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Customize Outfit</source>
+        <note from="developer" xml:lang="en">This is header of the new game outfit menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Personalizar atuendo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_warrior_description" maxwidth="100" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Warriors are real close combat fighters. They have a lot of hitpoints.</source>
+        <note from="developer" xml:lang="en">Warrior vocation description for the new game dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Los guerreros son auténticos luchadores cuerpo a cuerpo. Tienen muchos puntos de golpe.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_wizard_description" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Wizards use powerful spells for distance attacks. They have a lot of mana.</source>
+        <note from="developer" xml:lang="en">Wizard vocation description for the new game dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Los magos utilizan poderosos hechizos para atacar a distancia. Tienen mucho maná.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_existing_character_description" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Add existing character.</source>
+        <note from="developer" xml:lang="en">Wizard vocation description for the new game dialog</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Añade el carácter existente.</target>
+</trans-unit>
+<trans-unit approved="yes" id="network_not_reachable" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Network not reachable</source>
+        <note from="developer" xml:lang="en">Message informing the user that a network connection is not available</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Red no accesible</target>
+</trans-unit>
+<trans-unit approved="yes" id="connected_through_cellular" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connected through cellular</source>
+        <note from="developer" xml:lang="en">Message informing the user that he is now connected through a cellular network</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Conectado a través del móvil</target>
+</trans-unit>
+<trans-unit approved="yes" id="connected_through_wifi" maxwidth="200" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Connected through WiFi</source>
+        <note from="developer" xml:lang="en">Message informing the user that he is now connected via wireless network</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Conectado a través de WiFi</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_ambient_volume" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Music Volume</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Volumen de la música</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sound_effect_volume" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Sound Volume</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Volumen del sonido</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_ambient_volume_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Adjusts the volume of music.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ajusta el volumen de la música.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_sound_effect_volume_help" maxwidth="150" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Adjusts the volume of sound effects.</source>
+        <note from="developer" xml:lang="en">This is in the settings menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ajusta el volumen de los efectos de sonido.</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_store" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Marketplace</source>
+        <note from="developer" xml:lang="en">Entry in the ingame menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Mercado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_characterinfo" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Character Info</source>
+        <note from="developer" xml:lang="en">Entry in the ingame menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Información del personaje</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_forum" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Guild Forum</source>
+        
+        <target state="final" xml:lang="es" xml:space="preserve">Foro del Gremio</target>
+<note from="developer" xml:lang="en">Entry in the ingame menu</note></trans-unit>
+<trans-unit approved="yes" id="id_support" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Support</source>
+        
+        <target state="final" xml:lang="es" xml:space="preserve">Ayuda</target>
+<note from="developer" xml:lang="en">Entry in the ingame menu</note></trans-unit>
+<trans-unit approved="yes" id="id_scroll_up" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Scroll Up</source>
+        <note from="developer" xml:lang="en">Entry in the ingame menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Desplázate hacia arriba</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_scroll_down" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Scroll Down</source>
+        <note from="developer" xml:lang="en">Entry in the ingame menu</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Desplázate hacia abajo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_weapon_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Weapon</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Arma</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_head_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Helmet</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Casco</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_neck_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Amulet</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Amuleto</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_body_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Armour</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Armadura</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_buckler_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Shield</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Escudo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_legs_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Legs</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Piernas</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_equipment_finger_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ring</source>
+        <note from="developer" xml:lang="en">Tooltip for equipment view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Anillo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_characterportrait_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Character Info</source>
+        <note from="developer" xml:lang="en">Tooltip for game view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Información del personaje</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skill1_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Attack Skill</source>
+        <note from="developer" xml:lang="en">Tooltip for game view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Habilidad de ataque</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_skill2_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Defense Skill</source>
+        <note from="developer" xml:lang="en">Tooltip for game view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Habilidad de defensa</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_letterindicator_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No unread letters</source>
+        <note from="developer" xml:lang="en">Tooltip for letter indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">No hay cartas sin leer</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_letterindicator_unread_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Unread letter</source>
+        <note from="developer" xml:lang="en">Tooltip for letter indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Carta no leída</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Normal Zone</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Zona Normal</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_protection_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Protection Zone</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Zona de protección</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_pvpfighting_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">PvP Fighting Zone</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Zona de Lucha PvP</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_pvparena_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">PvP Arena</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Arena PvP</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_zoneindicator_pvguild_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">PvP Guild</source>
+        <note from="developer" xml:lang="en">Tooltip for zone indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Gremio PvP</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_boostindicator_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No active Boost</source>
+        <note from="developer" xml:lang="en">Tooltip for boost indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sin Boost activo</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_boostindicator_ep_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Experience Boost</source>
+        <note from="developer" xml:lang="en">Tooltip for boost indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Aumento de la experiencia</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_boostindicator_gold_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Gold Boost</source>
+        <note from="developer" xml:lang="en">Tooltip for boost indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Refuerzo de oro</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_boostindicator_epgold_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Ep &amp; Gold Boost</source>
+        <note from="developer" xml:lang="en">Tooltip for boost indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Ep &amp; Aumento del Oro</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_aolindicator_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">No Life Insurance</source>
+        <note from="developer" xml:lang="en">Tooltip for life insurance indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Sin seguro de vida</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_aolindicator_exist_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Life Insurance</source>
+        <note from="developer" xml:lang="en">Tooltip for life insurance indicators</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Seguro de vida</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_toggleconsole_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Toggle Console</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Consola Toggle</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showextendedinventory_tooltip" maxwidth="30" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Extended Inventory</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Mostrar inventario ampliado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showquestlog_tooltip" maxwidth="30" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Show Questlog</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Mostrar Questlog</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_questlog_button" maxwidth="15" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Quest Log</source>
+      <note from="developer" xml:lang="en">Button text on fallback questlock button in tablet UI</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Diario de búsqueda</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showmenu_tooltip" maxwidth="20" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Menu</source>
+      <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Menú</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showchat_tooltip" maxwidth="20" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Show Chat</source>
+      <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Mostrar chat</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_showmarketplace_tooltip" maxwidth="20" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Show Marketplace</source>
+      <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Mostrar mercado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_buycipcredits_tooltip" maxwidth="30" size-unit="char">
+      <source xml:lang="en" xml:space="preserve">Buy Platinum/Premium</source>
+      <note from="developer" xml:lang="en">Tooltip for console view</note>
+      <target state="final" xml:lang="es" xml:space="preserve">Comprar Platino/Premium</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_worldchat_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">World Chat</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Chat Mundial</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_privatechat_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Private Chat</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Chat Privado</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_guildchat_tooltip" maxwidth="20" size-unit="char">
+        <source xml:lang="en" xml:space="preserve">Guild Chat</source>
+        <note from="developer" xml:lang="en">Tooltip for console view</note>
+        <target state="final" xml:lang="es" xml:space="preserve">Chat del gremio</target>
+</trans-unit>
+<trans-unit approved="yes" id="id_dialog_client_rules" maxwidth="20" size-unit="char">
+        <!-- too long <source xml:lang="en" xml:space="preserve"></source>-->
+        <note from="developer" xml:lang="en">Rules: Server will sent the string id, client will display this text </note>
+        <target state="final" xml:lang="es" xml:space="preserve">Reglas de TibiaME
+-última actualización 05 de Mayo de 2009-
+
+TibiaME es un juego de rol online en el que miles de jugadores de todo el mundo se encuentran cada día. Para asegurar que este juego sea divertido para todos, CipSoft espera que todos los jugadores se comporten de una manera razonable y amistosa.
+
+
+CipSoft emplea "gamemasters" que tienen el poder de parar el comportamiento destructivo en el juego penalizando, desterrando o borrando personajes. Dicho comportamiento incluye, pero no se limita a, las siguientes ofensas:
+
+1. Reglas de los nombres de personajes
+a) Nombres que contengan lenguaje gravemente ofensivo, insultante, racista, de extrema derecha o sexista.
+b) Nombres que obviamente hayan sido creados para fingir cargos oficiales (por ejemplo, "Gamemaster").
+
+2. Declaraciones Declaraciones
+a) Declaraciones gravemente ofensivas.
+b) Repetición de declaraciones idénticas o similares en un corto periodo de tiempo o uso de texto sin sentido o mal formateado ("spamming").
+c) Anunciar contenido que no esté relacionado con el juego u ofrecer objetos o personajes de TibiaME por dinero real.
+
+3. Hacer trampas a) Explotación de los derechos de los jugadoreshacer trampas
+a) Explotar errores obvios del juego ("bugs") o abusar intencionadamente de las debilidades del juego.
+b) Usar herramientas para realizar o repetir automáticamente ciertas acciones sin ninguna interacción por parte del jugador o manipular el programa cliente o usar software adicional para jugar.
+
+4. Información de inicio de sesión
+a) Ofrecer datos de personaje a otros jugadores o aceptar los datos de personaje de otros jugadores ("character-trading / sharing"). No puedes dar tu nombre de usuario o contraseña a nadie. Eres responsable de su confidencialidad. La violación de esta norma conllevará la pérdida temporal o total del soporte para ciertas tareas de soporte para este personaje (por ejemplo, "recuperación de contraseña").
+b) Intentar robar los datos de personaje de otros jugadores ("pirateo").
+c) Si tienes la sospecha de que tu personaje está siendo o ha sido pirateado, debes notificarlo inmediatamente a CipSoft enviando un correo electrónico a support@tibiame.com.
+
+5. Personajes y bienes virtuales 5. Personajes y bienes virtuales
+a) Todos los personajes, bienes virtuales y monedas del juego son propiedad de CipSoft.
+b) No puedes ofrecer, comprar, vender, intercambiar o regalar ningún objeto virtual del juego en el "mundo real".
+
+6. Comportamiento destructivo
+a) No puedes perturbar la experiencia del Juego con tu comportamiento.
+
+
+Una violación de las Reglas de TibiaME puede llevar a la expulsión temporal de personajes con o sin previo aviso. En casos severos puede considerarse la eliminación permanente de personajes sin ninguna compensación o aviso. La violación también puede llevar a la pérdida temporal o total del soporte para ciertas tareas de soporte. La sanción se basa en la gravedad de la infracción de la norma y en los antecedentes del jugador. La determina el maestro de juego que impone el destierro.
+
+
+Estas normas pueden modificarse en cualquier momento. Todos los cambios serán anunciados en la web oficial y en el wapsite.
+
+
+Por favor, pulsa Ok/Aceptar para aceptar las reglas de TibiaME.
+</target>
+</trans-unit>
+<trans-unit id="id_gameviewzoommode" size-unit="char" maxwidth="20" approved="yes">
+        <source xml:lang="en" xml:space="preserve">Zoom</source>
+        <note xml:lang="en" from="developer">This is in the settings menu</note>
+        <target xml:lang="es" xml:space="preserve" state="final">Zoom</target>
+</trans-unit>
+<trans-unit id="id_gameviewzoommode_help" size-unit="char" maxwidth="150" approved="yes">
+        <source xml:lang="en" xml:space="preserve">Magnify the content of the game window. Will result in a smaller view range but can improve client performance.</source>
+        <note xml:lang="en" from="developer">This is in the settings menu</note>
+        <target xml:lang="es" xml:space="preserve" state="final">Amplía el contenido de la ventana del juego. Reducirá el alcance de la vista, pero puede mejorar el rendimiento del cliente.</target>
+</trans-unit>
+<trans-unit id="id_summary_s_warrior" size-unit="char" maxwidth="200" approved="yes">
+        <source xml:lang="en" xml:space="preserve">%s
+Warrior</source>
+        <note xml:lang="en" from="developer">Label for character in summary in character creation</note>
+        <target xml:lang="es" xml:space="preserve" state="final">%s
+Guerrero</target>
+</trans-unit>
+<trans-unit id="id_summary_s_wizard" size-unit="char" maxwidth="100" approved="yes">
+        <source xml:lang="en" xml:space="preserve">%s
+Wizard</source>
+        <note xml:lang="en" from="developer">Label for character in summary in character creation</note>
+        <target xml:lang="es" xml:space="preserve" state="final">%s
+Mago</target>
+</trans-unit>
+<trans-unit id="id_change_ui_to_phone" size-unit="char" maxwidth="20" approved="yes">
+        <source xml:lang="en" xml:space="preserve">Change user interface to phone style</source>
+        <note xml:lang="en" from="developer">This is displayed in the settings dialog, to change UI to phone</note>
+        <target xml:lang="es" xml:space="preserve" state="final">Cambiar la interfaz de usuario al estilo del teléfono</target>
+</trans-unit>
+<trans-unit id="id_change_ui_to_tablet" size-unit="char" maxwidth="20" approved="yes">
+        <source xml:lang="en" xml:space="preserve">Change user interface back to tablet style</source>
+        <note xml:lang="en" from="developer">This is displayed in the settings dialog, to change UI to phone</note>
+        <target xml:lang="es" xml:space="preserve" state="final">Cambiar la interfaz de usuario al estilo tablet</target>
+</trans-unit>
+<trans-unit id="id_change_ui_now" size-unit="char" maxwidth="20" approved="yes">
+        <source xml:lang="en" xml:space="preserve">Change Now</source>
+        <note xml:lang="en" from="developer">This is the text on action button displayed in the settings dialog, to change UI</note>
+        <target xml:lang="es" xml:space="preserve" state="final">Cambiar ahora</target>
+</trans-unit>
+<trans-unit id="id_change_ui_help" size-unit="char" maxwidth="20" approved="yes">
+        <source xml:lang="en" xml:space="preserve">If you experience problems with the user interface, you can try changing the UI style here.</source>
+        <note xml:lang="en" from="developer">This is in the settings menu</note>
+        <target xml:lang="es" xml:space="preserve" state="final">Si tienes problemas con la interfaz de usuario, puedes probar a cambiar el estilo de la interfaz aquí.</target>
+</trans-unit>
+<trans-unit id="id_really_change_ui" size-unit="char" maxwidth="20" approved="yes">
+        <source xml:lang="en" xml:space="preserve">Please Confirm</source>
+        <note xml:lang="en" from="developer">This is the header of the change UI confirmation dialog</note>
+        <target xml:lang="es" xml:space="preserve" state="final">Por favor, confirma</target>
+</trans-unit>
+<trans-unit id="id_really_change_ui_text" size-unit="char" maxwidth="100" approved="yes">
+        <source xml:lang="en" xml:space="preserve">Are you sure you want to change the user interface? You may need to download the graphical assets again on your next log in.</source>
+        <note xml:lang="en" from="developer">This is the text of the change UI confirmation dialog</note>
+        <target xml:lang="es" xml:space="preserve" state="final">¿Estás seguro de que quieres cambiar la interfaz de usuario? Puede que tengas que volver a descargar los recursos gráficos en tu próxima conexión.</target>
+</trans-unit>
+</body>
+
+</file>
+</xliff>

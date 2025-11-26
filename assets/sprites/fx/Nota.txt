@@ -1,0 +1,13 @@
+fx (effects) incluye:
+
+Animaciones visuales:
+
+Explosiones 💣
+
+Chispas ⚡
+
+Fuego 🔥
+
+Polvo o humo 💨
+
+Brillos o partículas cuando el jugador ataca o muere

@@ -1,0 +1,32 @@
+[gd_scene load_steps=6 format=3 uid="uid://2fx8b7a2dk3c"]
+
+[ext_resource type="Script" uid="uid://daf8dcuundh5u" path="res://vfx/Fire Hit Effect/FireHitEffect.gd" id="1_rse7c"]
+[ext_resource type="Texture2D" uid="uid://dgt3l4trvcvmi" path="res://assets/packs/pack2/output/atlas_7.4/67.png" id="2_dqg8g"]
+[ext_resource type="Texture2D" uid="uid://djh48uqdak4hh" path="res://assets/packs/pack2/output/atlas_10.4/68.png" id="3_dpu2h"]
+[ext_resource type="Texture2D" uid="uid://c6h8v5tp04e17" path="res://assets/packs/pack2/output/atlas_10.4/69.png" id="4_xiapc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bvpog"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dqg8g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dpu2h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xiapc")
+}],
+"loop": false,
+"name": &"default",
+"speed": 7.0
+}]
+
+[node name="HitHitEffect" type="Node2D"]
+script = ExtResource("1_rse7c")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-1, 12)
+sprite_frames = SubResource("SpriteFrames_bvpog")
+frame = 2
+frame_progress = 1.0

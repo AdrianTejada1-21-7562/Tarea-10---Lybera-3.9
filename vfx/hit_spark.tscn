@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://b15ulq3jd6l8c"]
+
+[node name="HitSpark" type="Node2D"]

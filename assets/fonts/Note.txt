@@ -1,0 +1,11 @@
+fonts/
+
+Es donde guardas las fuentes de texto que usará el juego.
+
+Por ejemplo: letras del HUD, menús o nombres de enemigos.
+
+Puede ser un archivo .ttf o .otf, como pixel_font.ttf.
+
+En Godot, cuando creas un Label o RichTextLabel, puedes cambiar su fuente (en el Inspector) y apuntar a una de aquí.
+
+Así logras que todo el texto del juego tenga un mismo estilo “pixel” o “fantasía”.

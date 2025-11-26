@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://60niekhngroe"]
+
+[ext_resource type="Script" uid="uid://cd7leob6sd3t5" path="res://data/world drop/world_item.gd" id="1_ka73r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_586wu"]
+size = Vector2(83, 83)
+
+[node name="WorldItem" type="Area2D"]
+z_index = 1
+collision_layer = 2
+script = ExtResource("1_ka73r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_586wu")
+debug_color = Color(9.1448425e-07, 0.63832045, 0.38454074, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]

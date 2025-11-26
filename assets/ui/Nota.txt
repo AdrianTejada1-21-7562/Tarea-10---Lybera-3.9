@@ -1,0 +1,11 @@
+ui/ (User Interface)
+
+Significa interfaz de usuario — todo lo que el jugador ve fuera del mundo del mapa:
+
+Botones: aceptar, cancelar, opciones, inventario.
+
+Ventanas y paneles: el recuadro del inventario, mapa, barra de vida/mana.
+
+Iconos e imágenes decorativas: monedas, espadas, corazones, etc.
+
+Nueve parches (9-patch textures): marcos que se estiran sin deformarse, como los bordes de una caja de texto o menú.

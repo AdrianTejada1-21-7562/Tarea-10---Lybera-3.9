@@ -1,0 +1,218 @@
+[gd_scene load_steps=23 format=3 uid="uid://bchlp5eji1m33"]
+
+[ext_resource type="Script" uid="uid://b8507t31w4hor" path="res://scenes/Menu/main_menu.gd" id="1_p7m1c"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="2_ymy3e"]
+[ext_resource type="Texture2D" uid="uid://d2sjw1t0etdpq" path="res://assets/packs/pack1/Mainmenu_CharacterAdd_100.png" id="3_n6xgq"]
+[ext_resource type="Texture2D" uid="uid://cq67u7vj7ly8" path="res://assets/packs/pack1/9gridbackdrop_paymentheader.png" id="5_xvd5r"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="6_gm3l1"]
+[ext_resource type="Texture2D" uid="uid://u0tyl0ywdmbj" path="res://assets/packs/pack1/button_back_idle_100.png" id="6_gs3bo"]
+[ext_resource type="Texture2D" uid="uid://cn6ybkpxqiwol" path="res://assets/packs/pack1/button_back_active_100.png" id="7_1omn4"]
+[ext_resource type="Texture2D" uid="uid://bl6328ca7iv7y" path="res://assets/packs/pack1/button_back_right_idle_100.png" id="8_1omn4"]
+[ext_resource type="Texture2D" uid="uid://0751el01jbic" path="res://assets/packs/pack1/button_back_right_active_100.png" id="9_gm3l1"]
+[ext_resource type="Texture2D" uid="uid://cr0ktyyshsv43" path="res://assets/packs/pack1/button_add_idle_100.png" id="10_7x3yx"]
+[ext_resource type="Texture2D" uid="uid://bway85uxl6wfr" path="res://assets/packs/pack1/button_add_active_100.png" id="11_rnqyn"]
+[ext_resource type="Texture2D" uid="uid://rx0btppr0h20" path="res://assets/packs/pack1/Settings_idle_100.png" id="13_p7m1c"]
+[ext_resource type="Texture2D" uid="uid://kef0k2022f8j" path="res://assets/packs/pack1/Settings_active_100.png" id="14_vy2io"]
+[ext_resource type="Texture2D" uid="uid://capvmlk7hqw13" path="res://assets/packs/pack1/Info_idle_100.png" id="15_xtkql"]
+[ext_resource type="Texture2D" uid="uid://h6fht37dislt" path="res://assets/packs/pack1/Info_active_100.png" id="16_skbq3"]
+[ext_resource type="PackedScene" uid="uid://di1tbrtl44lu6" path="res://scenes/Menu/options/options.tscn" id="17_skbq3"]
+[ext_resource type="Texture2D" uid="uid://cqk63rqvl6nc5" path="res://assets/packs/pack1/Exit_idle_100.png" id="17_xtkql"]
+[ext_resource type="PackedScene" uid="uid://bms0me2v0rjat" path="res://scenes/Menu/Information/information.tscn" id="18_6gbcu"]
+[ext_resource type="Texture2D" uid="uid://d4gubgga63rwh" path="res://assets/packs/pack1/Exit_active_100.png" id="18_skbq3"]
+[ext_resource type="PackedScene" uid="uid://doxi8woowrr2a" path="res://scenes/Menu/Privacy/privacy.tscn" id="19_cqf4b"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4h6l"]
+atlas = ExtResource("10_7x3yx")
+region = Rect2(0, 0, 74, 75)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p7m1c"]
+bg_color = Color(0.29803923, 0.27058825, 0.23529412, 0.78431374)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4509804, 0.3764706, 0.14509805, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="MainMenu" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_p7m1c")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="CanvasLayer"]
+custom_minimum_size = Vector2(64, 0)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -187.5
+offset_top = -155.0
+offset_right = 187.5
+offset_bottom = 155.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = ExtResource("2_ymy3e")
+
+[node name="CharacterAdd" type="TextureRect" parent="CanvasLayer/Panel"]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 4.0
+offset_right = 232.0
+offset_bottom = 98.0
+texture = ExtResource("3_n6xgq")
+
+[node name="Character_info" type="TextureRect" parent="CanvasLayer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -142.5
+offset_top = -36.0
+offset_right = 139.5
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_xvd5r")
+
+[node name="Label" type="Label" parent="CanvasLayer/Panel/Character_info"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_gm3l1")
+text = "¡Añadir character!"
+
+[node name="Character_info_left_buton" type="TextureButton" parent="CanvasLayer/Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+grow_vertical = 2
+texture_normal = ExtResource("6_gs3bo")
+texture_pressed = ExtResource("7_1omn4")
+texture_hover = ExtResource("7_1omn4")
+
+[node name="Character_info_right_buton" type="TextureButton" parent="CanvasLayer/Panel"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+texture_normal = ExtResource("8_1omn4")
+texture_pressed = ExtResource("9_gm3l1")
+texture_hover = ExtResource("9_gm3l1")
+
+[node name="Play_Button" type="TextureButton" parent="CanvasLayer/Panel"]
+layout_mode = 0
+offset_left = 148.0
+offset_top = 197.0
+offset_right = 222.0
+offset_bottom = 272.0
+texture_normal = SubResource("AtlasTexture_a4h6l")
+texture_pressed = ExtResource("11_rnqyn")
+texture_hover = ExtResource("11_rnqyn")
+
+[node name="configuration_button" type="TextureButton" parent="CanvasLayer"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -128.0
+offset_top = 6.0
+offset_right = -88.0
+offset_bottom = 46.0
+grow_horizontal = 0
+texture_normal = ExtResource("13_p7m1c")
+texture_pressed = ExtResource("14_vy2io")
+texture_hover = ExtResource("14_vy2io")
+
+[node name="information_button" type="TextureButton" parent="CanvasLayer"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -84.0
+offset_top = 6.0
+offset_right = -44.0
+offset_bottom = 46.0
+grow_horizontal = 0
+texture_normal = ExtResource("15_xtkql")
+texture_pressed = ExtResource("16_skbq3")
+texture_hover = ExtResource("16_skbq3")
+
+[node name="Privacy_policy_button" type="Button" parent="CanvasLayer"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -192.0
+offset_top = -25.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("6_gm3l1")
+theme_override_styles/normal = SubResource("StyleBoxFlat_p7m1c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_p7m1c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_p7m1c")
+theme_override_styles/focus = SubResource("StyleBoxFlat_p7m1c")
+text = "     Politicas de privacidad     "
+
+[node name="Sub-menu" type="Node" parent="CanvasLayer"]
+
+[node name="Options" parent="CanvasLayer/Sub-menu" instance=ExtResource("17_skbq3")]
+visible = false
+
+[node name="Information" parent="CanvasLayer/Sub-menu" instance=ExtResource("18_6gbcu")]
+
+[node name="Privacy" parent="CanvasLayer/Sub-menu" instance=ExtResource("19_cqf4b")]
+
+[node name="exit_button" type="TextureButton" parent="CanvasLayer"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -41.0
+offset_top = 6.0
+offset_right = -4.0
+offset_bottom = 43.0
+grow_horizontal = 0
+texture_normal = ExtResource("17_xtkql")
+texture_pressed = ExtResource("18_skbq3")
+texture_hover = ExtResource("18_skbq3")
+
+[connection signal="pressed" from="CanvasLayer/Panel/Play_Button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/configuration_button" to="." method="_on_configuration_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/information_button" to="." method="_on_information_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Privacy_policy_button" to="." method="_on_privacy_policy_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/exit_button" to="." method="_on_exit_button_pressed"]

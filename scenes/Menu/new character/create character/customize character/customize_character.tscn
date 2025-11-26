@@ -1,0 +1,239 @@
+[gd_scene load_steps=24 format=3 uid="uid://c81203lvrrnyk"]
+
+[ext_resource type="Script" uid="uid://cm47c6dqess7l" path="res://scenes/Menu/new character/create character/customize character/customize_character.gd" id="1_wwvma"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="3_sjd8y"]
+[ext_resource type="Texture2D" uid="uid://dj4sk15lckox7" path="res://assets/packs/pack1/9gridbackdrop_header.png" id="4_488rq"]
+[ext_resource type="Texture2D" uid="uid://c7ouwsbwbp4ys" path="res://assets/packs/pack1/9grid_textfield_usertext_Idle.png" id="5_m4u0a"]
+[ext_resource type="Texture2D" uid="uid://d2sjw1t0etdpq" path="res://assets/packs/pack1/Mainmenu_CharacterAdd_100.png" id="6_saajt"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="7_wc6x3"]
+[ext_resource type="Texture2D" uid="uid://b1chri852x17w" path="res://assets/packs/pack1/9grid_button_default_idle.png" id="8_r8lld"]
+[ext_resource type="Texture2D" uid="uid://u0tyl0ywdmbj" path="res://assets/packs/pack1/button_back_idle_100.png" id="10_y5smx"]
+[ext_resource type="Texture2D" uid="uid://cn6ybkpxqiwol" path="res://assets/packs/pack1/button_back_active_100.png" id="11_wm1iv"]
+[ext_resource type="Texture2D" uid="uid://jc3xmfe3aiga" path="res://assets/packs/pack1/9grid_textfield_listitem_idle.png" id="12_77bdq"]
+[ext_resource type="Texture2D" uid="uid://dwwutrleaolpd" path="res://assets/packs/pack1/9grid_textfield_listitem_highlighted_active.png" id="12_ejirg"]
+[ext_resource type="Texture2D" uid="uid://vjeu1efao5ma" path="res://assets/packs/pack1/9grid_textfield_listitem_active.png" id="13_ejirg"]
+[ext_resource type="Texture2D" uid="uid://bck2jgow4av4v" path="res://assets/packs/pack1/tile_backdrop_outfit-hair_100.png" id="13_jrrqd"]
+[ext_resource type="Texture2D" uid="uid://bfyqpa4xlx1g0" path="res://assets/packs/pack1/9grid_vocation_background_active.png" id="13_rkikk"]
+[ext_resource type="Texture2D" uid="uid://brdvygnhbbosb" path="res://assets/packs/pack1/tile_backdrop_outfit-face_100.png" id="14_s7yja"]
+[ext_resource type="Texture2D" uid="uid://d3dp8ma08y21d" path="res://assets/packs/pack1/tile_backdrop_outfit-body_100.png" id="15_wwvma"]
+[ext_resource type="Texture2D" uid="uid://dp6rx1k8ue35e" path="res://assets/packs/pack1/tile_backdrop_outfit-extras_100.png" id="16_rkikk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mbgjc"]
+texture = ExtResource("8_r8lld")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eea1x"]
+texture = ExtResource("13_rkikk")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gntm2"]
+texture = ExtResource("13_rkikk")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_77bdq"]
+texture = ExtResource("12_77bdq")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ejirg"]
+texture = ExtResource("12_ejirg")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pq0kc"]
+texture = ExtResource("13_ejirg")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[node name="Customize character" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wwvma")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -298.0
+offset_top = -151.0
+offset_right = 369.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("3_sjd8y")
+
+[node name="Description header" type="NinePatchRect" parent="Panel"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 6.0
+offset_right = 659.0
+offset_bottom = 43.0
+texture = ExtResource("4_488rq")
+patch_margin_left = 25
+patch_margin_top = 10
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Label" type="Label" parent="Panel/Description header"]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 7.0
+offset_right = 393.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("7_wc6x3")
+text = "Personaliza tu personaje"
+
+[node name="Information character" type="NinePatchRect" parent="Panel"]
+modulate = Color(1, 1, 1, 0.78431374)
+layout_mode = 0
+offset_left = 384.0
+offset_top = 56.0
+offset_right = 596.0
+offset_bottom = 239.0
+texture = ExtResource("5_m4u0a")
+patch_margin_left = 6
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="Texture Character" type="TextureRect" parent="Panel/Information character"]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 31.0
+offset_right = 155.0
+offset_bottom = 125.0
+texture = ExtResource("6_saajt")
+
+[node name="Button" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -42.0
+offset_right = -7.0
+offset_bottom = -5.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("7_wc6x3")
+theme_override_styles/normal = SubResource("StyleBoxTexture_mbgjc")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_eea1x")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gntm2")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_gntm2")
+theme_override_styles/focus = SubResource("StyleBoxTexture_gntm2")
+text = "Jugar ahora"
+
+[node name="back_buton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 444.0
+offset_top = -145.0
+offset_right = 484.0
+offset_bottom = -105.0
+grow_vertical = 2
+texture_normal = ExtResource("10_y5smx")
+texture_pressed = ExtResource("11_wm1iv")
+texture_hover = ExtResource("11_wm1iv")
+
+[node name="Version" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 78.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("7_wc6x3")
+text = "Version: 3.0"
+
+[node name="Description Character" type="VBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 444.0
+offset_top = 364.0
+offset_right = 782.0
+offset_bottom = 604.0
+
+[node name="Pelo Button" type="Button" parent="Description Character"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_fonts/font = ExtResource("7_wc6x3")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxTexture_77bdq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ejirg")
+theme_override_styles/focus = SubResource("StyleBoxTexture_pq0kc")
+text = "Pelo"
+icon = ExtResource("13_jrrqd")
+alignment = 0
+
+[node name="Pelo Button2" type="Button" parent="Description Character"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_fonts/font = ExtResource("7_wc6x3")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxTexture_77bdq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ejirg")
+theme_override_styles/focus = SubResource("StyleBoxTexture_pq0kc")
+text = "Cabeza"
+icon = ExtResource("14_s7yja")
+alignment = 0
+
+[node name="Pelo Button3" type="Button" parent="Description Character"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_fonts/font = ExtResource("7_wc6x3")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxTexture_77bdq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ejirg")
+theme_override_styles/focus = SubResource("StyleBoxTexture_pq0kc")
+text = "Cuerpo"
+icon = ExtResource("15_wwvma")
+alignment = 0
+
+[node name="Pelo Button4" type="Button" parent="Description Character"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_fonts/font = ExtResource("7_wc6x3")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxTexture_77bdq")
+theme_override_styles/hover = SubResource("StyleBoxTexture_ejirg")
+theme_override_styles/focus = SubResource("StyleBoxTexture_pq0kc")
+text = "Extras"
+icon = ExtResource("16_rkikk")
+alignment = 0
+
+[connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="back_buton" to="." method="_on_back_buton_pressed"]

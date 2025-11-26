@@ -1,0 +1,135 @@
+[gd_scene load_steps=9 format=3 uid="uid://7prl3qv7vm7e"]
+
+[ext_resource type="Script" uid="uid://dhifrgxjeweqy" path="res://scenes/player/death_menu.gd" id="1_lsy6g"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="1_w0gga"]
+[ext_resource type="Texture2D" uid="uid://dj4sk15lckox7" path="res://assets/packs/pack1/9gridbackdrop_header.png" id="2_lsy6g"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="3_v141m"]
+[ext_resource type="Texture2D" uid="uid://b1chri852x17w" path="res://assets/packs/pack1/9grid_button_default_idle.png" id="4_irden"]
+[ext_resource type="Texture2D" uid="uid://bfyqpa4xlx1g0" path="res://assets/packs/pack1/9grid_vocation_background_active.png" id="5_6royp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yi0sp"]
+texture = ExtResource("4_irden")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iks01"]
+texture = ExtResource("5_6royp")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[node name="DeathMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lsy6g")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -401.0
+offset_top = -374.0
+offset_right = 401.0
+offset_bottom = -59.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("1_w0gga")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Configuracion label" type="NinePatchRect" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_lsy6g")
+patch_margin_left = 25
+patch_margin_top = 10
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Label" type="Label" parent="Panel/MarginContainer/VBoxContainer/Configuracion label"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -69.0
+offset_top = -11.5
+offset_right = 69.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_v141m")
+text = "¡ESTAS MUERTO!"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "¡ESTAS MUERTO!"
+horizontal_alignment = 1
+
+[node name="Accept button" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -42.0
+offset_right = -7.0
+offset_bottom = -5.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_v141m")
+theme_override_styles/normal = SubResource("StyleBoxTexture_yi0sp")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_iks01")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iks01")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_iks01")
+theme_override_styles/focus = SubResource("StyleBoxTexture_iks01")
+text = "Aceptar"
+
+[node name="Back button" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -42.0
+offset_right = 138.0
+offset_bottom = -5.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_v141m")
+theme_override_styles/normal = SubResource("StyleBoxTexture_yi0sp")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_iks01")
+theme_override_styles/hover = SubResource("StyleBoxTexture_iks01")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_iks01")
+theme_override_styles/focus = SubResource("StyleBoxTexture_iks01")
+text = "Regresar"
+
+[connection signal="pressed" from="Panel/Accept button" to="." method="_on_accept_button_pressed"]
+[connection signal="pressed" from="Panel/Back button" to="." method="_on_back_button_pressed"]

@@ -1,0 +1,184 @@
+[gd_scene load_steps=20 format=3 uid="uid://e6kx0t7ea6r3"]
+
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="1_4qq66"]
+[ext_resource type="Script" uid="uid://13mjkengci0t" path="res://scenes/Menu/Game Menu/Marketplace/marketplace.gd" id="1_n1ao8"]
+[ext_resource type="Texture2D" uid="uid://dj4sk15lckox7" path="res://assets/packs/pack1/9gridbackdrop_header.png" id="2_n1ao8"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="3_06dam"]
+[ext_resource type="Texture2D" uid="uid://jc3xmfe3aiga" path="res://assets/packs/pack1/9grid_textfield_listitem_idle.png" id="4_q815g"]
+[ext_resource type="Texture2D" uid="uid://dwwutrleaolpd" path="res://assets/packs/pack1/9grid_textfield_listitem_highlighted_active.png" id="5_acjhy"]
+[ext_resource type="Texture2D" uid="uid://vjeu1efao5ma" path="res://assets/packs/pack1/9grid_textfield_listitem_active.png" id="6_euvfu"]
+[ext_resource type="Texture2D" uid="uid://b468lr7qg5mvh" path="res://assets/packs/pack2/atlas_5.4.png" id="7_s2bhc"]
+[ext_resource type="Texture2D" uid="uid://3t1lt8spj3v2" path="res://assets/packs/pack2/atlas_4.4.png" id="8_q3jad"]
+[ext_resource type="Texture2D" uid="uid://h77bapit0p44" path="res://assets/packs/pack1/tile_button_close_idle_100.png" id="9_yi1mo"]
+[ext_resource type="Texture2D" uid="uid://b1fitbb2k87pg" path="res://assets/packs/pack1/tile_button_close_active_100.png" id="10_a16dm"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_is3m2"]
+texture = ExtResource("4_q815g")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t6tuk"]
+texture = ExtResource("5_acjhy")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gcruh"]
+texture = ExtResource("6_euvfu")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1aqw5"]
+texture = ExtResource("6_euvfu")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_siykb"]
+atlas = ExtResource("7_s2bhc")
+region = Rect2(0, 291, 59, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qmotk"]
+atlas = ExtResource("7_s2bhc")
+region = Rect2(0, 222, 70, 68)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pyabq"]
+atlas = ExtResource("8_q3jad")
+region = Rect2(160, 79, 82, 73)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yp5wo"]
+atlas = ExtResource("7_s2bhc")
+region = Rect2(0, 222, 70, 68)
+
+[node name="Marketplace" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_n1ao8")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -401.0
+offset_top = -374.0
+offset_right = 401.0
+offset_bottom = 374.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("1_4qq66")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Configuracion label" type="NinePatchRect" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_n1ao8")
+patch_margin_left = 25
+patch_margin_top = 10
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Label" type="Label" parent="Panel/MarginContainer/VBoxContainer/Configuracion label"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -69.0
+offset_top = -11.5
+offset_right = 69.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_06dam")
+text = "Mercado"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="life insurance button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_is3m2")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_t6tuk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gcruh")
+theme_override_styles/focus = SubResource("StyleBoxTexture_1aqw5")
+text = "Impulsos, seguro de vida"
+icon = SubResource("AtlasTexture_siykb")
+alignment = 0
+expand_icon = true
+
+[node name="armour button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_is3m2")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_t6tuk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gcruh")
+theme_override_styles/focus = SubResource("StyleBoxTexture_1aqw5")
+text = "Armaduras y Armas"
+icon = SubResource("AtlasTexture_qmotk")
+alignment = 0
+expand_icon = true
+
+[node name="islands button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_is3m2")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_t6tuk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gcruh")
+theme_override_styles/focus = SubResource("StyleBoxTexture_1aqw5")
+text = "Islas"
+icon = SubResource("AtlasTexture_pyabq")
+alignment = 0
+expand_icon = true
+
+[node name="pack pets button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_is3m2")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_t6tuk")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gcruh")
+theme_override_styles/focus = SubResource("StyleBoxTexture_1aqw5")
+text = "Suministros para mascotas"
+icon = SubResource("AtlasTexture_yp5wo")
+alignment = 0
+expand_icon = true
+
+[node name="Exit menu button" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -62.0
+offset_top = 10.0
+offset_right = -22.0
+offset_bottom = 50.0
+grow_horizontal = 0
+texture_normal = ExtResource("9_yi1mo")
+texture_pressed = ExtResource("10_a16dm")
+texture_hover = ExtResource("10_a16dm")
+
+[connection signal="pressed" from="Panel/Exit menu button" to="." method="_on_exit_menu_button_pressed"]

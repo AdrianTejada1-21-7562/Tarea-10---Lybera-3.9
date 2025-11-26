@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dse2lsd3uuil8"]
+
+[ext_resource type="Script" path="res://ui/vfx/DamageNumberLayer.gd" id="1_g2bk0"]
+[ext_resource type="Script" path="res://scenes/worlds/WorldAudio.gd" id="2_audio"]
+
+[node name="World_X" type="Node2D"]
+
+[node name="map" type="Node" parent="."]
+
+[node name="Tilemap_Ground" type="TileMapLayer" parent="map"]
+
+[node name="Tilemap_Decoration" type="TileMapLayer" parent="map"]
+
+[node name="Tilemap_walls_1" type="TileMapLayer" parent="map"]
+
+[node name="Tilemap_walls_2" type="TileMapLayer" parent="map"]
+
+[node name="Tilemap_top" type="TileMapLayer" parent="map"]
+
+[node name="DamageNumberLayer" type="Node2D" parent="."]
+script = ExtResource("1_g2bk0")
+
+[node name="WorldAudio" type="Node" parent="."]
+script = ExtResource("2_audio")
+music_name = "ambience_countryside_loop"

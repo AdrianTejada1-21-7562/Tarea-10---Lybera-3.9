@@ -1,0 +1,231 @@
+[gd_scene load_steps=25 format=3 uid="uid://bj1og0f7fmgj8"]
+
+[ext_resource type="Script" uid="uid://bkwoag152x7xb" path="res://scenes/Menu/Game Menu/Information character menu/information_character_menu.gd" id="1_8b1ob"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="1_mvj83"]
+[ext_resource type="Texture2D" uid="uid://dj4sk15lckox7" path="res://assets/packs/pack1/9gridbackdrop_header.png" id="2_8b1ob"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="3_eenv0"]
+[ext_resource type="Texture2D" uid="uid://jc3xmfe3aiga" path="res://assets/packs/pack1/9grid_textfield_listitem_idle.png" id="4_52c2h"]
+[ext_resource type="Texture2D" uid="uid://dwwutrleaolpd" path="res://assets/packs/pack1/9grid_textfield_listitem_highlighted_active.png" id="5_afbfp"]
+[ext_resource type="Texture2D" uid="uid://vjeu1efao5ma" path="res://assets/packs/pack1/9grid_textfield_listitem_active.png" id="6_hna6t"]
+[ext_resource type="Texture2D" uid="uid://b468lr7qg5mvh" path="res://assets/packs/pack2/atlas_5.4.png" id="7_ln51c"]
+[ext_resource type="Texture2D" uid="uid://n4qt2gwblgks" path="res://assets/packs/pack2/atlas_2.4.png" id="7_mvj83"]
+[ext_resource type="Texture2D" uid="uid://3t1lt8spj3v2" path="res://assets/packs/pack2/atlas_4.4.png" id="8_8b1ob"]
+[ext_resource type="Texture2D" uid="uid://dcoa12pen6y3f" path="res://assets/packs/pack2/atlas_1.4.png" id="9_eenv0"]
+[ext_resource type="Texture2D" uid="uid://h77bapit0p44" path="res://assets/packs/pack1/tile_button_close_idle_100.png" id="11_40hs2"]
+[ext_resource type="Texture2D" uid="uid://b1fitbb2k87pg" path="res://assets/packs/pack1/tile_button_close_active_100.png" id="12_eu7wu"]
+[ext_resource type="Texture2D" uid="uid://u0tyl0ywdmbj" path="res://assets/packs/pack1/button_back_idle_100.png" id="14_52c2h"]
+[ext_resource type="Texture2D" uid="uid://cn6ybkpxqiwol" path="res://assets/packs/pack1/button_back_active_100.png" id="15_afbfp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cdp7h"]
+texture = ExtResource("4_52c2h")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2qv1y"]
+texture = ExtResource("5_afbfp")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tav2b"]
+texture = ExtResource("6_hna6t")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wa0ne"]
+texture = ExtResource("6_hna6t")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fddgr"]
+atlas = ExtResource("7_mvj83")
+region = Rect2(0, 404, 77, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52c2h"]
+atlas = ExtResource("8_8b1ob")
+region = Rect2(307, 439, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_afbfp"]
+atlas = ExtResource("7_mvj83")
+region = Rect2(0, 244, 75, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hna6t"]
+atlas = ExtResource("9_eenv0")
+region = Rect2(333, 166, 82, 77)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jynfs"]
+atlas = ExtResource("7_ln51c")
+region = Rect2(145, 0, 76, 64)
+
+[node name="InformationCharacterMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8b1ob")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -401.0
+offset_top = -374.0
+offset_right = 401.0
+offset_bottom = 374.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("1_mvj83")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Configuracion label" type="NinePatchRect" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_8b1ob")
+patch_margin_left = 25
+patch_margin_top = 10
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Label" type="Label" parent="Panel/MarginContainer/VBoxContainer/Configuracion label"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -69.0
+offset_top = -11.5
+offset_right = 69.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_eenv0")
+text = "Informacion del personaje"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Estado" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_cdp7h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2qv1y")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tav2b")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wa0ne")
+text = "Estado"
+icon = SubResource("AtlasTexture_fddgr")
+alignment = 0
+expand_icon = true
+
+[node name="Help button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_cdp7h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2qv1y")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tav2b")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wa0ne")
+text = "Atributos"
+icon = SubResource("AtlasTexture_52c2h")
+alignment = 0
+expand_icon = true
+
+[node name="Options button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_cdp7h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2qv1y")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tav2b")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wa0ne")
+text = "Habilidades"
+icon = SubResource("AtlasTexture_afbfp")
+alignment = 0
+expand_icon = true
+
+[node name="Close button" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_cdp7h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2qv1y")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tav2b")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wa0ne")
+text = "Estadistica de los monstruos
+"
+icon = SubResource("AtlasTexture_hna6t")
+alignment = 0
+expand_icon = true
+
+[node name="Close button2" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_cdp7h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2qv1y")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tav2b")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wa0ne")
+text = "Mascotas"
+icon = SubResource("AtlasTexture_hna6t")
+alignment = 0
+expand_icon = true
+
+[node name="Close button3" type="Button" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_cdp7h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2qv1y")
+theme_override_styles/hover = SubResource("StyleBoxTexture_tav2b")
+theme_override_styles/focus = SubResource("StyleBoxTexture_wa0ne")
+text = "Misiones
+"
+icon = SubResource("AtlasTexture_jynfs")
+alignment = 0
+expand_icon = true
+
+[node name="Close Button" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -62.0
+offset_top = 10.0
+offset_right = -22.0
+offset_bottom = 50.0
+grow_horizontal = 0
+texture_normal = ExtResource("11_40hs2")
+texture_pressed = ExtResource("12_eu7wu")
+texture_hover = ExtResource("12_eu7wu")
+
+[node name="back_button" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 28.0
+offset_top = -367.0
+offset_right = 68.0
+offset_bottom = -327.0
+grow_vertical = 2
+texture_normal = ExtResource("14_52c2h")
+texture_pressed = ExtResource("15_afbfp")
+texture_hover = ExtResource("15_afbfp")
+
+[connection signal="pressed" from="Panel/Close Button" to="." method="_on_close_button_pressed"]
+[connection signal="pressed" from="Panel/back_button" to="." method="_on_back_button_pressed"]

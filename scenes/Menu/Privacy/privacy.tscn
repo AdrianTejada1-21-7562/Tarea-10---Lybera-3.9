@@ -1,0 +1,132 @@
+[gd_scene load_steps=11 format=3 uid="uid://doxi8woowrr2a"]
+
+[ext_resource type="Script" uid="uid://e3oouks2q325" path="res://scenes/Menu/Privacy/privacy.gd" id="1_4dlu0"]
+[ext_resource type="Texture2D" uid="uid://dj4sk15lckox7" path="res://assets/packs/pack1/9gridbackdrop_header.png" id="2_qebn6"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="3_vpcwb"]
+[ext_resource type="Texture2D" uid="uid://b1chri852x17w" path="res://assets/packs/pack1/9grid_button_default_idle.png" id="4_4dlu0"]
+[ext_resource type="Texture2D" uid="uid://bfyqpa4xlx1g0" path="res://assets/packs/pack1/9grid_vocation_background_active.png" id="5_oqqik"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="6_g27ia"]
+[ext_resource type="Texture2D" uid="uid://u0tyl0ywdmbj" path="res://assets/packs/pack1/button_back_idle_100.png" id="7_370yj"]
+[ext_resource type="Texture2D" uid="uid://cn6ybkpxqiwol" path="res://assets/packs/pack1/button_back_active_100.png" id="8_lqq4h"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mlt3g"]
+texture = ExtResource("4_4dlu0")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bj86j"]
+texture = ExtResource("5_oqqik")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[node name="Privacy" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+visible = false
+script = ExtResource("1_4dlu0")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -401.0
+offset_top = -374.0
+offset_right = 401.0
+offset_bottom = 374.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("3_vpcwb")
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel"]
+custom_minimum_size = Vector2(10, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Configuracion label" type="NinePatchRect" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+texture = ExtResource("2_qebn6")
+patch_margin_left = 25
+patch_margin_top = 10
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Label" type="Label" parent="Panel/MarginContainer/VBoxContainer/Configuracion label"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -69.0
+offset_top = -11.5
+offset_right = 69.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_g27ia")
+text = "Politicas de privacidad"
+
+[node name="Label" type="Label" parent="Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "En desarrollo"
+
+[node name="Accept button" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -42.0
+offset_right = -7.0
+offset_bottom = -5.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("6_g27ia")
+theme_override_styles/normal = SubResource("StyleBoxTexture_mlt3g")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_bj86j")
+theme_override_styles/hover = SubResource("StyleBoxTexture_bj86j")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_bj86j")
+theme_override_styles/focus = SubResource("StyleBoxTexture_bj86j")
+text = "Aceptar"
+
+[node name="back_button" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 28.0
+offset_top = -367.0
+offset_right = 68.0
+offset_bottom = -327.0
+grow_vertical = 2
+texture_normal = ExtResource("7_370yj")
+texture_pressed = ExtResource("8_lqq4h")
+texture_hover = ExtResource("8_lqq4h")
+
+[connection signal="pressed" from="Panel/Accept button" to="." method="_on_accept_button_pressed"]
+[connection signal="pressed" from="Panel/back_button" to="." method="_on_back_button_pressed"]

@@ -1,0 +1,36 @@
+[gd_scene load_steps=7 format=3 uid="uid://xe53328ifd77"]
+
+[ext_resource type="Script" uid="uid://daf8dcuundh5u" path="res://vfx/Fire Hit Effect/FireHitEffect.gd" id="1_rse7c"]
+[ext_resource type="Texture2D" uid="uid://bcv13lwogfhtg" path="res://assets/packs/pack2/output/atlas_9.4/51.png" id="2_1waxm"]
+[ext_resource type="Texture2D" uid="uid://c1txknbnftpu8" path="res://assets/packs/pack2/output/atlas_10.4/52.png" id="3_jcjjm"]
+[ext_resource type="Texture2D" uid="uid://cp5y757kygqeg" path="res://assets/packs/pack2/output/atlas_10.4/53.png" id="4_iigxq"]
+[ext_resource type="Texture2D" uid="uid://dc1ue43wbh4wn" path="res://assets/packs/pack2/output/atlas_9.4/54.png" id="5_6ouhu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bvpog"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_1waxm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jcjjm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_iigxq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6ouhu")
+}],
+"loop": false,
+"name": &"default",
+"speed": 7.0
+}]
+
+[node name="SoulHitEffect" type="Node2D"]
+script = ExtResource("1_rse7c")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-1, 12)
+sprite_frames = SubResource("SpriteFrames_bvpog")
+frame = 3
+frame_progress = 1.0

@@ -1,0 +1,16 @@
+[gd_resource type="InventoryDatabase" load_steps=3 format=3 uid="uid://b4or2bn4tchk3"]
+
+[ext_resource type="Texture2D" uid="uid://n0nna1i8wkur" path="res://assets/packs/pack20/atlas_11.4/542.png" id="1_mgiwi"]
+
+[sub_resource type="ItemDefinition" id="ItemDefinition_jkui3"]
+id = "542"
+can_stack = false
+max_stack = 1
+name = "Chili stick"
+icon = ExtResource("1_mgiwi")
+description = "Atribute: 0
+Mana: 1
+Damage: fire 8-13"
+
+[resource]
+items = Array[ItemDefinition]([SubResource("ItemDefinition_jkui3")])

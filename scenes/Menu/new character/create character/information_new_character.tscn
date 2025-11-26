@@ -1,0 +1,206 @@
+[gd_scene load_steps=17 format=3 uid="uid://d2xpwcum1i2cf"]
+
+[ext_resource type="Script" uid="uid://dih6i4rsiwx4a" path="res://scenes/Menu/new character/create character/information_new_character.gd" id="1_oeobi"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="2_oeobi"]
+[ext_resource type="Texture2D" uid="uid://dj4sk15lckox7" path="res://assets/packs/pack1/9gridbackdrop_header.png" id="3_0cfq6"]
+[ext_resource type="Texture2D" uid="uid://c7ouwsbwbp4ys" path="res://assets/packs/pack1/9grid_textfield_usertext_Idle.png" id="4_l0vdw"]
+[ext_resource type="Texture2D" uid="uid://d2sjw1t0etdpq" path="res://assets/packs/pack1/Mainmenu_CharacterAdd_100.png" id="5_eea1x"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="6_xjabf"]
+[ext_resource type="Texture2D" uid="uid://b1chri852x17w" path="res://assets/packs/pack1/9grid_button_default_idle.png" id="7_r77le"]
+[ext_resource type="Texture2D" uid="uid://bfyqpa4xlx1g0" path="res://assets/packs/pack1/9grid_vocation_background_active.png" id="9_0cfq6"]
+[ext_resource type="Texture2D" uid="uid://u0tyl0ywdmbj" path="res://assets/packs/pack1/button_back_idle_100.png" id="9_a4eam"]
+[ext_resource type="Texture2D" uid="uid://cn6ybkpxqiwol" path="res://assets/packs/pack1/button_back_active_100.png" id="10_j1af0"]
+[ext_resource type="Texture2D" uid="uid://cncxggmntarlx" path="res://assets/packs/pack1/9grid_textfield_usertext_Active.png" id="10_l0vdw"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mbgjc"]
+texture = ExtResource("7_r77le")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_eea1x"]
+texture = ExtResource("9_0cfq6")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gntm2"]
+texture = ExtResource("9_0cfq6")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xjabf"]
+texture = ExtResource("4_l0vdw")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r77le"]
+texture = ExtResource("10_l0vdw")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[node name="Information new character" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oeobi")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -298.0
+offset_top = -151.0
+offset_right = 369.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("2_oeobi")
+
+[node name="Description header" type="NinePatchRect" parent="Panel"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 6.0
+offset_right = 659.0
+offset_bottom = 43.0
+texture = ExtResource("3_0cfq6")
+patch_margin_left = 25
+patch_margin_top = 10
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Label" type="Label" parent="Panel/Description header"]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 7.0
+offset_right = 393.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("6_xjabf")
+text = "Nuevo personaje"
+
+[node name="Information character" type="NinePatchRect" parent="Panel"]
+modulate = Color(1, 1, 1, 0.78431374)
+layout_mode = 0
+offset_left = 384.0
+offset_top = 56.0
+offset_right = 596.0
+offset_bottom = 239.0
+texture = ExtResource("4_l0vdw")
+patch_margin_left = 6
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="Texture Character" type="TextureRect" parent="Panel/Information character"]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 17.0
+offset_right = 155.0
+offset_bottom = 111.0
+texture = ExtResource("5_eea1x")
+
+[node name="Label" type="Label" parent="Panel/Information character"]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 128.0
+offset_right = 149.0
+offset_bottom = 169.0
+theme_override_fonts/font = ExtResource("6_xjabf")
+text = "NOMBRE
+PROFESION"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -42.0
+offset_right = -7.0
+offset_bottom = -5.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("6_xjabf")
+theme_override_styles/normal = SubResource("StyleBoxTexture_mbgjc")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_eea1x")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gntm2")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_gntm2")
+theme_override_styles/focus = SubResource("StyleBoxTexture_gntm2")
+text = "Siguiente"
+
+[node name="Description Character" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 56.0
+offset_right = 346.0
+offset_bottom = 239.0
+
+[node name="Name Character" type="LineEdit" parent="Panel/Description Character"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_xjabf")
+theme_override_styles/normal = SubResource("StyleBoxTexture_xjabf")
+theme_override_styles/read_only = SubResource("StyleBoxTexture_r77le")
+theme_override_styles/focus = SubResource("StyleBoxTexture_r77le")
+placeholder_text = "Nombre"
+
+[node name="Password character" type="LineEdit" parent="Panel/Description Character"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_xjabf")
+theme_override_styles/normal = SubResource("StyleBoxTexture_xjabf")
+theme_override_styles/read_only = SubResource("StyleBoxTexture_r77le")
+theme_override_styles/focus = SubResource("StyleBoxTexture_r77le")
+placeholder_text = "Introduce la contraseña"
+
+[node name="Repeat password" type="LineEdit" parent="Panel/Description Character"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("6_xjabf")
+theme_override_styles/normal = SubResource("StyleBoxTexture_xjabf")
+theme_override_styles/read_only = SubResource("StyleBoxTexture_r77le")
+theme_override_styles/focus = SubResource("StyleBoxTexture_r77le")
+placeholder_text = "Repite la contraseña"
+
+[node name="back_buton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 444.0
+offset_top = -145.0
+offset_right = 484.0
+offset_bottom = -105.0
+grow_vertical = 2
+texture_normal = ExtResource("9_a4eam")
+texture_pressed = ExtResource("10_j1af0")
+texture_hover = ExtResource("10_j1af0")
+
+[node name="Version" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 78.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("6_xjabf")
+text = "Version: 3.0"
+
+[connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="back_buton" to="." method="_on_back_buton_pressed"]

@@ -1,0 +1,217 @@
+[gd_scene load_steps=20 format=3 uid="uid://ddkcsxjqmy07e"]
+
+[ext_resource type="Texture2D" uid="uid://cr1nfxu5w54vu" path="res://assets/packs/pack1/backdrop_menuscreen_100.png" id="2_hfv4h"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="3_7adrk"]
+[ext_resource type="Texture2D" uid="uid://d2sjw1t0etdpq" path="res://assets/packs/pack1/Mainmenu_CharacterAdd_100.png" id="4_unmbg"]
+[ext_resource type="Texture2D" uid="uid://cq67u7vj7ly8" path="res://assets/packs/pack1/9gridbackdrop_paymentheader.png" id="5_4c5hh"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="6_ymsfc"]
+[ext_resource type="Texture2D" uid="uid://u0tyl0ywdmbj" path="res://assets/packs/pack1/button_back_idle_100.png" id="7_3357r"]
+[ext_resource type="Texture2D" uid="uid://cn6ybkpxqiwol" path="res://assets/packs/pack1/button_back_active_100.png" id="8_1mph1"]
+[ext_resource type="Texture2D" uid="uid://bl6328ca7iv7y" path="res://assets/packs/pack1/button_back_right_idle_100.png" id="9_jt0s1"]
+[ext_resource type="Texture2D" uid="uid://0751el01jbic" path="res://assets/packs/pack1/button_back_right_active_100.png" id="10_r4px8"]
+[ext_resource type="Texture2D" uid="uid://cr0ktyyshsv43" path="res://assets/packs/pack1/button_add_idle_100.png" id="11_sfos2"]
+[ext_resource type="Texture2D" uid="uid://bway85uxl6wfr" path="res://assets/packs/pack1/button_add_active_100.png" id="12_l5em8"]
+[ext_resource type="Texture2D" uid="uid://rx0btppr0h20" path="res://assets/packs/pack1/Settings_idle_100.png" id="13_geqyy"]
+[ext_resource type="Texture2D" uid="uid://kef0k2022f8j" path="res://assets/packs/pack1/Settings_active_100.png" id="14_rcnh4"]
+[ext_resource type="Texture2D" uid="uid://capvmlk7hqw13" path="res://assets/packs/pack1/Info_idle_100.png" id="15_vkwc8"]
+[ext_resource type="Texture2D" uid="uid://h6fht37dislt" path="res://assets/packs/pack1/Info_active_100.png" id="16_jjsub"]
+[ext_resource type="Texture2D" uid="uid://cqk63rqvl6nc5" path="res://assets/packs/pack1/Exit_idle_100.png" id="17_in4uh"]
+[ext_resource type="Texture2D" uid="uid://d4gubgga63rwh" path="res://assets/packs/pack1/Exit_active_100.png" id="18_kjkn5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4h6l"]
+atlas = ExtResource("11_sfos2")
+region = Rect2(0, 0, 74, 75)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p7m1c"]
+bg_color = Color(0.29803923, 0.27058825, 0.23529412, 0.78431374)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.4509804, 0.3764706, 0.14509805, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Choose Character" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_hfv4h")
+expand_mode = 1
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -186.0
+offset_top = -140.0
+offset_right = 189.0
+offset_bottom = 170.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("3_7adrk")
+
+[node name="CharacterAdd" type="TextureRect" parent="Panel"]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 4.0
+offset_right = 232.0
+offset_bottom = 98.0
+texture = ExtResource("4_unmbg")
+
+[node name="Character_info" type="TextureRect" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -142.5
+offset_top = -36.0
+offset_right = 139.5
+offset_bottom = 34.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_4c5hh")
+
+[node name="Label" type="Label" parent="Panel/Character_info"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_ymsfc")
+text = "¡Añadir character!"
+
+[node name="Character_info_left_buton" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 40.0
+offset_bottom = 20.0
+grow_vertical = 2
+texture_normal = ExtResource("7_3357r")
+texture_pressed = ExtResource("8_1mph1")
+
+[node name="Character_info_right_buton" type="TextureButton" parent="Panel"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+texture_normal = ExtResource("9_jt0s1")
+texture_pressed = ExtResource("10_r4px8")
+
+[node name="Play_Button" type="TextureButton" parent="Panel"]
+layout_mode = 0
+offset_left = 148.0
+offset_top = 197.0
+offset_right = 222.0
+offset_bottom = 272.0
+texture_normal = SubResource("AtlasTexture_a4h6l")
+texture_pressed = ExtResource("12_l5em8")
+
+[node name="configuration_button" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -128.0
+offset_top = 6.0
+offset_right = -88.0
+offset_bottom = 46.0
+grow_horizontal = 0
+texture_normal = ExtResource("13_geqyy")
+texture_pressed = ExtResource("14_rcnh4")
+
+[node name="information_button" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -84.0
+offset_top = 6.0
+offset_right = -44.0
+offset_bottom = 46.0
+grow_horizontal = 0
+texture_normal = ExtResource("15_vkwc8")
+texture_pressed = ExtResource("16_jjsub")
+
+[node name="Privacy_policy_button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -192.0
+offset_top = -25.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("6_ymsfc")
+theme_override_styles/normal = SubResource("StyleBoxFlat_p7m1c")
+text = "     Politicas de privacidad     "
+
+[node name="exit_button" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -41.0
+offset_top = 6.0
+offset_right = -4.0
+offset_bottom = 43.0
+grow_horizontal = 0
+texture_normal = ExtResource("17_in4uh")
+texture_pressed = ExtResource("18_kjkn5")
+
+[node name="Version" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 78.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("6_ymsfc")
+text = "Version: 3.0"
+
+[connection signal="pressed" from="Panel/Play_Button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="configuration_button" to="." method="_on_configuration_button_pressed"]
+[connection signal="pressed" from="information_button" to="." method="_on_information_button_pressed"]
+[connection signal="pressed" from="Privacy_policy_button" to="." method="_on_privacy_policy_button_pressed"]
+[connection signal="pressed" from="exit_button" to="." method="_on_exit_button_pressed"]

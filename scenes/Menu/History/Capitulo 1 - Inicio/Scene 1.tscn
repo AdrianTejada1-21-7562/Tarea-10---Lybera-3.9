@@ -1,0 +1,94 @@
+[gd_scene load_steps=7 format=3 uid="uid://eth8llrmxc5i"]
+
+[ext_resource type="Script" uid="uid://3seexngo06eq" path="res://scenes/Menu/History/Capitulo 1 - Inicio/scene_1.gd" id="1_x8apx"]
+[ext_resource type="Texture2D" uid="uid://jc3xmfe3aiga" path="res://assets/packs/pack1/9grid_textfield_listitem_idle.png" id="2_5f656"]
+[ext_resource type="Texture2D" uid="uid://h4mbmw08jsm0" path="res://assets/packs/pack1/backdrop_comicpanels_1_100.png" id="3_5f656"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="4_tpdr5"]
+[ext_resource type="Texture2D" uid="uid://bl6328ca7iv7y" path="res://assets/packs/pack1/button_back_right_idle_100.png" id="7_e2w0p"]
+[ext_resource type="Texture2D" uid="uid://0751el01jbic" path="res://assets/packs/pack1/button_back_right_active_100.png" id="8_yumg0"]
+
+[node name="Scene 1" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_x8apx")
+
+[node name="background2" type="NinePatchRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -722.0
+offset_top = 68.0
+offset_right = 722.0
+offset_bottom = 372.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_5f656")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Label" type="Label" parent="background2"]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 88.0
+offset_right = 1275.0
+offset_bottom = 280.0
+theme_override_fonts/font = ExtResource("4_tpdr5")
+theme_override_font_sizes/font_size = 32
+text = "Fuerzas oscuras se alzan sobre la pacífica tierra de Áurea, una pequeña isla bañada por el océano de Lybera. El rey Ayion, desesperado por salvar a su pueblo, ha convocado a todos los héroes del reino. Pero incluso su voz, fuerte y noble, parece temblar ante la sombra que se aproxima..."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="background2"]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 5.0
+offset_right = 1275.0
+offset_bottom = 88.0
+theme_override_fonts/font = ExtResource("4_tpdr5")
+theme_override_font_sizes/font_size = 48
+text = "El llamado del rey Ayion"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Scene picture" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -194.0
+offset_top = -342.0
+offset_right = 138.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_5f656")
+
+[node name="Character_info_right_buton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -98.0
+offset_top = -20.0
+offset_right = -58.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_e2w0p")
+texture_pressed = ExtResource("8_yumg0")
+
+[connection signal="pressed" from="Character_info_right_buton" to="." method="_on_character_info_right_buton_pressed"]

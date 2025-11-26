@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=4 uid="uid://b41krxw0i4qnh"]
+
+[ext_resource type="Script" path="res://scenes/teleportation/TeleportEntrance.gd" id="1_lv1ue"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4aj7"]
+size = Vector2(64, 64)
+
+[node name="TeleportEntrance" type="Area2D"]
+script = ExtResource("1_lv1ue")
+monitorable = true
+monitoring = true
+collision_layer = 1
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_g4aj7")
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+color = Color(1, 0.9, 0, 0.35)
+polygon = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+[node name="SpawnMarker" type="Marker2D" parent="."]
+position = Vector2(0, -48)

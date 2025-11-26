@@ -1,0 +1,288 @@
+[gd_scene load_steps=46 format=3 uid="uid://dmumqe8yy6wxc"]
+
+[ext_resource type="Script" uid="uid://cqhejmvlxg3sd" path="res://scenes/enemies/Hellhound/enemies_hellhound.gd" id="1_jkxai"]
+[ext_resource type="Texture2D" uid="uid://bh3fuywwff4ip" path="res://assets/packs/pack22/output/atlas_9.4/426.png" id="2_dh1k2"]
+[ext_resource type="Texture2D" uid="uid://d152a4fyxemwj" path="res://assets/packs/pack22/output/atlas_9.4/427.png" id="3_hm3wb"]
+[ext_resource type="Texture2D" uid="uid://brd0jydyb1dm5" path="res://assets/packs/pack22/output/atlas_9.4/428.png" id="4_p2wfg"]
+[ext_resource type="Texture2D" uid="uid://ci3hc72q0muth" path="res://assets/packs/pack22/output/atlas_8.4/422.png" id="5_wfwu6"]
+[ext_resource type="Texture2D" uid="uid://oepwene0xecu" path="res://assets/packs/pack22/output/atlas_8.4/423.png" id="6_yee5f"]
+[ext_resource type="Texture2D" uid="uid://b0nkyngve65hr" path="res://assets/packs/pack22/output/atlas_4.4/424.png" id="7_03m0x"]
+[ext_resource type="Texture2D" uid="uid://hg7hvc4867wj" path="res://assets/packs/pack22/output/atlas_7.4/430.png" id="8_op30q"]
+[ext_resource type="Texture2D" uid="uid://cgf64ouoy6l6a" path="res://assets/packs/pack22/output/atlas_8.4/431.png" id="9_qqc1j"]
+[ext_resource type="Texture2D" uid="uid://d05dwty3sqphx" path="res://assets/packs/pack22/output/atlas_4.4/432.png" id="10_syjjy"]
+[ext_resource type="Texture2D" uid="uid://ddfy5ux5463yn" path="res://assets/packs/pack22/output/atlas_4.4/391.png" id="11_d2pgi"]
+[ext_resource type="Texture2D" uid="uid://cghlkled8441q" path="res://assets/packs/pack22/output/atlas_4.4/419.png" id="12_jx3qw"]
+[ext_resource type="Texture2D" uid="uid://crr7mri7x46ad" path="res://assets/packs/pack22/output/atlas_6.4/420.png" id="13_8plmg"]
+[ext_resource type="Texture2D" uid="uid://do2oukhwnnq51" path="res://assets/packs/pack22/output/atlas_9.4/409.png" id="14_8i8eq"]
+[ext_resource type="Texture2D" uid="uid://dl7ua87lt8pus" path="res://assets/packs/pack22/output/atlas_7.4/414.png" id="15_35gv6"]
+[ext_resource type="Texture2D" uid="uid://buim1d0hvs8j5" path="res://assets/packs/pack22/output/atlas_7.4/402.png" id="16_42ohk"]
+[ext_resource type="Texture2D" uid="uid://2aput8hwr17a" path="res://assets/packs/pack22/output/atlas_8.4/397.png" id="17_2br7s"]
+[ext_resource type="Texture2D" uid="uid://b0bdwew4uw68g" path="res://assets/packs/pack22/output/atlas_9.4/406.png" id="18_3nim2"]
+[ext_resource type="Texture2D" uid="uid://dgqt151sx076e" path="res://assets/packs/pack22/output/atlas_9.4/407.png" id="19_nx2ye"]
+[ext_resource type="Texture2D" uid="uid://bl7tqxr4k8vpd" path="res://assets/packs/pack22/output/atlas_9.4/408.png" id="20_asbvw"]
+[ext_resource type="Texture2D" uid="uid://qwkqdxkm2ak7" path="res://assets/packs/pack22/output/atlas_9.4/410.png" id="21_285a0"]
+[ext_resource type="Texture2D" uid="uid://d0gugvg47n3y4" path="res://assets/packs/pack22/output/atlas_6.4/393.png" id="22_qme6y"]
+[ext_resource type="Texture2D" uid="uid://b7hajg40hhpro" path="res://assets/packs/pack22/output/atlas_6.4/412.png" id="23_1b1yv"]
+[ext_resource type="Texture2D" uid="uid://bueaigsreuxea" path="res://assets/packs/pack22/output/atlas_6.4/415.png" id="24_eveon"]
+[ext_resource type="Texture2D" uid="uid://ccygjuesxd2r1" path="res://assets/packs/pack22/output/atlas_6.4/417.png" id="25_dc8v7"]
+[ext_resource type="Texture2D" uid="uid://c620kuqdb6icn" path="res://assets/packs/pack22/output/atlas_7.4/401.png" id="26_djvmq"]
+[ext_resource type="Texture2D" uid="uid://4ssfjf4s2s4d" path="res://assets/packs/pack22/output/atlas_7.4/403.png" id="27_nwslh"]
+[ext_resource type="Texture2D" uid="uid://c2f87521p2xmm" path="res://assets/packs/pack22/output/atlas_7.4/404.png" id="28_48ua6"]
+[ext_resource type="Texture2D" uid="uid://dqs2l5mpr6883" path="res://assets/packs/pack22/output/atlas_9.4/394.png" id="29_0vwpk"]
+[ext_resource type="Texture2D" uid="uid://dskh5uvyulg4a" path="res://assets/packs/pack22/output/atlas_9.4/395.png" id="30_cssfg"]
+[ext_resource type="Texture2D" uid="uid://bi70pteoratyh" path="res://assets/packs/pack22/output/atlas_9.4/396.png" id="31_k1lfj"]
+[ext_resource type="Texture2D" uid="uid://n2naujd74gwp" path="res://assets/packs/pack22/output/atlas_9.4/398.png" id="32_ig6pl"]
+[ext_resource type="Texture2D" uid="uid://bqrm4hyh1ufpy" path="res://assets/packs/pack22/output/atlas_9.4/399.png" id="33_m4ejw"]
+[ext_resource type="Script" uid="uid://bmduq5k8yxd7u" path="res://core/components/HealthComponent.gd" id="34_6p5ej"]
+[ext_resource type="Texture2D" uid="uid://dpyyl6w5e0mmf" path="res://assets/packs/pack2/output/atlas_1.2/7.png" id="34_op30q"]
+[ext_resource type="Script" uid="uid://wpm0c55fhbex" path="res://core/components/SpeedComponent.gd" id="35_p0aet"]
+[ext_resource type="Texture2D" uid="uid://rafuet643qr5" path="res://assets/packs/pack2/output/atlas_1.2/8.png" id="35_qqc1j"]
+[ext_resource type="Script" uid="uid://0wi2uo2ddlku" path="res://core/components/XpOnDeath.gd" id="36_c4c7w"]
+[ext_resource type="Texture2D" uid="uid://bi5ich0vc0nd0" path="res://assets/packs/pack2/output/atlas_1.2/9.png" id="36_syjjy"]
+[ext_resource type="Texture2D" uid="uid://ck8omchr8opsq" path="res://assets/packs/pack2/output/atlas_1.2/10.png" id="37_d2pgi"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x53yy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dh1k2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hm3wb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_p2wfg")
+}],
+"loop": false,
+"name": &"attack_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_op30q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qqc1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_syjjy")
+}],
+"loop": false,
+"name": &"attack_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_wfwu6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yee5f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_03m0x")
+}],
+"loop": false,
+"name": &"attack_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_d2pgi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_jx3qw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_8plmg")
+}],
+"loop": false,
+"name": &"attack_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_8i8eq")
+}],
+"loop": true,
+"name": &"idle_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_35gv6")
+}],
+"loop": true,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_42ohk")
+}],
+"loop": true,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_2br7s")
+}],
+"loop": true,
+"name": &"idle_up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_3nim2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_nx2ye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_asbvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8i8eq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_285a0")
+}],
+"loop": true,
+"name": &"walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_qme6y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_1b1yv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_eveon")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_dc8v7")
+}],
+"loop": true,
+"name": &"walk_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_djvmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_42ohk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_nwslh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_48ua6")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_0vwpk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_cssfg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_k1lfj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_ig6pl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_m4ejw")
+}],
+"loop": true,
+"name": &"walk_up",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jx3qw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34_op30q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_qqc1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_syjjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_d2pgi")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b28fm"]
+size = Vector2(70, 70)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_h0g4r"]
+radius = 415.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bz5uy"]
+size = Vector2(83, 83)
+
+[node name="Enemies_Hellhound" type="CharacterBody2D" groups=["enemies", "hellhound"]]
+texture_filter = 1
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_jkxai")
+attack_cooldown = 1.5
+damage_min = 5
+damage_max = 10
+
+[node name="Body" type="AnimatedSprite2D" parent="."]
+texture_filter = 2
+sprite_frames = SubResource("SpriteFrames_x53yy")
+animation = &"idle_down"
+
+[node name="glow" type="AnimatedSprite2D" parent="Body"]
+self_modulate = Color(1.1374342, 0.52132654, 0.23321868, 0.23137255)
+sprite_frames = SubResource("SpriteFrames_jx3qw")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+texture_filter = 1
+shape = SubResource("RectangleShape2D_b28fm")
+
+[node name="DetectionArea" type="Area2D" parent="."]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+shape = SubResource("CircleShape2D_h0g4r")
+debug_color = Color(0.67116195, 0.50910544, 0, 0.41960785)
+
+[node name="AttackArea" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 4
+
+[node name="AttackShape2D" type="CollisionShape2D" parent="AttackArea"]
+shape = SubResource("RectangleShape2D_bz5uy")
+debug_color = Color(0.98303825, 0, 0.36100057, 0.41960785)
+
+[node name="Components" type="Node" parent="."]
+
+[node name="HealthComponent" type="Node" parent="Components"]
+script = ExtResource("34_6p5ej")
+max_hp = 30
+regen_active = false
+
+[node name="SpeedComponent" type="Node" parent="Components"]
+script = ExtResource("35_p0aet")
+
+[node name="XpOnDeath" type="Node" parent="Components"]
+script = ExtResource("36_c4c7w")
+xp_amount = 1

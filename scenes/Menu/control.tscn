@@ -1,0 +1,66 @@
+[gd_scene load_steps=11 format=3 uid="uid://cyajra82r2fwo"]
+
+[ext_resource type="Texture2D" uid="uid://cr1nfxu5w54vu" path="res://assets/packs/pack1/backdrop_menuscreen_100.png" id="1_texture"]
+[ext_resource type="Script" uid="uid://crivoauaae675" path="res://scenes/Menu/control.gd" id="2_script"]
+[ext_resource type="PackedScene" uid="uid://bchlp5eji1m33" path="res://scenes/Menu/main_menu.tscn" id="3_main_menu"]
+[ext_resource type="PackedScene" uid="uid://di1tbrtl44lu6" path="res://scenes/Menu/options/options.tscn" id="4_options_menu"]
+[ext_resource type="PackedScene" uid="uid://bms0me2v0rjat" path="res://scenes/Menu/Information/information.tscn" id="5_information_menu"]
+[ext_resource type="PackedScene" uid="uid://doxi8woowrr2a" path="res://scenes/Menu/Privacy/privacy.tscn" id="6_privacy_menu"]
+[ext_resource type="PackedScene" uid="uid://ij68ogcg0t8x" path="res://scenes/Menu/new character/new_character.tscn" id="7_new_character_menu"]
+[ext_resource type="PackedScene" uid="uid://d2xpwcum1i2cf" path="res://scenes/Menu/new character/create character/information_new_character.tscn" id="8_new_character_info_menu"]
+[ext_resource type="PackedScene" uid="uid://c81203lvrrnyk" path="res://scenes/Menu/new character/create character/customize character/customize_character.tscn" id="9_customize_character_menu"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="10_uwqjk"]
+
+[node name="MenuRoot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_script")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_texture")
+expand_mode = 5
+
+[node name="MainMenu" parent="." instance=ExtResource("3_main_menu")]
+layout_mode = 1
+
+[node name="OptionsMenu" parent="." instance=ExtResource("4_options_menu")]
+visible = false
+layout_mode = 1
+
+[node name="InformationMenu" parent="." instance=ExtResource("5_information_menu")]
+layout_mode = 1
+
+[node name="PrivacyMenu" parent="." instance=ExtResource("6_privacy_menu")]
+layout_mode = 1
+
+[node name="NewCharacterMenu" parent="." instance=ExtResource("7_new_character_menu")]
+visible = false
+layout_mode = 1
+
+[node name="NewCharacterInfoMenu" parent="." instance=ExtResource("8_new_character_info_menu")]
+visible = false
+layout_mode = 1
+
+[node name="CustomizeCharacterMenu" parent="." instance=ExtResource("9_customize_character_menu")]
+layout_mode = 1
+
+[node name="Version" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 78.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("10_uwqjk")
+text = "Version: 3.9 - HECHO POR ADRIAN SMITH TEJADA LOPEZ, MATRICULA: 1-21-7562 "

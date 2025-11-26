@@ -1,0 +1,292 @@
+[gd_scene load_steps=24 format=3 uid="uid://ij68ogcg0t8x"]
+
+[ext_resource type="Script" uid="uid://bnfds5u4685o7" path="res://scenes/Menu/new character/new_character.gd" id="1_t0h4g"]
+[ext_resource type="StyleBox" uid="uid://duwup2wau88xm" path="res://assets/packs/pack1/9grid_backdrop_mainmenu.tres" id="3_8ja1w"]
+[ext_resource type="Texture2D" uid="uid://dj4sk15lckox7" path="res://assets/packs/pack1/9gridbackdrop_header.png" id="4_8i4sn"]
+[ext_resource type="Texture2D" uid="uid://edd511avr2tj" path="res://assets/packs/pack1/9grid_vocation_background_idle.png" id="5_r8i5p"]
+[ext_resource type="Texture2D" uid="uid://d2sjw1t0etdpq" path="res://assets/packs/pack1/Mainmenu_CharacterAdd_100.png" id="6_elwfi"]
+[ext_resource type="Texture2D" uid="uid://ewts70xrok" path="res://assets/packs/pack1/backdrop_sprites_100.png" id="7_2foka"]
+[ext_resource type="Texture2D" uid="uid://bfyqpa4xlx1g0" path="res://assets/packs/pack1/9grid_vocation_background_active.png" id="7_qb87v"]
+[ext_resource type="Texture2D" uid="uid://u0tyl0ywdmbj" path="res://assets/packs/pack1/button_back_idle_100.png" id="8_0di1r"]
+[ext_resource type="Texture2D" uid="uid://cn6ybkpxqiwol" path="res://assets/packs/pack1/button_back_active_100.png" id="9_qv044"]
+[ext_resource type="Texture2D" uid="uid://c7ouwsbwbp4ys" path="res://assets/packs/pack1/9grid_textfield_usertext_Idle.png" id="10_24h1q"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="11_6c1wi"]
+[ext_resource type="Texture2D" uid="uid://b1chri852x17w" path="res://assets/packs/pack1/9grid_button_default_idle.png" id="12_3e8ya"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fhxt3"]
+texture = ExtResource("5_r8i5p")
+texture_margin_left = 25.0
+texture_margin_top = 25.0
+texture_margin_right = 25.0
+texture_margin_bottom = 25.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w55id"]
+texture = ExtResource("7_qb87v")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qb87v"]
+texture = ExtResource("7_qb87v")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8a22h"]
+atlas = ExtResource("7_2foka")
+region = Rect2(285, 1, 87, 90)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nnolg"]
+texture = ExtResource("7_qb87v")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhxt3"]
+atlas = ExtResource("7_2foka")
+region = Rect2(200, 1, 71, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qb87v"]
+atlas = ExtResource("7_2foka")
+region = Rect2(9, 1, 77, 90)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gntm2"]
+atlas = ExtResource("7_2foka")
+region = Rect2(106, 1, 69, 90)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_s27ae"]
+texture = ExtResource("7_qb87v")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_frl3l"]
+texture = ExtResource("12_3e8ya")
+texture_margin_left = 4.0
+texture_margin_top = 4.0
+texture_margin_right = 4.0
+texture_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gntm2"]
+texture = ExtResource("7_qb87v")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[node name="New Character" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_t0h4g")
+
+[node name="Panel_Main" type="Panel" parent="."]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -298.0
+offset_top = -151.0
+offset_right = 369.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("3_8ja1w")
+
+[node name="Description" type="NinePatchRect" parent="Panel_Main"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 6.0
+offset_right = 659.0
+offset_bottom = 43.0
+texture = ExtResource("4_8i4sn")
+patch_margin_left = 25
+patch_margin_top = 10
+patch_margin_right = 25
+patch_margin_bottom = 25
+
+[node name="Label" type="Label" parent="Panel_Main/Description"]
+layout_mode = 0
+offset_left = 255.0
+offset_top = 7.0
+offset_right = 393.0
+offset_bottom = 30.0
+theme_override_fonts/font = ExtResource("11_6c1wi")
+text = "Elige tu personaje"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel_Main"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -258.0
+offset_top = -106.5
+offset_right = 258.0
+offset_bottom = -6.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Wizards Feminine" type="Button" parent="Panel_Main/HBoxContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_fhxt3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_w55id")
+theme_override_styles/hover = SubResource("StyleBoxTexture_qb87v")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_qb87v")
+theme_override_styles/focus = SubResource("StyleBoxTexture_qb87v")
+
+[node name="Texture Character" type="TextureRect" parent="Panel_Main/HBoxContainer/Wizards Feminine"]
+texture_filter = 2
+layout_mode = 0
+offset_left = 9.0
+offset_top = -3.0
+offset_right = 103.0
+offset_bottom = 91.0
+texture = SubResource("AtlasTexture_8a22h")
+
+[node name="Wizards Male" type="Button" parent="Panel_Main/HBoxContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_fhxt3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/hover = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/focus = SubResource("StyleBoxTexture_nnolg")
+
+[node name="Texture Character" type="TextureRect" parent="Panel_Main/HBoxContainer/Wizards Male"]
+texture_filter = 2
+layout_mode = 0
+offset_left = 9.0
+offset_top = -3.0
+offset_right = 103.0
+offset_bottom = 91.0
+texture = SubResource("AtlasTexture_fhxt3")
+
+[node name="Warriors Male" type="Button" parent="Panel_Main/HBoxContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_fhxt3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/hover = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/focus = SubResource("StyleBoxTexture_nnolg")
+
+[node name="Texture Character" type="TextureRect" parent="Panel_Main/HBoxContainer/Warriors Male"]
+texture_filter = 2
+layout_mode = 0
+offset_left = 9.0
+offset_top = -3.0
+offset_right = 103.0
+offset_bottom = 91.0
+texture = SubResource("AtlasTexture_qb87v")
+
+[node name="Warriors Fem" type="Button" parent="Panel_Main/HBoxContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_fhxt3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/hover = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/focus = SubResource("StyleBoxTexture_nnolg")
+
+[node name="Texture Character" type="TextureRect" parent="Panel_Main/HBoxContainer/Warriors Fem"]
+texture_filter = 2
+layout_mode = 0
+offset_left = 9.0
+offset_top = -3.0
+offset_right = 103.0
+offset_bottom = 91.0
+texture = SubResource("AtlasTexture_gntm2")
+
+[node name="Character Add" type="Button" parent="Panel_Main/HBoxContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_fhxt3")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_fhxt3")
+theme_override_styles/hover = SubResource("StyleBoxTexture_s27ae")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_nnolg")
+theme_override_styles/focus = SubResource("StyleBoxTexture_nnolg")
+
+[node name="Texture Character" type="TextureRect" parent="Panel_Main/HBoxContainer/Character Add"]
+texture_filter = 2
+layout_mode = 0
+offset_left = 9.0
+offset_top = -3.0
+offset_right = 103.0
+offset_bottom = 91.0
+texture = ExtResource("6_elwfi")
+
+[node name="back_buton" type="TextureButton" parent="Panel_Main"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 8.0
+offset_top = -144.5
+offset_right = 48.0
+offset_bottom = -104.5
+grow_vertical = 2
+texture_normal = ExtResource("8_0di1r")
+texture_pressed = ExtResource("9_qv044")
+texture_hover = ExtResource("9_qv044")
+
+[node name="Description Vocation" type="NinePatchRect" parent="Panel_Main"]
+modulate = Color(1, 1, 1, 0.78431374)
+layout_mode = 0
+offset_left = 8.0
+offset_top = 147.0
+offset_right = 659.0
+offset_bottom = 257.0
+texture = ExtResource("10_24h1q")
+patch_margin_left = 6
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="Label" type="Label" parent="Panel_Main/Description Vocation"]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 656.0
+offset_bottom = 107.0
+theme_override_fonts/font = ExtResource("11_6c1wi")
+text = "Los guereros/as son autenticos luchadores cuerpo a cuerpo. 
+Tienen muchos puntos de golpe y vida.
+
+Los magos/as utilizan poderosos hechos para atacar a distancia. 
+Tienen mucho mas punto en mana y defensa."
+
+[node name="Button" type="Button" parent="Panel_Main"]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -42.0
+offset_right = -7.0
+offset_bottom = -5.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("11_6c1wi")
+theme_override_styles/normal = SubResource("StyleBoxTexture_frl3l")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_gntm2")
+theme_override_styles/hover = SubResource("StyleBoxTexture_gntm2")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_gntm2")
+theme_override_styles/focus = SubResource("StyleBoxTexture_gntm2")
+text = "Siguiente"
+
+[connection signal="pressed" from="Panel_Main/back_buton" to="." method="_on_back_buton_pressed"]
+[connection signal="pressed" from="Panel_Main/Button" to="." method="_on_button_pressed"]

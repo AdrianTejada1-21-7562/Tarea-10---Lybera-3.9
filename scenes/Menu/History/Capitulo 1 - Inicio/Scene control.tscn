@@ -1,0 +1,50 @@
+[gd_scene load_steps=8 format=3 uid="uid://bjq3as48gn5a5"]
+
+[ext_resource type="Script" uid="uid://drougpohg35ac" path="res://scenes/Menu/History/Capitulo 1 - Inicio/scene_control.gd" id="1_k45gq"]
+[ext_resource type="PackedScene" uid="uid://eth8llrmxc5i" path="res://scenes/Menu/History/Capitulo 1 - Inicio/Scene 1.tscn" id="2_jccw4"]
+[ext_resource type="Texture2D" uid="uid://bulpetj0jnukq" path="res://assets/packs/pack1/9grid_statusbar_loading_backdrop.png" id="2_kdath"]
+[ext_resource type="PackedScene" uid="uid://drpay3upusagd" path="res://scenes/Menu/History/Capitulo 1 - Inicio/Scene 2.tscn" id="3_kdath"]
+[ext_resource type="PackedScene" uid="uid://cvppdobus8v6r" path="res://scenes/Menu/History/Capitulo 1 - Inicio/Scene 3.tscn" id="4_v1tci"]
+[ext_resource type="PackedScene" uid="uid://dbhf1sw4u51n7" path="res://scenes/Menu/History/Capitulo 1 - Inicio/Scene 4.tscn" id="5_byryc"]
+[ext_resource type="PackedScene" uid="uid://btvdqsrjyaua2" path="res://scenes/Menu/History/Capitulo 1 - Inicio/Scene 5.tscn" id="6_iie03"]
+
+[node name="SceneControl" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k45gq")
+
+[node name="background" type="NinePatchRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_kdath")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Scene 1" parent="." instance=ExtResource("2_jccw4")]
+visible = false
+layout_mode = 1
+
+[node name="Scene 2" parent="." instance=ExtResource("3_kdath")]
+layout_mode = 1
+
+[node name="Scene 3" parent="." instance=ExtResource("4_v1tci")]
+visible = false
+layout_mode = 1
+
+[node name="Scene 4" parent="." instance=ExtResource("5_byryc")]
+visible = false
+layout_mode = 1
+
+[node name="Scene 5" parent="." instance=ExtResource("6_iie03")]
+visible = false
+layout_mode = 1

@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<sfx>
+  <setting id="1">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="dialog_slide_in" volume="20" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="2">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="dialog_slide_out" volume="20" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="3">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="button_standard" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="4">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="button_toggle" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="5">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="player_low_health" volume="100" repetitions="infinite" />
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="10">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="jingle_gain_achievement" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="11">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="jingle_levelup" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="12">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="jingle_updated_questlog" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="13">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="create_item" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="14">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="drop_item" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="15">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="death_enemy" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="16">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="death_own" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="17">
+    <client channels="1">
+      <channel priority="20">
+        <randomize>
+          <sound file="attack_success_hit_01" volume="100" probability="34" />
+          <sound file="attack_success_hit_02" volume="100" probability="33" />
+          <sound file="attack_success_hit_03" volume="100" probability="33" />
+        </randomize>
+      </channel>
+    </client>
+  </setting>
+  <setting id="18">
+    <client channels="1">
+      <channel priority="20">
+        <randomize>
+          <sound file="attack_success_fire_01" volume="100" probability="34" />
+          <sound file="attack_success_fire_02" volume="100" probability="33" />
+          <sound file="attack_success_fire_03" volume="100" probability="33" />
+        </randomize>
+      </channel>
+    </client>
+  </setting>
+  <setting id="19">
+    <client channels="1">
+      <channel priority="20">
+        <randomize>
+          <sound file="attack_success_ice_01" volume="100" probability="34" />
+          <sound file="attack_success_ice_02" volume="100" probability="33" />
+          <sound file="attack_success_ice_03" volume="100" probability="33" />
+       </randomize>
+      </channel>
+    </client>
+  </setting>
+  <setting id="20">
+    <client channels="1">
+      <channel priority="20">
+        <randomize>
+          <sound file="attack_success_lightning_01" volume="100" probability="34" />
+          <sound file="attack_success_lightning_02" volume="100" probability="33" />
+          <sound file="attack_success_lightning_03" volume="100" probability="33" />
+        </randomize>
+      </channel>
+    </client>
+  </setting>
+  <setting id="21">
+    <client channels="1">
+      <channel priority="20">
+        <randomize>
+          <sound file="attack_success_soul_01" volume="100" probability="34" />
+          <sound file="attack_success_soul_02" volume="100" probability="33" />
+          <sound file="attack_success_soul_03" volume="100" probability="33" />
+        </randomize>
+      </channel>
+    </client>
+  </setting>
+  <setting id="22">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_success_hit" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="23">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_success_fire" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="24">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_success_ice" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="25">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_success_lightning" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="26">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_success_soul" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="27">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_success_buff" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="28">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_success_debuff" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="29">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_success_heal" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="30">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="use_attack_skill" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="31">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="use_defend_skill" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="32">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="use_heal_skill" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="33">
+    <client channels="1">
+      <channel priority="20">
+        <randomize>
+          <sound file="attack_failed_01" volume="100" probability="34" />
+          <sound file="attack_failed_02" volume="100" probability="33" />
+          <sound file="attack_failed_03" volume="100" probability="33" />
+       </randomize>
+      </channel>
+    </client>
+  </setting>
+  <setting id="34">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="cast_spell_failed" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="35">
+    <client channels="1">
+      <channel priority="20">
+        <randomize>
+          <sound file="suffer_damage_player_male_01" volume="100" probability="34" />
+          <sound file="suffer_damage_player_male_02" volume="100" probability="33" />
+          <sound file="suffer_damage_player_male_03" volume="100" probability="33" />
+        </randomize>
+      </channel>
+    </client>
+  </setting>
+  <setting id="36">
+    <client channels="1">
+      <channel priority="20">
+        <randomize>
+          <sound file="suffer_damage_player_female_01" volume="100" probability="34" />
+          <sound file="suffer_damage_player_female_02" volume="100" probability="33" />
+          <sound file="suffer_damage_player_female_03" volume="100" probability="33" />
+        </randomize>
+      </channel>
+    </client>
+  </setting>
+
+  <setting id="37">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_city_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="38">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_city_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="39">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_city_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="40">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_city_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="41">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_countryside_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="42">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_countryside_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="43">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_countryside_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="44">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_countryside_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="45">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_desert_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="46">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_desert_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="47">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_desert_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="48">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_desert_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="49">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_building_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="50">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_building_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="51">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_building_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="52">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_building_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="53">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_cave_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="54">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_cave_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="55">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_cave_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="56">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_cave_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="57">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_lava_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="58">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_lava_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="59">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_lava_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="60">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_dungeon_lava_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="61">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_jungle_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="62">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_jungle_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="63">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_jungle_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="64">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_jungle_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="65">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_snow_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="66">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_snow_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="67">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_snow_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="68">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_snow_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="69">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_woods_sfx_01" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="70">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_woods_sfx_02" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="71">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_woods_sfx_03" volume="100" />
+      </channel>
+    </client>
+  </setting>
+  <setting id="72">
+    <client channels="1">
+      <channel priority="20">
+        <sound file="ambience_woods_sfx_04" volume="100" />
+      </channel>
+    </client>
+  </setting>
+
+</sfx>

@@ -1,0 +1,1179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<UiDescription xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!--
+  additional graphic files "%UIPATH%/symbols.png"
+  -->
+  <UiIf ui="ui_tablet">
+    <UiConfig normalFontSize="4" normalFontSizeType="absolute_mm" referenceDpi="96" referenceSpriteSize="35" densityDeterminationMethod="dpi" supportedOrientations="landscape"/>
+    <!-- buttons -->
+    <UiTemplate id="TEMPL_BUTTON_BASE" actionSound="3"/>
+    <UiTemplate id="TEMPL_BUTTON" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" textAlignH="center" textAlignV="center"/>
+    <UiTemplate id="TEMPL_BUTTON_LEFT" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm"/>
+    <UiTemplate id="TEMPL_BUTTON_X" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/tile_button_close_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/tile_button_close_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm"/>
+    <UiTemplate id="TEMPL_BUTTON_OK" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/button_ok_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/button_ok_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm"/>
+    <UiTemplate id="TEMPL_BUTTON_CHATOK" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/button_okchat_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/button_okchat_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm"/>
+    <UiTemplate id="TEMPL_INGAMEBUTTON" useTemplate="TEMPL_BUTTON_BASE,TEMPL_ITEMSLOT_SIZE" backgroundImage="%UIPATH%/9grid_background_idle.png;scaleType:9grid,5x5,30x30,multipleTiled" onPressedImage="%UIPATH%/9grid_background_active.png;scaleType:9grid,5x5,30x30,multipleTiled"/>
+    <UiTemplate id="TEMPL_DLGBUTTON" useTemplate="TEMPL_BUTTON" size="30,10" sizeType="absolute_mm"/>
+    <UiTemplate id="TEMPL_DLGBUTTON_OK" useTemplate="TEMPL_DLGBUTTON" alignH="right" alignHWith="right" alignV="bottom" alignVWith="bottom" offset="-5,5" offsetType="absolute" tab="-1" hotkey="bindingcommand_navigateok"/>
+    <UiTemplate id="TEMPL_DLGBUTTON_CANCEL" useTemplate="TEMPL_DLGBUTTON" alignH="left" alignHWith="left" alignV="bottom" alignVWith="bottom" offset="5,5" offsetType="absolute" hotkey="bindingcommand_navigatecancel"/>
+    <!-- 7:9 ui -->
+    <UiTemplate id="TEMPL_DLGBUTTON_BACK" useTemplate="TEMPL_BUTTON_LEFT" anchor="LBL_TITLE" alignV="center" alignVWith="center" alignH="left" alignHWith="left" hotkey="bindingcommand_navigatecancel" tab="-1" keyOkIsSameAsKeyAction="false" layer="2"/>
+    <UiTemplate id="TEMPL_DLGBUTTON_X" useTemplate="TEMPL_BUTTON_X" anchor="LBL_TITLE" alignH="right" alignHWith="right" alignV="center" alignVWith="center" hotkey="bindingcommand_navigatecancel" layer="2" tab="-1"/>
+    <!-- swipe buttons -->
+    <UiTemplate id="TEMPL_DLGBUTTON_SWIPERIGHT" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/indicator_swipearrow.png,0,0,0,0,0;scaleType:multipleCenter" onPressedImage="%UIPATH%/indicator_swipearrow.png,0,0,0,0,0;scaleType:multipleCenter" alignH="right" alignHWith="right" alignV="center" alignVWith="center" offset="0,0" offsetType="absolute" size="10,10" sizeType="absolute_mm"/>
+    <UiTemplate id="TEMPL_DLGBUTTON_SWIPELEFT" useTemplate="TEMPL_DLGBUTTON_SWIPERIGHT" imageTransformation="flipH" alignH="left" alignHWith="left" offset="2,0" offsetType="absolute"/>
+    <UiTemplate id="TEMPL_DLGBUTTON_LEFT" useTemplate="TEMPL_BUTTON_LEFT" alignH="left" alignHWith="left" alignV="center" alignVWith="center" offset="2,0" offsetType="absolute" scalingMode="onlyDensityFactor" scaleOffset="false"/>
+    <UiTemplate id="TEMPL_DLGBUTTON_RIGHT" useTemplate="TEMPL_DLGBUTTON_LEFT" imageTransformation="flipH" alignH="right" alignHWith="right" offset="-2,0" offsetType="absolute"/>
+    <UiTemplate id="TEMPL_DLGBUTTON_TITLEBACK" useTemplate="TEMPL_BUTTON_LEFT" alignV="center" alignVWith="center" alignH="left" alignHWith="left" offset="8,0" offsetType="absolute" layer="2" hotkey="bindingcommand_navigateback"/>
+    <!-- delete button -->
+    <UiTemplate id="TEMPL_DLGBUTTON_DELETE" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/button_delete_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/button_delete_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm" handlePointer="true" tab="-1" hotkey="bindingcommand_removeitem"/>
+    <!-- payment ok, cancel buttons -->
+    <UiTemplate id="TEMPL_PAYMENTBTN" useTemplate="TEMPL_DLGBUTTON" backgroundImage="%UIPATH%/9grid_button_payment_idle.png;scaleType:9grid;7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_payment_active.png;scaleType:9grid;7x8,32x33,multipleStretched"/>
+    <!-- labels -->
+    <UiTemplate id="TEMPL_LABEL" foregroundColor="#FFFFFFFF" scrollingEnabled="true" handlePointer="false" tab="-1"/>
+    <UiTemplate id="TEMPL_DLGLABEL" useTemplate="TEMPL_LABEL" size="100,5" sizeType="relative,absolute_mm"/>
+    <!-- button -->
+    <!-- progress bar -->
+    <UiTemplate id="TEMPL_DLGPROGRESSBAR" direction="right" size="100,5" sizeType="relative,absolute_mm"/>
+    <!-- combobox -->
+    <UiTemplate id="TEMPL_COMBOBOX" useTemplate="TEMPL_BUTTON" actionSound="4"/>
+    <UiTemplate id="TEMPL_LIST" dockLeft="PARENT,left,5,absolute_mm" dockRight="PARENT,right,-5,absolute_mm" actionSound="3" directionVertical="down" directionHorizontal="right" fillDirection="cols" maxCols="1" enableVerticalSpring="true" keyNavigationMode="tab" autoHideScrollbars="true" minSwipeDistanceToScroll="30" scrollbarsAreOutside="true"/>
+    <UiTemplate id="TEMPL_DLGLIST" useTemplate="TEMPL_LIST"/>
+    <UiTemplate id="TEMPL_INGAMELIST" useTemplate="TEMPL_LIST" keyOkIsSameAsKeyAction="true"/>
+    <!-- textbox -->
+    <UiTemplate id="TEMPL_TEXTBOXBASE" backgroundImage="%UIPATH%/9grid_textfield_usertext_Idle.png,0,0,0,0,0;scaleType:9grid,4x4,16x16,multipleStretched" backgroundImageActive="%UIPATH%/9grid_textfield_usertext_Active.png,0,0,0,0,0;scaleType:9grid,4x4,16x16,multipleStretched" selectedColor="#FF0000FF"/>
+    <!-- ios or android -->
+    <UiIf os="ios|android">
+      <UiButton id="TEMPL_CLEARLINE" template="true" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/button_eraseline_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/button_eraseline_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm" alignH="right" alignHWith="right" alignV="center" alignVWith="center" offset="-2,0" offsetType="absolute_mm"/>
+      <UiTemplate id="TEMPL_TEXTBOX" useTemplate="TEMPL_TEXTBOXBASE" clearLineButton="TEMPL_CLEARLINE"/>
+    </UiIf>
+    <UiButton id="TEMPL_TOGGLESECUREBUTTON" template="true" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/button_passwordshow_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/button_passwordshow_active.png;scaleType:multipleCenter" backgroundAltImage="%UIPATH%/button_passwordhide_idle.png;scaleType:multipleCenter" onPressedAltImage="%UIPATH%/button_passwordhide_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm" alignH="right" alignHWith="right" alignV="center" alignVWith="center" offset="-2,0" offsetType="absolute_mm"/>
+    <UiButton id="TEMPL_RANDOMBUTTON" template="true" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/button_randomize_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/button_randomize_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm" alignH="right" alignHWith="right" alignV="center" alignVWith="center" offset="-2,0" offsetType="absolute_mm"/>
+    <!-- s60v3 or s60v5|web -->
+    <UiIf os="s60v3|s60v5|web|windowsphone">
+      <UiTemplate id="TEMPL_TEXTBOX" useTemplate="TEMPL_TEXTBOXBASE"/>
+    </UiIf>
+    <UiTemplate id="TEMPL_DLGTEXTBOX" useTemplate="TEMPL_TEXTBOX" size="100,10" sizeType="relative,absolute_mm"/>
+    <UiTemplate id="TEMPL_TEXTBOX_SIZE" useTemplate="TEMPL_LISTITEM_SIZE" size="100,10" sizeType="relative,absolute_mm"/>
+    <!-- list header -->
+    <UiTemplate id="TEMPL_DLGLISTHEADER" dockLeft="PARENT,left,5,absolute_mm" dockRight="PARENT,right,-5,absolute_mm" backgroundImage="%UIPATH%/backdrop_header-listbox.png;scaleType:9grid;2x2,31x16,multipleTiled" size="100,7" sizeType="relative,absolute_mm"/>
+    <!-- list item -->
+    <UiTemplate id="TEMPL_LISTITEM_SIZE" size="100,10" sizeType="relative,absolute_mm"/>
+    <UiTemplate id="TEMPL_LISTITEMBASE" useTemplate="TEMPL_LISTITEM_SIZE" backgroundImage="%UIPATH%/9grid_textfield_listitem_idle.png,0,0,0,0,0;scaleType:9grid,4x4,38x14,multipleStretched" onSelectedImage="%UIPATH%/9grid_textfield_listitem_active.png,0,0,0,0,0;scaleType:9grid,4x4,38x14,multipleStretched"/>
+    <UiTemplate id="TEMPL_LISTITEMHIGHLIGHTEDBASE" useTemplate="TEMPL_LISTITEM_SIZE" backgroundImage="%UIPATH%/9grid_textfield_listitem_highlighted_idle.png,0,0,0,0,0;scaleType:9grid,4x4,38x14,multipleStretched" onSelectedImage="%UIPATH%/9grid_textfield_listitem_highlighted_active.png,0,0,0,0,0;scaleType:9grid,4x4,38x14,multipleStretched"/>
+    <UiTemplate id="TEMPL_LISTITEMBTN" useTemplate="TEMPL_LISTITEM_SIZE" backgroundImage="%UIPATH%/9grid_textfield_listitem_idle.png,0,0,0,0,0;scaleType:9grid,4x4,38x14" onPressedImage="%UIPATH%/9grid_textfield_listitem_active.png,0,0,0,0,0;scaleType:9grid,4x4,38x14,multipleStretched"/>
+    <UiTemplate id="TEMPL_DLGLISTITEM" useTemplate="TEMPL_LISTITEMBASE" dockLeft="PARENT,left,0" dockRight="PARENT,right,0" handlePointer="false"/>
+    <UiTemplate id="TEMPL_DLGLISTITEM_HIGHLIGHTED" useTemplate="TEMPL_LISTITEMHIGHLIGHTEDBASE" dockLeft="PARENT,left,0" dockRight="PARENT,right,0" handlePointer="false"/>
+    <UiTemplate id="TEMPL_DLGLISTITEM_SELECT" useTemplate="TEMPL_DLGLISTITEM" handlePointer="true"/>
+    <!-- list footer -->
+    <UiTemplate id="TEMPL_LISTFOOTER" dockLeft="PARENT,left,5,absolute_mm" dockRight="PARENT,right,-5,absolute_mm" backgroundImage="%UIPATH%/backdrop_footer-listbox.png,0,0,0,0,0;scaleType:9grid;2x2,31x16,multipleTiled" textAlignH="center"/>
+    <UiTemplate id="TEMPL_DLGLISTFOOTER" useTemplate="TEMPL_LISTFOOTER" size="100,7" sizeType="relative,absolute_mm"/>
+    <!-- scrollbar -->
+    <!--s60v5|web-->
+    <UiIf os="web">
+      <UiTemplate id="TEMPL_SCROLLBAR" backgroundImage="%UIPATH%/9grid_backdrop_scrollbar_vertical.png;scaleType:9grid;2x2,9x5,multipleStretched" sliderImage="%UIPATH%/9grid_scrollbar.png;scaleType:9grid;3x2,4x5,multipleStretched" useLayout="false" rect="0,0,20,9" rectFixed="true" orientation="vertical" handlePointer="false" indicatorOnly="false" minSliderSize="9" scalingMode="none"/>
+      <UiTemplate id="TEMPL_SCROLLBARH" backgroundImage="%UIPATH%/9grid_backdrop_scrollbar_horzontal.png;scaleType:9grid;2x2,5x9,multipleStretched" sliderImage="%UIPATH%/9grid_scrollbar.png;scaleType:9grid;3x2,4x5,multipleStretched" useLayout="false" rect="0,0,9,20" rectFixed="true" orientation="horizontal" handlePointer="false" indicatorOnly="false" minSliderSize="9" scalingMode="none"/>
+    </UiIf>
+    <!--else-->
+    <UiIf os="ios|android|windowsphone">
+      <UiTemplate id="TEMPL_SCROLLBAR" backgroundImage="%UIPATH%/9grid_backdrop_scrollbar_vertical.png;scaleType:9grid;2x2,9x5,multipleStretched" sliderImage="%UIPATH%/9grid_scrollbar.png;scaleType:9grid;3x2,4x5,multipleStretched" useLayout="false" rect="0,0,4,9" rectFixed="true" orientation="vertical" handlePointer="false" indicatorOnly="true" minSliderSize="9" scalingMode="none"/>
+      <UiTemplate id="TEMPL_SCROLLBARH" backgroundImage="%UIPATH%/9grid_backdrop_scrollbar_horzontal.png;scaleType:9grid;2x2,5x9,multipleStretched" sliderImage="%UIPATH%/9grid_scrollbar.png;scaleType:9grid;3x2,4x5,multipleStretched" useLayout="false" rect="0,0,9,4" rectFixed="true" orientation="horizontal" handlePointer="false" indicatorOnly="true" minSliderSize="9" scalingMode="none"/>
+    </UiIf>
+    <UiTemplate id="TEMPL_DLG_FADE" fadeEffect="fly" fadeInSound="1" fadeOutSound="2" fadeDuration="300" fadeInFrom="right" fadeOutTo="left" fadeNewFrom="top" fadeQuitTo="top"/>
+    <UiTemplate id="TEMPL_PARENTMENUDLGFORM" useTemplate="TEMPL_DLG_FADE" modal="true" alignH="center" alignHWith="center" alignV="center" alignVWith="center" size="150,80" sizeType="absolute_mm" displayStatusbar="true" layer="1" keyNavigationMode="tab"/>
+    <UiTemplate id="TEMPL_STDDLGMENU" useTemplate="TEMPL_PARENTMENUDLGFORM" backgroundImage="%UIPATH%/9grid_backdrop_mainmenu.png;scaleType:9grid,10x10,178x104,multipleStretched" highlightColor="#FF00006F"/>
+    <UiTemplate id="TEMPL_STDDLGMENULARGE" useTemplate="TEMPL_STDDLGMENU" size="150,80" sizeType="absolute_mm" dockTop="PARENT,top,-10,absolute_mm" dockBottom="PARENT,bottom,2,absolute_mm"/>
+    <UiTemplate id="TEMPL_STDDLGMENULARGEINGAME" useTemplate="TEMPL_STDDLGMENU" size="150,80" sizeType="absolute_mm" dockTop="PARENT,top,-8,absolute_mm" dockBottom="PARENT,bottom,2,absolute_mm" useHighlighting="true"/>
+    <UiTemplate id="TEMPL_STDDLGMENUSMALL" useTemplate="TEMPL_STDDLGMENU" size="150,80" sizeType="absolute_mm"/>
+    <UiTemplate id="TEMPL_STDDLGMENUVERYSMALL" useTemplate="TEMPL_STDDLGMENU" size="150,50" sizeType="absolute_mm"/>
+    <UiTemplate id="TEMPL_STDDLGMENUCONTENT" dockLeft="PARENT,left,1,absolute_mm" dockRight="PARENT,right,-1,absolute_mm" dockBottom="PARENT,bottom,12,absolute_mm" dockTop="LBL_TITLE,bottom,-1,absolute_mm" tab="0" keyNavigationMode="tab"/>
+    <UiTemplate id="TEMPL_STDDLGMENUCONTENTFULL" useTemplate="TEMPL_STDDLGMENUCONTENT" dockBottom="PARENT,bottom,2,absolute_mm"/>
+    <UiTemplate id="TEMPL_DLGHEADER" backgroundImage="%UIPATH%/9gridbackdrop_header.png;scaleType:9grid;90x18,91x19,multipleStretched" dockLeft="PARENT,left,2,absolute_mm" dockTop="PARENT,top,-2,absolute_mm" dockRight="PARENT,right,-2,absolute_mm" size="-1,10" sizeType="absolute_mm" textAlignH="center" textAlignV="center"/>
+    <UiTemplate id="TEMPL_PAYMENTHEADER" useTemplate="TEMPL_DLGHEADER" backgroundImage="%UIPATH%/9gridbackdrop_paymentheader.png;scaleType:9grid;90x18,91x19,multipleStretched"/>
+    <!-- dialog option templates -->
+    <UiTemplate id="TEMPL_DLGOPTION_LEFT" size="50,10" sizeType="absolute_mm,absolute_mm"/>
+    <UiTemplate id="TEMPL_DLGOPTION_RIGHT" alignH="right" alignHWith="right" alignV="center" alignVWith="center" size="30,10" sizeType="absolute_mm" textAlignH="center" offset="-2,0" offsetType="absolute_mm"/>
+    <!-- /standard controls-->
+    <!-- item slots templates-->
+    <!-- item slot size -->
+    <UiTemplate id="TEMPL_ITEMSLOT_RECT_FIXED" scalingMode="tile" rect="0,0,35,35" rectFixed="true"/>
+    <UiTemplate id="TEMPL_ITEMSLOT_SIZE" scalingMode="tile" size="100,100" sizeType="relativeToTile"/>
+    <UiTemplate id="TEMPL_INVENTORY_SIZE" size="308,308" sizeType="relativeToTile"/>
+    <UiTemplate id="TEMPL_ITEMSLOT" useTemplate="TEMPL_ITEMSLOT_SIZE" backgroundImage="%UIPATH%/9grid_background_idle.png;scaleType:9grid,5x5,30x30,multipleTiled" onPressedImage="%UIPATH%/9grid_background_active.png;scaleType:9grid,5x5,30x30,multipleTiled"/>
+    <UiTemplate id="TEMPL_ITEMSLOT_LOCKED" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_lock_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_lock_active.png;scaleType:multipleCenter"/>
+    <!-- hotkey template -->
+    <UiIf input="key|key_and_touch">
+      <UiTemplate id="TEMPL_HOTKEY" alignH="left" alignHWith="left" alignV="bottom" alignVWith="bottom" size="5,5" sizeType="absolute_mm" textOutline="true" textItalic="false" layer="10" handlePointer="false" tab="-1"/>
+    </UiIf>
+    <!-- context menu templates -->
+    <UiTemplate id="TEMPL_CONTEXTMENU" handlePointer="false" visible="false" fadeEffect="alpha-blend" modal="true" fadeDuration="300" alignV="bottom" alignVWith="bottom" alignH="left" alignHWith="left" size="800,20" sizeType="absolute_mm" layer="50" minDistanceForSwipeMode="25" limitControl="FRM_VIEW"/>
+    <UiTemplate id="TEMPL_CONTEXTMENU_ITEM" useTemplate="TEMPL_ITEMSLOT_RECT_FIXED" backgroundImage="%UIPATH%/backdrop_button_contextmenu_idle.png;scaleType:9grid;13x13,14x14,multipleStretched" onPressedImage="%UIPATH%/backdrop_button_contextmenu_active.png;scaleType:9grid;13x13,14x14,multipleStretched" layer="50"/>
+    <UiTemplate id="TEMPL_CONTEXTMENU_BUTTON" useTemplate="TEMPL_CONTEXTMENU_ITEM,TEMPL_BUTTON_BASE"/>
+    <!-- /context menu templates -->
+    <!-- context menu templates -->
+    <UiTemplate id="TEMPL_CONTEXTMENU_MARKER" opaque="true" backgroundImage="%UIPATH%/indicator_contextmenu_trianglemarker.png;scaleType:multipleCenter" rect="0,0,58,21" rectFixed="true" handlePointer="false" scalingMode="onlyDensityFactor"/>
+    <!-- game object -->
+    <UiTemplate id="TEMPL_GAMEOBJECT" size="100,100" sizeType="relativeToTile"/>
+    <!-- creature -->
+    <UiTemplate id="TEMPL_CREATURE" useTemplate="TEMPL_GAMEOBJECT" limitDrawArea="false" confineChildrenToParentRect="false">
+      <UiGameObject id="OBJ_CREATURE" limitDrawArea="false" renderWithOffset="true" layer="1" handlePointer="false"/>
+      <UiGameObject id="OBJ_SUBOUTFIT" renderWithOffset="false" alignH="left" alignHWith="left" alignV="top" alignVWith="top" size="10,10" sizeType="absolute" layer="2" handlePointer="false"/>
+    </UiTemplate>
+    <!-- /item slots templates-->
+    <!-- backpack template -->
+    <UiTemplate id="TEMPL_BACKPACK">
+      <UiItemSlot id="ITM_BACKPACK_1" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem1" offset="2,-2" offsetType="relativeToTile"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_1_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem1" anchor="ITM_BACKPACK_1"/>
+      </UiIf>
+      <UiItemSlot id="ITM_BACKPACK_2" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem2" anchor="ITM_BACKPACK_1" alignHWith="right" offset="2,0" offsetType="relativeToTile" scaleOffset="true"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_2_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem2" anchor="ITM_BACKPACK_2"/>
+      </UiIf>
+      <UiItemSlot id="ITM_BACKPACK_3" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem3" anchor="ITM_BACKPACK_2" alignHWith="right" offset="2,0" offsetType="relativeToTile" scaleOffset="true"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_3_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem3" anchor="ITM_BACKPACK_3"/>
+      </UiIf>
+      <UiItemSlot id="ITM_BACKPACK_4" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem4" anchor="ITM_BACKPACK_1" alignVWith="bottom" offset="0,-2" offsetType="relativeToTile" scaleOffset="true"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_4_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem4" anchor="ITM_BACKPACK_4"/>
+      </UiIf>
+      <UiItemSlot id="ITM_BACKPACK_5" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem5" anchor="ITM_BACKPACK_2" alignVWith="bottom" offset="0,-2" offsetType="relativeToTile" scaleOffset="true"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_5_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem5" anchor="ITM_BACKPACK_5"/>
+      </UiIf>
+      <UiItemSlot id="ITM_BACKPACK_6" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem6" anchor="ITM_BACKPACK_3" alignVWith="bottom" offset="0,-2" offsetType="relativeToTile" scaleOffset="true"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_6_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem6" anchor="ITM_BACKPACK_6"/>
+      </UiIf>
+      <UiItemSlot id="ITM_BACKPACK_7" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem7" anchor="ITM_BACKPACK_4" alignVWith="bottom" offset="0,-2" offsetType="relativeToTile" scaleOffset="true"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_7_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem7" anchor="ITM_BACKPACK_7"/>
+      </UiIf>
+      <UiItemSlot id="ITM_BACKPACK_8" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem8" anchor="ITM_BACKPACK_5" alignVWith="bottom" offset="0,-2" offsetType="relativeToTile" scaleOffset="true"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_8_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem8" anchor="ITM_BACKPACK_8"/>
+      </UiIf>
+      <UiItemSlot id="ITM_BACKPACK_9" useTemplate="TEMPL_ITEMSLOT" hotkey="bindingcommand_inventoryitem9" anchor="ITM_BACKPACK_6" alignVWith="bottom" offset="0,-2" offsetType="relativeToTile" scaleOffset="true"/>
+      <UiIf input="key|key_and_touch">
+        <UiLabel id="LBL_BACKPACK_9_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem9" anchor="ITM_BACKPACK_9"/>
+      </UiIf>
+    </UiTemplate>
+    <!-- /backpack template -->
+    <!-- equipment template -->
+    <UiForm id="TEMPL_EQUIPMENT">
+      <UiItemSlot id="ITM_HEAD" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_helmet_idle.png,0,0,0,0,0;scaleType:multipleCenter;scaleRef:tile" onPressedForegroundImage="%UIPATH%/tile_button_helmet_active.png;scaleType:multipleCenter" anchor="ITM_BUCKLER" alignV="bottom" offset="0,2" offsetType="relativeToTile" tooltip="id_equipment_head_tooltip"/>
+      <UiIf input="key|key_and_touch">
+        <!--UiLabel id="LBL_HEAD_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem1" anchor="ITM_HEAD"/-->
+      </UiIf>
+      <UiItemSlot id="ITM_NECK" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_amulet_idle.png,0,0,0,0,0;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_amulet_active.png;scaleType:multipleCenter" anchor="ITM_BODY" alignV="bottom" offset="0,2" offsetType="relativeToTile" tooltip="id_equipment_neck_tooltip"/>
+      <UiIf input="key|key_and_touch">
+        <!--UiLabel id="LBL_NECK_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem3" anchor="ITM_NECK"/-->
+      </UiIf>
+      <UiItemSlot id="ITM_BUCKLER" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_shield_idle.png,0,0,0,0,0;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_shield_active.png;scaleType:multipleCenter" alignV="center" alignVWith="center" offset="2,0" offsetType="relativeToTile" tooltip="id_equipment_buckler_tooltip"/>
+      <UiIf input="key|key_and_touch">
+        <!--UiLabel id="LBL_BUCKLER_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem4" anchor="ITM_BUCKLER"/-->
+      </UiIf>
+      <UiItemSlot id="ITM_BODY" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_armor_idle.png,0,0,0,0,0;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_armor_active.png;scaleType:multipleCenter" alignH="right" alignHWith="right" alignV="center" alignVWith="center" offset="-2,0" offsetType="relativeToTile" tooltip="id_equipment_body_tooltip"/>
+      <UiIf input="key|key_and_touch">
+        <!--UiLabel id="LBL_BODY_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem6" anchor="ITM_BODY"/-->
+      </UiIf>
+      <UiItemSlot id="ITM_LEGS" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_legs_idle.png,0,0,0,0,0;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_legs_active.png;scaleType:multipleCenter" anchor="ITM_BUCKLER" alignVWith="bottom" offset="0,-2" offsetType="relativeToTile" tooltip="id_equipment_legs_tooltip"/>
+      <UiIf input="key|key_and_touch">
+        <!--UiLabel id="LBL_LEGS_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem7" anchor="ITM_LEGS"/-->
+      </UiIf>
+      <UiItemSlot id="ITM_FINGER" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_ring_idle.png,0,0,0,0,0;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_ring_active.png;scaleType:multipleCenter" anchor="ITM_BODY" alignVWith="bottom" offset="0,-2" offsetType="relativeToTile" tooltip="id_equipment_finger_tooltip"/>
+      <UiIf input="key|key_and_touch">
+        <!--UiLabel id="LBL_FINGER_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_inventoryitem9" anchor="ITM_FINGER"/-->
+      </UiIf>
+      <UiGameObject id="OBJ_EQUIPMENTPLAYER" useTemplate="TEMPL_GAMEOBJECT" alignH="center" alignHWith="center" alignV="center" alignVWith="center" handlePointer="false" layer="2"/>
+    </UiForm>
+    <!-- /equipment template-->
+    <!-- /block: templates -->
+    <!-- popup message templates -->
+    <UiTemplate id="TEMPL_POPUPMESSAGE_CONTAINER" visible="false" fadeEffect="alpha-blend" fadeDuration="500" size="-1,30" sizeType="absolute" handlePointer="false" growToFit="true"/>
+    <UiTemplate id="TEMPL_POPUPMESSAGE" useTemplate="TEMPL_LABEL" backgroundImage="%UIPATH%/9grid_backdrop_smallbox.png;scaleType:9grid,1x1,19x19,multipleStretched" fitWidthToText="true" fitHeightToText="true" size="0,0" sizeType="absolute" alignV="top" alignVWith="top" alignH="center" alignHWith="center" textAlignH="center" textAlignV="center" handlePointer="false" maxSize="200,-1" borderSize="5,5,5,5"/>
+    <!-- tooltip -->
+    <UiLabel id="LBL_TOOLTIP" backgroundColor="#A0A0A0A0" foregroundColor="#FFFFFFFF" scrollingEnabled="true" handlePointer="false" tab="-1" useLayout="false" rect="0,0,100,10" layer="150" maxSize="200,-1" fitWidthToText="true" fitHeightToText="true"/>
+    <!-- popup messages -->
+    <UiForm id="FRM_MESSAGEBOX" visible="false" useTemplate="TEMPL_POPUPMESSAGE_CONTAINER" layer="500" size="70,100" sizeType="relativeToParent" alignH="center" alignHWith="center">
+      <UiLabel id="LBL_MESSAGE" useTemplate="TEMPL_POPUPMESSAGE" alignH="center" alignHWith="center" alignV="center" alignVWith="center"/>
+    </UiForm>
+    <!-- /popup messages -->
+    <!-- use confirmation dialog -->
+    <UiForm id="FRM_MESSAGEBOX_CONFIRMATION" useTemplate="TEMPL_STDDLGMENUVERYSMALL" visible="false" layer="100" keyNavigationMode="none">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiLabel id="LBL_MESSAGE" useTemplate="TEMPL_DLGLABEL" textAlignH="center" fitHeightToText="true"/>
+      </UiForm>
+      <UiButton id="BTN_NO" text="id_no" useTemplate="TEMPL_DLGBUTTON_CANCEL"/>
+      <UiIf os="web">
+        <UiButton id="BTN_YES" text="id_yes" useTemplate="TEMPL_DLGBUTTON_OK" hasFocus="true"/>
+      </UiIf>
+      <UiIf os="android|windowsphone|ios|s60v3|s60v5">
+        <UiButton id="BTN_YES" text="id_yes" useTemplate="TEMPL_DLGBUTTON_OK"/>
+      </UiIf>
+    </UiForm>
+    <!-- /use confirmation dialog -->
+    <UiTemplate id="TEMPL_LOADING_INDICATOR" visible="true" alignV="top" alignVWith="bottom" alignH="center" alignHWith="center" size="37,37" sizeType="absolute" frameImage1="%UIPATH%/backdrop_hourglass.png,0,0,0,1*37,37;scaleType:multipleCenter" frameImage2="%UIPATH%/backdrop_hourglass.png,0,1*37,0,2*37,37;scaleType:multipleCenter" frameImage3="%UIPATH%/backdrop_hourglass.png,0,2*37,0,3*37,37;scaleType:multipleCenter" frameImage4="%UIPATH%/backdrop_hourglass.png,0,3*37,0,4*37,37;scaleType:multipleCenter" frameDuration="200" animationStarted="true" scalingMode="onlyDensityFactor"/>
+    <!-- loading dialog -->
+    <UiForm id="FRM_LOADING" modal="true" backgroundImage="%UIPATH%/9grid_backdrop_pleasewait.png;scaleType:9grid,11x11,26x26,multipleStretched" size="70,70" sizeType="relativeToParent" alignV="center" alignVWith="center" alignH="center" alignHWith="center" aspectRatio="3,4" layer="200">
+      <UiLoadingIndicator id="IND_LOADING" useTemplate="TEMPL_LOADING_INDICATOR" alignV="center" alignVWith="center" alignH="center" alignHWith="center" layer="1"/>
+      <UiButton id="BTN_CANCEL" useTemplate="TEMPL_DLGBUTTON_CANCEL" text="id_cancel" layer="2"/>
+    </UiForm>
+    <!-- /loading dialog -->
+    <!-- report error dialog -->
+    <UiForm id="FRM_ERRORREPORT" useTemplate="TEMPL_STDDLGMENU" size="150,50" sizeType="absolute_mm">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_error_report_header"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiLabel id="LBL_MESSAGE" useTemplate="TEMPL_DLGLABEL" text="id_error_report_text" textAlignH="center" textAlignV="center" size="100,100" sizeType="relativeToParent"/>
+      </UiForm>
+      <UiButton id="BTN_NO" useTemplate="TEMPL_DLGBUTTON_CANCEL" text="id_no"/>
+      <UiButton id="BTN_YES" useTemplate="TEMPL_DLGBUTTON_OK" text="id_yes"/>
+    </UiForm>
+    <!-- /report error dialog -->
+    <UiIf os="web">
+      <UiTemplate id="TEMPL_LABEL_CONTINUE" forceText="id_click_to_continue"/>
+    </UiIf>
+    <UiIf os="android|windowsphone|ios">
+      <UiTemplate id="TEMPL_LABEL_CONTINUE" forceText="id_touch_to_continue"/>
+    </UiIf>
+    <UiForm id="FRM_SPLASH" autohide="5000" backgroundColor="#000000FF" fadeEffect="color-blend" fadeDuration="1000" fadeColor="#FFFFFFFF" layer="0">
+      <UiImage id="IMG_BACKGROUND" backgroundImage="%UIPATH%/backdrop_screens_splashscreen.png;scaleType:multipleCenter"/>
+      <!--UiImage id="IMG_TIBIAME" backgroundImage="%UIPATH%/backdrop_splashscreen.png;scaleType:multipleCenter" size="40,10" sizeType="absolute_mm" layer="2"/-->
+      <!--UiImage id="IMG_CIPSOFT" alignH="right" alignHWith="right" backgroundImage="%UIPATH%/backdrop_splashscreen.png;scaleType:multipleCenter" size="40,10" sizeType="absolute_mm" layer="2"/-->
+      <!--UiImage id="IMG_LOADING" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" backgroundImage="%UIPATH%/backdrop_splashscreen.png;scaleType:multipleCenter" size="40,10" sizeType="absolute_mm" layer="2"/-->
+      <UiLabel id="LBL_CONTINUE" useTemplate="TEMPL_LABEL_CONTINUE" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" textAlignV="center" textAlignH="center" offset="0,10" offsetType="absolute" size="200,40" sizeType="absolute" layer="2"/>
+    </UiForm>
+    <!-- main menu background -->
+    <UiForm id="FRM_MAINMENUBACKGROUND" opaque="true" backgroundColor="#000000FF" displayStatusbar="true" layer="0">
+      <UiImage id="IMG_BACKGROUND" backgroundImage="%UIPATH%/backdrop_menuscreen.png;scaleType:multipleCenter"/>
+      <ImagePreload imageName="%UIPATH%/backdrop_sprites.png"/>
+      <ImagePreload imageName="%UIPATH%/9gridbackdrop_header.png"/>
+      <ImagePreload imageName="%UIPATH%/backdrop_header-listbox.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_backdrop_scrollbar_vertical.png"/>
+      <ImagePreload imageName="%UIPATH%/button_back_idle.png;scaleType:multipleCenter"/>
+      <ImagePreload imageName="%UIPATH%/button_back_active.png;scaleType:multipleCenter"/>
+      <ImagePreload imageName="%UIPATH%/9grid_scrollbar.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_textfield_listitem_idle.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_textfield_listitem_active.png"/>
+      <ImagePreload imageName="%UIPATH%/button_delete_idle.png"/>
+      <ImagePreload imageName="%UIPATH%/button_delete_active.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_button_default_idle.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_button_default_active.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_backdrop_smallbox.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_vocation_background_idle.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_vocation_background_active.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_textfield_usertext_Idle.png"/>
+      <ImagePreload imageName="%UIPATH%/9grid_textfield_usertext_Active.png"/>
+      <ImagePreload imageName="%UIPATH%/button_eraseline_idle.png"/>
+      <ImagePreload imageName="%UIPATH%/button_eraseline_active.png"/>
+      <UiLabel id="LBL_APPVERSION" useTemplate="TEMPL_DLGLABEL" alignV="bottom" alignVWith="bottom"/>
+    </UiForm>
+    <!-- /main menu background -->
+    <!-- main menu dialog -->
+    <UiForm id="FRM_MAINMENU" modal="true" displayStatusbar="true" layer="1" keyNavigationMode="tab" size="100,100" sizeType="relative">
+      <UiImage id="PIC_BACKGROUND" anchor="FRM_QUICKINFO" backgroundImage="%UIPATH%/9grid_backdrop_mainmenu.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" alignH="center" alignHWith="center" alignV="center" alignVWith="center" size="100,80" sizeType="absolute_mm" layer="1"/>
+      <UiSwipe id="SWP_NEXTORBACK" layer="2"/>
+      <UiImage id="PIC_WARRIORMALE" anchor="FRM_QUICKINFO" alignH="center" alignHWith="center" alignV="bottom" alignVWith="top" backgroundImage="%UIPATH%/backdrop_sprites.png,0,0,0,94,94;scaleType:multipleCenter" size="25,25" sizeType="absolute_mm" offset="0,5" offsetType="absolute_mm" handlePointer="false" layer="4"/>
+      <UiImage id="PIC_WARRIORFEMALE" anchor="PIC_WARRIORMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,94,0,2*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor" handlePointer="false" layer="4"/>
+      <UiImage id="PIC_WIZARDMALE" anchor="PIC_WARRIORMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,2*94,0,3*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor" handlePointer="false" layer="4"/>
+      <UiImage id="PIC_WIZARDFEMALE" anchor="PIC_WARRIORMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,3*94,0,4*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor" handlePointer="false" layer="4"/>
+      <UiImage id="PIC_UNKNOWN" anchor="PIC_WARRIORMALE" backgroundImage="%UIPATH%/Mainmenu_CharacterAdd.png;scaleType:multipleCenter" scalingMode="onlyDensityFactor" handlePointer="false" layer="4"/>
+      <UiButton id="BTN_QUICKLEFT" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" foregroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm" anchor="FRM_QUICKINFO" alignH="right" alignHWith="left" alignV="center" alignVWith="center" layer="4" hotkey="bindingcommand_navigateleft,bindingcommand_navigateback" tab="2"/>
+      <UiButton id="BTN_QUICKRIGHT" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" foregroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" imageTransformation="flipH" size="10,10" sizeType="absolute_mm" anchor="FRM_QUICKINFO" alignH="left" alignHWith="right" alignV="center" alignVWith="center" layer="4" hotkey="bindingcommand_navigateok,bindingcommand_navigateaction,bindingcommand_navigateright" tab="3"/>
+      <UiForm id="FRM_QUICKINFO" anchor="BTN_QUICKNEWGAME" alignH="center" alignHWith="center" alignV="bottom" size="75,18" sizeType="absolute_mm" backgroundImage="%UIPATH%/9gridbackdrop_paymentheader.png;scaleType:9grid;90x18,91x19,multipleTiled" offset="0,2" offsetType="absolute_mm" ignoreHotkeysIfUnfocused="true" handlePointer="false" layer="4">
+        <UiGameCreature id="FRM_CREATURE" useTemplate="TEMPL_CREATURE" alignV="center" alignVWith="center" alignH="right" alignHWith="right" offset="-4,0" offsetType="absolute_mm" handlePointer="false" shrinkIfInvisible="width"/>
+        <UiLabel id="LBL_NAME" useTemplate="TEMPL_DLGLABEL" foregroundColor="#FFFFFFFF" text="" dockLeft="PARENT,left,4,absolute_mm" dockRight="FRM_CREATURE,left,-1,absolute_mm" dockTop="PARENT,top,-2,absolute_mm" textAlignH="left"/>
+        <UiLabel id="LBL_WORLD" useTemplate="TEMPL_DLGLABEL" foregroundColor="#FFFFFFFF" text="" anchor="LBL_NAME" alignVWith="bottom"/>
+      </UiForm>
+      <UiAnimatedImage id="ANI_QUICKNEWGAME" anchor="BTN_QUICKNEWGAME" frameImage1="%UIPATH%/button_add_idle.png,0,0,0,1*75,75;scaleType:multipleCenter" frameImage2="%UIPATH%/button_add_idle.png,0,1*75,0,2*75,75;scaleType:multipleCenter" frameImage3="%UIPATH%/button_add_idle.png,0,2*75,0,3*75,75;scaleType:multipleCenter" frameImage4="%UIPATH%/button_add_idle.png,0,3*75,0,4*75,75;scaleType:multipleCenter" animationStarted="true" frameDuration="500" layer="4"/>
+      <UiButton id="BTN_QUICKNEWGAME" useTemplate="TEMPL_BUTTON_BASE" alignH="center" alignHWith="center" alignV="center" alignVWith="center" onPressedImage="%UIPATH%/button_add_active.png;scaleType:multipleCenter;" hotkey="bindingcommand_menunewgame" keyOkIsSameAsKeyAction="true" tab="1" offset="0,-25" offsetType="absolute_mm" size="20,20" sizeType="absolute_mm" hasFocusOnKeyOnly="true" layer="5"/>
+      <UiAnimatedImage id="ANI_QUICKCONTINUE" anchor="BTN_QUICKCONTINUE" frameImage1="%UIPATH%/button_play_idle.png,0,0,0,1*75,75;scaleType:multipleCenter" frameImage2="%UIPATH%/button_play_idle.png,0,1*75,0,2*75,75;scaleType:multipleCenter" frameImage3="%UIPATH%/button_play_idle.png,0,2*75,0,3*75,75;scaleType:multipleCenter" frameImage4="%UIPATH%/button_play_idle.png,0,3*75,0,4*75,75;scaleType:multipleCenter" animationStarted="true" frameDuration="500" layer="4"/>
+      <UiButton id="BTN_QUICKCONTINUE" useTemplate="TEMPL_BUTTON_BASE" visible="false" anchor="BTN_QUICKNEWGAME" onPressedImage="%UIPATH%/button_play_active.png;scaleType:multipleCenter;" hotkey="bindingcommand_menunewgame" keyOkIsSameAsKeyAction="true" tab="1" hasFocusOnKeyOnly="true" layer="4"/>
+      <UiButton id="BTN_QUICKDELETE" useTemplate="TEMPL_DLGBUTTON_DELETE" anchor="BTN_QUICKNEWGAME" alignH="center" alignHWith="center" alignVWith="bottom" keyOkIsSameAsKeyAction="true" tab="10" hasFocusOnKeyOnly="true" layer="4"/>
+      <UiComboBox id="CBO_LANGUAGES" anchor="BTN_OPTIONS" alignH="right" alignHWith="left" useTemplate="TEMPL_COMBOBOX" itemImagede="%UIPATH%/Flags_ger.png;scaleType:multipleCenter" itemImageen="%UIPATH%/Flags_eng.png;scaleType:multipleCenter" itemImagems="%UIPATH%/Flags_ms.png;scaleType:multipleCenter" itemImagept="%UIPATH%/Flags_pt.png;scaleType:multipleCenter" offset="-2,0" offsetType="absolute_mm" tab="4" layer="4"/>
+      <UiButton id="BTN_OPTIONS" useTemplate="TEMPL_BUTTON_BASE" anchor="BTN_ABOUT" alignH="right" alignHWith="left" backgroundImage="%UIPATH%/Settings_idle.png;scaleType:multipleCenter;" onPressedImage="%UIPATH%/Settings_active.png;scaleType:multipleCenter;" hotkey="bindingcommand_menuoptions" keyOkIsSameAsKeyAction="true" tab="5" offset="-2,0" offsetType="absolute_mm" size="10,10" sizeType="absolute_mm" hasFocusOnKeyOnly="true" layer="4"/>
+      <UiButton id="BTN_ABOUT" useTemplate="TEMPL_BUTTON_BASE" anchor="BTN_EXIT" alignH="right" alignHWith="left" backgroundImage="%UIPATH%/Info_idle.png;scaleType:multipleCenter;" onPressedImage="%UIPATH%/Info_active.png;scaleType:multipleCenter;" hotkey="bindingcommand_menuoptions" keyOkIsSameAsKeyAction="true" tab="6" offset="-2,0" offsetType="absolute_mm" size="10,10" sizeType="absolute_mm" hasFocusOnKeyOnly="true" layer="4"/>
+      <UiButton id="BTN_PRIVACYPOLICY" useTemplate="TEMPL_BUTTON" alignV="bottom" alignVWith="bottom" alignH="right" alignHWith="right" text="id_privacypolicy" hotkey="bindingcommand_menuprivacypolicy" keyOkIsSameAsKeyAction="true" tab="7" offset="0,0" offsetType="absolute_mm" size="50,10" sizeType="absolute_mm" hasFocusOnKeyOnly="true" layer="3"/>
+      <UiIf os="ios">
+        <UiButton id="BTN_EXIT" useTemplate="TEMPL_BUTTON_BASE" alignH="right" alignHWith="right" backgroundImage="%UIPATH%/Exit_idle.png;scaleType:multipleCenter;" onPressedImage="%UIPATH%/Exit_active.png;scaleType:multipleCenter;" hotkey="bindingcommand_menuabout" keyOkIsSameAsKeyAction="true" tab="8" offset="-2,-12" offsetType="absolute_mm" size="10,10" sizeType="absolute_mm" hasFocusOnKeyOnly="true" layer="4" shrinkIfInvisible="width" visibilityFilter="android"/>
+      </UiIf>
+      <UiIf os="android|windowsphone|web">
+        <UiButton id="BTN_EXIT" useTemplate="TEMPL_BUTTON_BASE" alignH="right" alignHWith="right" backgroundImage="%UIPATH%/Exit_idle.png;scaleType:multipleCenter;" onPressedImage="%UIPATH%/Exit_active.png;scaleType:multipleCenter;" hotkey="bindingcommand_menuexit" keyOkIsSameAsKeyAction="true" tab="8" offset="-2,-2" offsetType="absolute_mm" size="10,10" sizeType="absolute_mm" hasFocusOnKeyOnly="true" layer="4" shrinkIfInvisible="width" visibilityFilter="android"/>
+      </UiIf>
+    </UiForm>
+    <!-- /main menu dialog -->
+    <!-- quick login dialog -->
+    <UiForm id="FRM_QUICKLOGIN" useTemplate="TEMPL_STDDLGMENUVERYSMALL">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_quick_login"/>
+      <UiForm id="FRM_FORM" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiLabel id="LBL_NAME" useTemplate="TEMPL_DLGLABEL"/>
+        <UiLabel id="LBL_WORLD" useTemplate="TEMPL_DLGLABEL" textAlignH="right"/>
+      </UiForm>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_CANCEL" text="id_cancel"/>
+      <UiButton id="BTN_OK" useTemplate="TEMPL_DLGBUTTON_OK" text="id_ok" hasFocusOnKeyOnly="true"/>
+    </UiForm>
+    <!-- /quick login dialog -->
+    <!-- new game vocation dialog -->
+    <UiForm id="FRM_NEWGAME_VOCATION" useTemplate="TEMPL_STDDLGMENU" keyNavigationMode="tab">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_new_game_vocation"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiTemplate id="TEMPL_VOC_CLICKBTN" useTemplate="TEMPL_BUTTON_BASE" size="25,25" sizeType="absolute_mm"/>
+        <UiTemplate id="TEMPL_VOC_BTN" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_vocation_background_idle.png;scaleType:9grid,6x6,31x31,multipleStretched" onPressedImage="%UIPATH%/9grid_vocation_background_active.png;scaleType:9grid,6x6,31x31,multipleStretched"/>
+        <UiTemplate id="TEMPL_VOC_PIC" alignV="center" alignVWith="center" alignH="center" alignHWith="center" handlePointer="false" offset="0,0" offsetType="absolute" scalingMode="onlyDensityFactor"/>
+        <UiButton id="BTN_CLICKWARRIORMALE" useTemplate="TEMPL_VOC_CLICKBTN" alignH="left" alignHWith="center" offset="-67,0" offsetType="absolute_mm" layer="2" tab="-1"/>
+        <UiButton id="BTN_CLICKWARRIORFEMALE" useTemplate="TEMPL_VOC_CLICKBTN" anchor="BTN_CLICKWARRIORMALE" alignHWith="right" offset="2,0" offsetType="absolute_mm" layer="2" tab="-1"/>
+        <UiButton id="BTN_CLICKWIZARDMALE" useTemplate="TEMPL_VOC_CLICKBTN" anchor="BTN_CLICKWARRIORFEMALE" alignHWith="right" offset="2,0" offsetType="absolute_mm" layer="2" tab="-1"/>
+        <UiButton id="BTN_CLICKWIZARDFEMALE" useTemplate="TEMPL_VOC_CLICKBTN" anchor="BTN_CLICKWIZARDMALE" alignHWith="right" offset="2,0" offsetType="absolute_mm" layer="2" tab="-1"/>
+        <UiButton id="BTN_CLICKEXISTING" useTemplate="TEMPL_VOC_CLICKBTN" anchor="BTN_CLICKWIZARDFEMALE" alignHWith="right" offset="4,0" offsetType="absolute_mm" layer="2" tab="-1"/>
+        <UiButton id="BTN_WARRIORMALE" useTemplate="TEMPL_VOC_BTN" anchor="BTN_CLICKWARRIORMALE" tab="1"/>
+        <UiButton id="BTN_WARRIORFEMALE" useTemplate="TEMPL_VOC_BTN" anchor="BTN_CLICKWARRIORFEMALE" tab="2"/>
+        <UiButton id="BTN_WIZARDMALE" useTemplate="TEMPL_VOC_BTN" anchor="BTN_CLICKWIZARDMALE" tab="3"/>
+        <UiButton id="BTN_WIZARDFEMALE" useTemplate="TEMPL_VOC_BTN" anchor="BTN_CLICKWIZARDFEMALE" tab="4"/>
+        <UiButton id="BTN_EXISTING" useTemplate="TEMPL_VOC_BTN" anchor="BTN_CLICKEXISTING" tab="5"/>
+        <!-- vocation images -->
+        <UiImage id="PIC_WARRIORMALE" useTemplate="TEMPL_VOC_PIC" anchor="BTN_WARRIORMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,0,0,94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor"/>
+        <UiImage id="PIC_WARRIORFEMALE" useTemplate="TEMPL_VOC_PIC" anchor="BTN_WARRIORFEMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,94,0,2*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor"/>
+        <UiImage id="PIC_WIZARDMALE" useTemplate="TEMPL_VOC_PIC" anchor="BTN_WIZARDMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,2*94,0,3*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor"/>
+        <UiImage id="PIC_WIZARDFEMALE" useTemplate="TEMPL_VOC_PIC" anchor="BTN_WIZARDFEMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,3*94,0,4*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor"/>
+        <UiImage id="PIC_EXISTING" useTemplate="TEMPL_VOC_PIC" anchor="BTN_CLICKEXISTING" backgroundImage="%UIPATH%/Mainmenu_CharacterAdd.png;scaleType:multipleCenter" scalingMode="onlyDensityFactor"/>
+        <UiLabel id="LBL_VOCATIONDESCRIPTION" useTemplate="TEMPL_DLGLABEL" dockTop="BTN_WARRIORMALE,bottom,-2,absolute_mm" dockBottom="PARENT,bottom,0,absolute_mm" backgroundImage="%UIPATH%/9grid_backdrop_smallbox.png;scaleType:9grid,1x1,19x19,multipleStretched"/>
+      </UiForm>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK" layer="2"/>
+      <UiButton id="BTN_OK" useTemplate="TEMPL_DLGBUTTON_OK" text="id_ok" tab="-1"/>
+    </UiForm>
+    <!-- /new game vocation dialog -->
+    <!-- new game dialog -->
+    <UiForm id="FRM_NEWGAME" useTemplate="TEMPL_STDDLGMENU">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_new_game"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiTextBox id="TXT_NAME" useTemplate="TEMPL_DLGTEXTBOX" emptyText="id_name" size="50,10" sizeType="relativeToParent,absolute_mm" buttonType="next" maxCharacters="10" tab="1" hasFocusOnKeyOnly="true" clearLineButton="TEMPL_RANDOMBUTTON"/>
+        <UiTextBox id="TXT_PASSWORD" useTemplate="TEMPL_DLGTEXTBOX" emptyText="id_enter_password" anchor="TXT_NAME" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" buttonType="next" type="password" maxCharacters="10" tab="2" clearLineButton="TEMPL_TOGGLESECUREBUTTON"/>
+        <UiTextBox id="TXT_PASSWORDREPEAT" useTemplate="TEMPL_DLGTEXTBOX" emptyText="id_repeat_password" anchor="TXT_PASSWORD" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" buttonType="next" type="password" maxCharacters="10" tab="3" clearLineButton="TEMPL_TOGGLESECUREBUTTON"/>
+        <UiButton id="BTN_PREVWORLD" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" foregroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm" anchor="TXT_PASSWORDREPEAT" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" layer="4" hotkey="bindingcommand_navigateleft" tab="4"/>
+        <UiButton id="BTN_NEXTWORLD" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" foregroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" imageTransformation="flipH" size="10,10" sizeType="absolute_mm" anchor="TXT_PASSWORDREPEAT" alignH="right" alignHWith="right" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" layer="4" hotkey="bindingcommand_navigateright" tab="5"/>
+        <UiLabel id="LBL_WORLD" useTemplate="TEMPL_DLGLABEL" anchor="TXT_PASSWORDREPEAT" size="0,10" sizeType="absolute_mm" alignVWith="bottom" offset="0,-1" dockLeft="BTN_PREVWORLD,right,1,absolute_mm" dockRight="BTN_NEXTWORLD,left,-1,absolute_mm" offsetType="absolute_mm" text="id_world_pre" textAlignH="center" backgroundImage="%UIPATH%/9grid_backdrop_smallbox.png;scaleType:9grid,1x1,19x19,multipleStretched"/>
+        <UiIf os="windowsphone">
+          <UiCheckBox id="CHK_AGE" borderSize="60,0,0,0" size="100,10" sizeType="relative,absolute_mm" text="id_age_confirm" anchor="BTN_PREVWORLD" alignVWith="bottom" offset="0,-2" offsetType="absolute_mm" checked="false" tab="5" fitHeightToText="true"/>
+        </UiIf>
+        <!-- character summary: char image, name, vocation -->
+        <UiForm id="FRM_SUMMARY" alignH="center" alignHWith="center" offset="25,0" offsetType="relativeToParent" size="50,50" sizeType="absolute_mm" backgroundImage="%UIPATH%/9grid_backdrop_smallbox.png;scaleType:9grid,1x1,19x19,multipleStretched">
+          <UiImage id="PIC_SUMMARY_WARRIORMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,0,0,94,94;scaleType:multipleCenter" size="25,25" sizeType="absolute_mm" handlePointer="false" scalingMode="onlyDensityFactor" alignH="center" alignHWith="center" offset="0,-1" offsetType="absolute"/>
+          <UiImage id="PIC_SUMMARY_WARRIORFEMALE" anchor="PIC_SUMMARY_WARRIORMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,94,0,2*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor" handlePointer="false" alignH="center" alignHWith="center" alignV="center" alignVWith="center" layer="4"/>
+          <UiImage id="PIC_SUMMARY_WIZARDMALE" anchor="PIC_SUMMARY_WARRIORMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,2*94,0,3*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor" handlePointer="false" alignH="center" alignHWith="center" alignV="center" alignVWith="center" layer="4"/>
+          <UiImage id="PIC_SUMMARY_WIZARDFEMALE" anchor="PIC_SUMMARY_WARRIORMALE" backgroundImage="%UIPATH%/backdrop_sprites.png,0,3*94,0,4*94,94;scaleType:multipleCenter" scalingMode="onlyDensityFactor" handlePointer="false" alignH="center" alignHWith="center" alignV="center" alignVWith="center" layer="4"/>
+          <UiLabel id="LBL_SUMMARY_INFO" useTemplate="TEMPL_DLGLABEL" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" size="100,25" sizeType="relative,absolute_mm" textAlignH="center" textAlignV="center"/>
+        </UiForm>
+        <!-- /character summary -->
+      </UiForm>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+      <UiButton id="BTN_NEXT" useTemplate="TEMPL_DLGBUTTON_OK" text="id_start_game"/>
+    </UiForm>
+    <!-- /new game dialog -->
+    <!-- new game name proposal dialog -->
+    <UiForm id="FRM_NAMEPROPOSALS" useTemplate="TEMPL_STDDLGMENU">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_name_proposals"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENTFULL">
+        <UiLabel id="LBL_EXPLANATION" useTemplate="TEMPL_DLGLISTHEADER"/>
+        <UiScrollbar id="SCB_NAMEPROPOSALSV" useTemplate="TEMPL_SCROLLBAR"/>
+        <UiListContainer id="LST_NAMEPROPOSALS" useTemplate="TEMPL_DLGLIST" dockTop="LBL_EXPLANATION,bottom,0" dockBottom="PARENT,bottom,5" verticalScrollbar="SCB_NAMEPROPOSALSV" tab="0" hasFocusOnKeyOnly="true" autoSelectFirstVisibleElementOnFocusOnKeyOnly="true">
+          <UiForm id="LSE_TEMPLATE" template="true" useTemplate="TEMPL_DLGLISTITEM">
+            <UiLabel id="LBL_NAME" useTemplate="TEMPL_LABEL" text="id_name"/>
+          </UiForm>
+        </UiListContainer>
+      </UiForm>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+    </UiForm>
+    <!-- /new game name proposal dialog -->
+    <!--  intro comics -->
+    <UiTemplate id="TEMPL_INTRO_FORM" backgroundImage="%UIPATH%/9grid_backdrop_compicpanel.png;scaleType:9grid,3x3,50x50" modal="true" fadeEffect="fly" fadeInSound="1" fadeOutSound="2" fadeDuration="800" fadeInFrom="right" fadeOutTo="left" displayStatusbar="false" keyNavigationMode="none"/>
+    <UiTemplate id="TEMPL_INTRO_COMIC" size="100,65" sizeType="relativeToParent" layer="0"/>
+    <UiTemplate id="TEMPL_INTRO_LBL" backgroundImage="%UIPATH%/9grid_backdrop_comicpanel_text.png;scaleType:9grid,2x2,6x6" alignV="bottom" alignVWith="bottom" alignH="center" alignHWith="center" size="98,30" sizeType="relativeToParent" offset="0,5" offsetType="absolute" textAlignH="center" layer="1" fitHeightToText="true" borderSize="20,20,20,20" scaleOffset="false"/>
+    <UiTemplate id="TEMPL_INTRO_BTNBACK" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" foregroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm" anchor="TXT_INTRO" alignV="bottom" alignVWith="top" layer="4" hotkey="bindingcommand_navigateleft,bindingcommand_navigatecancel,bindingcommand_navigateback"/>
+    <UiTemplate id="TEMPL_INTRO_BTNNEXT" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" foregroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" imageTransformation="flipH" size="10,10" sizeType="absolute_mm" anchor="TXT_INTRO" alignH="right" alignHWith="right" alignV="bottom" alignVWith="top" layer="4" hotkey="bindingcommand_navigateok,bindingcommand_navigateaction,bindingcommand_navigateright"/>
+    <UiForm id="FRM_NEWGAME_INTRO_1" useTemplate="TEMPL_INTRO_FORM">
+      <UiImage id="IMG_COMIC" useTemplate="TEMPL_INTRO_COMIC" backgroundImage="%UIPATH%/backdrop_comicpanels_1.png;scaleType:multipleCenter"/>
+      <UiLabel id="TXT_INTRO" useTemplate="TEMPL_INTRO_LBL" text="id_intro_page_1"/>
+      <UiSwipe id="SWP_NEXTORBACK" layer="2"/>
+      <UiIf os="windowsphone">
+        <UiButton id="BTN_CLOSE" size="0,0" sizeType="absolute" hotkey="bindingcommand_navigatecancel"/>
+      </UiIf>
+      <UiButton id="BTN_NEXT" useTemplate="TEMPL_INTRO_BTNNEXT"/>
+    </UiForm>
+    <UiForm id="FRM_NEWGAME_INTRO_2" useTemplate="TEMPL_INTRO_FORM">
+      <UiImage id="IMG_COMIC" useTemplate="TEMPL_INTRO_COMIC" backgroundImage="%UIPATH%/backdrop_comicpanels_2.png;scaleType:multipleCenter"/>
+      <UiLabel id="TXT_INTRO" useTemplate="TEMPL_INTRO_LBL" text="id_intro_page_2"/>
+      <UiSwipe id="SWP_NEXTORBACK" layer="2"/>
+      <UiButton id="BTN_NEXT" useTemplate="TEMPL_INTRO_BTNNEXT"/>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_INTRO_BTNBACK"/>
+    </UiForm>
+    <UiForm id="FRM_NEWGAME_INTRO_3" useTemplate="TEMPL_INTRO_FORM">
+      <UiImage id="IMG_COMIC" useTemplate="TEMPL_INTRO_COMIC" backgroundImage="%UIPATH%/backdrop_comicpanels_3.png;scaleType:multipleCenter"/>
+      <UiLabel id="TXT_INTRO" useTemplate="TEMPL_INTRO_LBL" text="id_intro_page_3"/>
+      <UiSwipe id="SWP_NEXTORBACK" layer="2"/>
+      <UiButton id="BTN_NEXT" useTemplate="TEMPL_INTRO_BTNNEXT"/>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_INTRO_BTNBACK"/>
+    </UiForm>
+    <UiForm id="FRM_NEWGAME_INTRO_4" useTemplate="TEMPL_INTRO_FORM">
+      <UiImage id="IMG_COMIC" useTemplate="TEMPL_INTRO_COMIC" backgroundImage="%UIPATH%/backdrop_comicpanels_4.png;scaleType:multipleCenter"/>
+      <UiLabel id="TXT_INTRO" useTemplate="TEMPL_INTRO_LBL" text="id_intro_page_4"/>
+      <UiSwipe id="SWP_NEXTORBACK" layer="2"/>
+      <UiButton id="BTN_NEXT" useTemplate="TEMPL_INTRO_BTNNEXT"/>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_INTRO_BTNBACK"/>
+    </UiForm>
+    <UiForm id="FRM_NEWGAME_INTRO_5" useTemplate="TEMPL_INTRO_FORM">
+      <UiImage id="IMG_COMIC" useTemplate="TEMPL_INTRO_COMIC" backgroundImage="%UIPATH%/backdrop_comicpanels_5.png;scaleType:multipleCenter"/>
+      <UiLabel id="TXT_INTRO" useTemplate="TEMPL_INTRO_LBL" text="id_intro_page_5"/>
+      <UiSwipe id="SWP_NEXTORBACK" layer="2"/>
+      <UiButton id="BTN_NEXT" useTemplate="TEMPL_INTRO_BTNNEXT"/>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_INTRO_BTNBACK"/>
+    </UiForm>
+    <!-- /intro comics -->
+    <!-- add existing character dialog -->
+    <UiForm id="FRM_ADDCHARACTERS" useTemplate="TEMPL_STDDLGMENUSMALL">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_add_character_header"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiTextBox id="TXT_NAME" useTemplate="TEMPL_DLGTEXTBOX" emptyText="id_name" buttonType="next" maxCharacters="10" hasFocusOnKeyOnly="true" tab="1"/>
+        <UiButton id="BTN_PREVWORLD" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" foregroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" size="10,10" sizeType="absolute_mm" anchor="TXT_NAME" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" layer="4" hotkey="bindingcommand_navigateleft" tab="2"/>
+        <UiButton id="BTN_NEXTWORLD" useTemplate="TEMPL_BUTTON_BASE" backgroundImage="%UIPATH%/9grid_button_default_idle.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" onPressedImage="%UIPATH%/9grid_button_default_active.png,0,0,0,0,0;scaleType:9grid,7x8,32x33,multipleStretched" foregroundImage="%UIPATH%/button_back_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/button_back_active.png;scaleType:multipleCenter" imageTransformation="flipH" size="10,10" sizeType="absolute_mm" anchor="TXT_NAME" alignH="right" alignHWith="right" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" layer="4" hotkey="bindingcommand_navigateright" tab="3"/>
+        <UiLabel id="LBL_WORLD" useTemplate="TEMPL_DLGLABEL" anchor="TXT_NAME" size="0,10" sizeType="absolute_mm" alignVWith="bottom" offset="0,-1" dockLeft="BTN_PREVWORLD,right,1,absolute_mm" dockRight="BTN_NEXTWORLD,left,-1,absolute_mm" offsetType="absolute_mm" text="id_world_pre" textAlignH="center" backgroundImage="%UIPATH%/9grid_backdrop_smallbox.png;scaleType:9grid,1x1,19x19,multipleStretched"/>
+      </UiForm>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+      <UiButton id="BTN_OK" useTemplate="TEMPL_DLGBUTTON_OK" text="id_save"/>
+    </UiForm>
+    <!-- /add existing character dialog -->
+    <!-- password dialog -->
+    <UiForm id="FRM_PASSWORD" useTemplate="TEMPL_STDDLGMENUSMALL">
+      <!-- hasFocus on this control is ignored, the behaviour is hard coded -->
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_password"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiTextBox id="TXT_PASSWORD" useTemplate="TEMPL_DLGTEXTBOX" emptyText="id_enter_password" buttonType="push" buttonTarget="PARENT-&gt;PARENT-&gt;BTN_OK" type="password" maxCharacters="10" tab="1" clearLineButton="TEMPL_TOGGLESECUREBUTTON"/>
+        <UiIf os="android|windowsphone|ios">
+          <UiForm id="FRM_SAVEPASSWORD" useTemplate="TEMPL_LISTITEMBASE" anchor="TXT_PASSWORD" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" tab="2" keyAccessMode="all">
+            <UiLabel id="LBL_NAME" useTemplate="TEMPL_DLGLABEL,TEMPL_DLGOPTION_LEFT" text="id_savepassword"/>
+            <UiComboBox id="CBO_SAVEPASSWORD" useTemplate="TEMPL_COMBOBOX,TEMPL_DLGOPTION_RIGHT"/>
+          </UiForm>
+        </UiIf>
+      </UiForm>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+      <UiButton id="BTN_OK" useTemplate="TEMPL_DLGBUTTON_OK" text="id_next"/>
+    </UiForm>
+    <!-- /password dialog -->
+    <!-- options dialog -->
+    <UiForm id="FRM_OPTIONS" useTemplate="TEMPL_STDDLGMENULARGE">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_options"/>
+      <!-- header -->
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiListElement id="LSE_HEADER" useTemplate="TEMPL_DLGLISTHEADER">
+          <UiLabel id="LBL_NAME" useTemplate="TEMPL_DLGLABEL,TEMPL_DLGOPTION_LEFT" text="id_name"/>
+          <UiLabel id="LBL_VALUE" useTemplate="TEMPL_DLGLABEL,TEMPL_DLGOPTION_RIGHT" text="id_value" textAlignH="center"/>
+        </UiListElement>
+        <!-- option list -->
+        <UiScrollbar id="SCB_LSTOPTIONSV" useTemplate="TEMPL_SCROLLBAR"/>
+        <UiListContainer id="LST_OPTIONS" useTemplate="TEMPL_DLGLIST" dockTop="LSE_HEADER,bottom,0" dockBottom="LBL_HELP,top,5" verticalScrollbar="SCB_LSTOPTIONSV" tab="0" selectionMode="none" hasFocusOnKeyOnly="true" autoSelectFirstVisibleElementOnFocusOnKeyOnly="true">
+          <!--combobox option-->
+          <UiListElement id="LSE_TEMPLATECBO" template="true" useTemplate="TEMPL_DLGLISTITEM_SELECT" growToFit="true" keyAccessMode="all">
+            <UiLabel id="LBL_NAME" useTemplate="TEMPL_DLGLABEL,TEMPL_DLGOPTION_LEFT" text="id_name" fitHeightToText="true"/>
+            <UiComboBox id="CBO_VALUE" useTemplate="TEMPL_COMBOBOX,TEMPL_DLGOPTION_RIGHT" fitHeightToText="true" itemImageon="%UIPATH%/9grid_checkbox_active.png;scaleType:9grid,5x5,37x32,multipleStretched" itemImageoff="%UIPATH%/9grid_checkbox_idle.png;scaleType:9grid,37x3,74x37,multipleStretched" itemImagede="%UIPATH%/Flags_ger.png;scaleType:multipleCenter" itemImageen="%UIPATH%/Flags_eng.png;scaleType:multipleCenter" itemImagems="%UIPATH%/Flags_ms.png;scaleType:multipleCenter" itemImagept="%UIPATH%/Flags_pt.png;scaleType:multipleCenter"/>
+          </UiListElement>
+          <!--textbox option-->
+          <UiListElement id="LSE_TEMPLATETXT" template="true" useTemplate="TEMPL_DLGLISTITEM_SELECT" growToFit="true" keyAccessMode="all">
+            <UiLabel id="LBL_NAME" useTemplate="TEMPL_DLGLABEL,TEMPL_DLGOPTION_LEFT" text="id_name" fitHeightToText="true"/>
+            <UiTextBox id="TXT_VALUE" useTemplate="TEMPL_DLGTEXTBOX,TEMPL_DLGOPTION_RIGHT" fitHeightToText="true"/>
+          </UiListElement>
+          <!--button option-->
+          <UiListElement id="LSE_TEMPLATEBTN" template="true" useTemplate="TEMPL_DLGLISTITEM_SELECT" growToFit="true" keyAccessMode="all">
+            <UiLabel id="LBL_NAME" useTemplate="TEMPL_DLGLABEL,TEMPL_DLGOPTION_LEFT" text="id_name" fitHeightToText="true"/>
+            <UiButton id="BTN_ACTION" useTemplate="TEMPL_BUTTON,TEMPL_DLGOPTION_RIGHT" fitHeightToText="true"/>
+          </UiListElement>
+        </UiListContainer>
+        <!-- option help -->
+        <UiLabel id="LBL_HELP" dockLeft="LSE_HEADER,left,0" dockRight="LSE_HEADER,right,0" dockBottom="PARENT,bottom,5" size="0,15" sizeType="relativeToParent" fitHeightToText="true"/>
+      </UiForm>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+      <UiButton id="BTN_OK" useTemplate="TEMPL_DLGBUTTON_OK" text="id_save"/>
+    </UiForm>
+    <!-- /options dialog -->
+    <!-- about dialogs -->
+    <UiForm id="FRM_ABOUT_1" useTemplate="TEMPL_STDDLGMENU">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_about"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiLabel id="LBL_APP_INFO" useTemplate="TEMPL_DLGLABEL"/>
+        <UiLabel id="LBL_VERSION" useTemplate="TEMPL_DLGLABEL" anchor="LBL_APP_INFO" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm"/>
+        <UiLabel id="LBL_LANGUAGE" useTemplate="TEMPL_DLGLABEL" anchor="LBL_VERSION" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm"/>
+        <UiLabel id="LBL_UID" useTemplate="TEMPL_DLGLABEL" anchor="LBL_LANGUAGE" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm"/>
+        <UiLabel id="LBL_EMAIL_INFO" useTemplate="TEMPL_DLGLABEL" text="id_email_support" anchor="LBL_UID" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm"/>
+        <UiLabel id="LBL_WEBSITE_INFO" useTemplate="TEMPL_DLGLABEL" text="id_website" anchor="LBL_EMAIL_INFO" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm"/>
+        <UiLabel id="LBL_COPYRIGHT_INFO" useTemplate="TEMPL_DLGLABEL" anchor="LBL_WEBSITE_INFO" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" text="id_copyright_cipsoft"/>
+        <UiLabel id="LBL_COPYRIGHT_NOTICE" useTemplate="TEMPL_DLGLABEL" text="id_copyright_notice" anchor="LBL_COPYRIGHT_INFO" alignVWith="bottom" offset="0,-1" offsetType="absolute_mm" size="100,300" sizeType="relative"/>
+      </UiForm>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+      <UiButton id="BTN_EXIT" useTemplate="TEMPL_DLGBUTTON_OK" text="id_ok" hasFocusOnKeyOnly="true"/>
+    </UiForm>
+    <!-- /about dialogs -->
+    <!-- login status dialog -->
+    <UiForm id="FRM_LOGIN" useTemplate="TEMPL_STDDLGMENUSMALL">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_login"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiLabel id="LBL_CHARACTER" useTemplate="TEMPL_DLGLABEL"/>
+        <UiLabel id="LBL_WORLD" useTemplate="TEMPL_DLGLABEL" textAlignH="right"/>
+        <UiLabel id="LBL_STATUS" useTemplate="TEMPL_DLGLABEL" dockTop="LBL_CHARACTER,bottom,-2,absolute_mm" textAlignV="center" fitHeightToText="true"/>
+        <UiProgressBar id="PBA_UPDATE" useTemplate="TEMPL_DLGPROGRESSBAR" backgroundImage="%UIPATH%/9grid_statusbar_loading.png;scaleType:9grid;7x5,8x6,multipleStretched" dockLeft="PIC_PBAUPDATEBACKGROUND,left,3,absolute" dockRight="PIC_PBAUPDATEBACKGROUND,right,-3,absolute" dockTop="PIC_PBAUPDATEBACKGROUND,top,-3,absolute" dockBottom="PIC_PBAUPDATEBACKGROUND,bottom,3,absolute" layer="1"/>
+        <UiImage id="PIC_PBAUPDATEBACKGROUND" backgroundImage="%UIPATH%/9grid_statusbar_loading_backdrop.png,0,0,0,0,0;scaleType:9grid,3x3,28x15,multipleStretched" size="100,9" sizeType="relative,absolute_mm" anchor="LBL_STATUS" alignVWith="bottom" offset="0,-2" offsetType="absolute_mm" layer="0"/>
+        <UiLabel id="LBL_UPDATE" useTemplate="TEMPL_LABEL" foregroundColor="#000000FF" anchor="PBA_UPDATE" textAlignH="center" textAlignV="center" layer="2"/>
+        <UiProgressBar id="PBA_DOWNLOAD" useTemplate="TEMPL_DLGPROGRESSBAR" visible="false" backgroundImage="%UIPATH%/9grid_statusbar_loading.png;scaleType:9grid;7x5,8x6,multipleStretched" dockLeft="PIC_PBADOWNLOADBACKGROUND,left,3,absolute" dockRight="PIC_PBADOWNLOADBACKGROUND,right,-3,absolute" dockTop="PIC_PBADOWNLOADBACKGROUND,top,-3,absolute" dockBottom="PIC_PBADOWNLOADBACKGROUND,bottom,3,absolute" layer="1"/>
+        <UiImage id="PIC_PBADOWNLOADBACKGROUND" backgroundImage="%UIPATH%/9grid_statusbar_loading_backdrop.png,0,0,0,0,0;scaleType:9grid,3x3,28x15,multipleStretched" visible="false" size="100,9" sizeType="relative,absolute_mm" anchor="PIC_PBAUPDATEBACKGROUND" alignVWith="bottom" offset="0,-2" offsetType="absolute_mm" layer="0"/>
+        <UiIf os="windowsphone">
+          <UiLabel id="LBL_INFORMATION" useTemplate="TEMPL_DLGLABEL" dockLeft="PBA_DOWNLOAD,left,0" dockRight="PBA_DOWNLOAD,right,0" dockTop="PBA_DOWNLOAD,bottom,-2,absolute_mm" text="id_additional_charges_may_apply" textAlignV="center" fitHeightToText="true"/>
+        </UiIf>
+        <UiLabel id="LBL_DOWNLOAD" useTemplate="TEMPL_LABEL" visible="false" foregroundColor="#000000FF" anchor="PBA_DOWNLOAD" textAlignH="center" textAlignV="center" layer="2"/>
+      </UiForm>
+      <UiButton id="BTN_CANCEL" useTemplate="TEMPL_DLGBUTTON_CANCEL" text="id_cancel"/>
+    </UiForm>
+    <!-- /login status dialog -->
+    <!-- message of the day dialog -->
+    <UiForm id="FRM_MOTD" useTemplate="TEMPL_STDDLGMENUSMALL">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_news"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiScrollbar id="SCB_MOTDV" useTemplate="TEMPL_SCROLLBAR" tab="0"/>
+        <UiListContainer id="LST_MOTD" useTemplate="TEMPL_DLGLIST" dockBottom="PARENT,bottom,2,absolute_mm" verticalScrollbar="SCB_MOTDV" keyNavigationMode="none">
+          <UiLabel id="LBL_MOTD" useTemplate="TEMPL_DLGLABEL" fitHeightToText="true" textAlignH="center"/>
+        </UiListContainer>
+      </UiForm>
+      <UiButton id="BTN_CLOSE" size="0,0" sizeType="absolute" hotkey="bindingcommand_navigatecancel"/>
+      <UiButton id="BTN_OK" useTemplate="TEMPL_DLGBUTTON_OK" text="id_ok"/>
+    </UiForm>
+    <!-- /message of the day dialog -->
+    <!-- outfit shop dialog -->
+    <UiTemplate id="TEMPL_OUTFITSHOPCONTENT">
+      <UiForm id="FRM_MENU" useTemplate="TEMPL_DLGLISTHEADER" tab="-1" hasFocus="true" layer="2" size="100,100" sizeType="relativeToParent,relativeToTile">
+        <UiItemSlot id="OBJ_PREVIEWPLAYER" useTemplate="TEMPL_GAMEOBJECT" alignV="center" alignVWith="center" renderLights="true" limitDrawArea="true"/>
+        <UiItemSlot id="ITM_SHOP" hotkey="bindingcommand_outfitshop" anchor="OBJ_PREVIEWPLAYER" alignV="center" alignVWith="center" alignHWith="right" tab="-1" useTemplate="TEMPL_ITEMSLOT" objectId="icon,2,100"/>
+        <UiIf input="key|key_and_touch">
+          <UiLabel id="LBL_SHOP_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_outfitshop" anchor="ITM_SHOP"/>
+        </UiIf>
+      </UiForm>
+      <!-- row list -->
+      <!-- list dialog -->
+      <UiScrollbar id="SCB_LSTCATEGORYLIST" useTemplate="TEMPL_SCROLLBAR"/>
+      <UiListContainer id="LST_CATEGORYLIST" useTemplate="TEMPL_INGAMELIST" dockTop="FRM_MENU,bottom,-5" dockBottom="LBL_FOOTER,top,0" verticalScrollbar="SCB_LSTCATEGORYLIST" forwardPointer="true" tab="0" keyNavigationMode="tab">
+        <!-- scroll button template -->
+        <UiForm id="LSE_CATEGORY_HAIR" useTemplate="TEMPL_DLGLISTITEM" hotkey="bindingcommand_outfithair" growToFit="true">
+          <UiImage id="IMG_ICON" useTemplate="TEMPL_GAMEOBJECT" alignV="center" alignVWith="center" backgroundImage="%UIPATH%/tile_backdrop_outfit-hair.png;scaleType:multipleCenter" handlePointer="false"/>
+          <UiIf input="key|key_and_touch">
+            <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_outfithair" anchor="IMG_ICON"/>
+          </UiIf>
+          <UiLabel id="LBL_LEFT" useTemplate="TEMPL_LABEL" dockLeft="IMG_ICON,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_hair"/>
+          <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="7,18" sizeType="absolute" alignV="center" alignVWith="center" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+        </UiForm>
+        <UiForm id="LSE_CATEGORY_HEAD" useTemplate="TEMPL_DLGLISTITEM" hotkey="bindingcommand_outfithead" growToFit="true">
+          <UiImage id="IMG_ICON" useTemplate="TEMPL_GAMEOBJECT" alignV="center" alignVWith="center" backgroundImage="%UIPATH%/tile_backdrop_outfit-face.png;scaleType:multipleCenter" handlePointer="false"/>
+          <UiIf input="key|key_and_touch">
+            <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_outfithead" anchor="IMG_ICON"/>
+          </UiIf>
+          <UiLabel id="LBL_LEFT" useTemplate="TEMPL_LABEL" dockLeft="IMG_ICON,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_head"/>
+          <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="7,18" sizeType="absolute" alignV="center" alignVWith="center" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+        </UiForm>
+        <UiForm id="LSE_CATEGORY_BODY" useTemplate="TEMPL_DLGLISTITEM" hotkey="bindingcommand_outfitbody" growToFit="true">
+          <UiImage id="IMG_ICON" useTemplate="TEMPL_GAMEOBJECT" alignV="center" alignVWith="center" backgroundImage="%UIPATH%/tile_backdrop_outfit-body.png;scaleType:multipleCenter" handlePointer="false"/>
+          <UiIf input="key|key_and_touch">
+            <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_outfitbody" anchor="IMG_ICON"/>
+          </UiIf>
+          <UiLabel id="LBL_LEFT" useTemplate="TEMPL_LABEL" dockLeft="IMG_ICON,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_body"/>
+          <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="7,18" sizeType="absolute" alignV="center" alignVWith="center" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+        </UiForm>
+        <UiForm id="LSE_CATEGORY_EXTRAS" useTemplate="TEMPL_DLGLISTITEM" hotkey="bindingcommand_outfitextras" growToFit="true">
+          <UiImage id="IMG_ICON" useTemplate="TEMPL_GAMEOBJECT" alignV="center" alignVWith="center" backgroundImage="%UIPATH%/tile_backdrop_outfit-extras.png;scaleType:multipleCenter" handlePointer="false"/>
+          <UiIf input="key|key_and_touch">
+            <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_outfitextras" anchor="IMG_ICON"/>
+          </UiIf>
+          <UiLabel id="LBL_LEFT" useTemplate="TEMPL_LABEL" dockLeft="IMG_ICON,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_extras"/>
+          <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="7,18" sizeType="absolute" alignV="center" alignVWith="center" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+        </UiForm>
+      </UiListContainer>
+      <UiScrollbar id="SCB_LSTOUTFITS" useTemplate="TEMPL_SCROLLBAR" visible="false"/>
+      <UiListContainer id="LST_OUTFITS" useTemplate="TEMPL_INGAMELIST" dockTop="FRM_MENU,bottom,-1,absolute_mm" dockBottom="LBL_FOOTER,top,0" visible="false" verticalScrollbar="SCB_LSTOUTFITS" fillDirection="cols" maxCols="4" tab="0" keyNavigationMode="location">
+        <UiItemSlot id="ITM_OUTFIT" template="true" useTemplate="TEMPL_ITEMSLOT" renderLights="true" limitDrawArea="true"/>
+      </UiListContainer>
+      <!-- list footer -->
+      <UiLabel id="LBL_FOOTER" useTemplate="TEMPL_DLGLISTFOOTER" shrinkIfInvisible="both" dockBottom="PARENT,bottom,0"/>
+    </UiTemplate>
+    <UiForm id="FRM_OUTFITSHOP_MAINMENU" useTemplate="TEMPL_STDDLGMENULARGE">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_outfit_shop"/>
+      <!-- menu form -->
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_OUTFITSHOPCONTENT,TEMPL_STDDLGMENUCONTENT" hasFocus="true"/>
+      <!--UiButton id="BTN_EXIT" useTemplate="TEMPL_DLGBUTTON_CANCEL" text="id_cancel"/-->
+      <UiButton id="BTN_OK" useTemplate="TEMPL_DLGBUTTON_OK" text="id_accept"/>
+      <UiButton id="BTN_BACKMENU" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+    </UiForm>
+    <UiForm id="FRM_OUTFITSHOP" useTemplate="TEMPL_STDDLGMENULARGEINGAME" layer="40">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_outfit_shop"/>
+      <!-- menu form -->
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_OUTFITSHOPCONTENT,TEMPL_STDDLGMENUCONTENT" hasFocus="true"/>
+      <UiButton id="BTN_EXIT" useTemplate="TEMPL_DLGBUTTON_OK" text="id_accept"/>
+      <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+    </UiForm>
+    <!-- /outfit dialog -->
+    <!-- game-/statusmessages -->
+    <!-- the duration after which gamemessages are faded out are hard coded and depend on the length of the message -->
+    <UiForm id="FRM_GAMEMESSAGES" visible="false" useTemplate="TEMPL_POPUPMESSAGE_CONTAINER" dockLeft="FRM_VIEW-&gt;FRM_VIEWAREA,left,5,absolute_mm" dockRight="FRM_VIEW-&gt;FRM_VIEWAREA,right,-5,absolute_mm" alignV="center" alignVWith="center" offset="0,350" offsetType="relativeToTile" layer="50">
+      <UiLabel id="LBL_MESSAGE" useTemplate="TEMPL_POPUPMESSAGE" alignV="top" alignVWith="top"/>
+    </UiForm>
+    <!-- the duration after which statusmessages are faded out are hard coded and depend on the length of the message -->
+    <UiForm id="FRM_STATUSMESSAGES" visible="false" useTemplate="TEMPL_POPUPMESSAGE_CONTAINER" dockLeft="FRM_VIEW-&gt;FRM_VIEWAREA,left,5,absolute_mm" dockRight="FRM_VIEW-&gt;FRM_VIEWAREA,right,-5,absolute_mm" alignV="center" alignVWith="center" offset="0,-100" offsetType="relativeToTile" layer="65">
+      <UiLabel id="LBL_MESSAGE" useTemplate="TEMPL_POPUPMESSAGE" alignV="bottom" alignVWith="bottom"/>
+    </UiForm>
+    <!-- /game-/statusmessages -->
+    <!-- death dialog -->
+    <UiForm id="FRM_DEATH" useTemplate="TEMPL_STDDLGMENUVERYSMALL" layer="52">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_you_died"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT">
+        <UiLabel id="LBL_MESSAGE" useTemplate="TEMPL_DLGLABEL" text="id_you_died" textAlignH="center" textAlignV="center"/>
+      </UiForm>
+      <UiButton id="BTN_RECONNECT" useTemplate="TEMPL_DLGBUTTON_OK" text="id_restart"/>
+      <UiButton id="BTN_CANCEL" useTemplate="TEMPL_DLGBUTTON_CANCEL" text="id_cancel"/>
+    </UiForm>
+    <!-- /death dialog -->
+    <!-- ingame menu dialogs -->
+    <!-- ingame menu dialog -->
+    <UiForm id="FRM_GAMEMENU" useTemplate="TEMPL_STDDLGMENULARGEINGAME" visible="false" layer="40">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_ingame_menu"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENTFULL">
+        <UiScrollbar id="SCB_LSTMENU" useTemplate="TEMPL_SCROLLBAR"/>
+        <UiListContainer id="LST_GAMEMENU" useTemplate="TEMPL_INGAMELIST" dockBottom="PARENT,bottom,5" verticalScrollbar="SCB_LSTMENU" forwardPointer="true" tab="0" keyNavigationMode="tab">
+          <UiForm id="FRM_PREMIUM" useTemplate="TEMPL_DLGLISTITEM" growToFit="true">
+            <UiGameObject id="OBJ_IMAGE" useTemplate="TEMPL_GAMEOBJECT" shrinkIfInvisible="both" alignV="center" alignVWith="center" layer="4" objectId="icon,2,105" handlePointer="false"/>
+            <UiLabel id="LBL_TEMPAREA" dockLeft="OBJ_IMAGE,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_premium" handlePointer="false" tab="-1"/>
+            <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="5,100" sizeType="absolute_mm,relativeToParent" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+          </UiForm>
+          <UiForm id="FRM_CHARACTERINFO" useTemplate="TEMPL_DLGLISTITEM" growToFit="true">
+            <UiGameObject id="OBJ_IMAGE" useTemplate="TEMPL_GAMEOBJECT" shrinkIfInvisible="both" alignV="center" alignVWith="center" layer="4" objectId="icon,2,16" handlePointer="false"/>
+            <UiLabel id="LBL_TEMPAREA" dockLeft="OBJ_IMAGE,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_characterinfo" handlePointer="false" tab="-1"/>
+            <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="5,100" sizeType="absolute_mm,relativeToParent" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+          </UiForm>
+          <UiForm id="FRM_FORUM" useTemplate="TEMPL_DLGLISTITEM" growToFit="true">
+            <UiGameObject id="OBJ_IMAGE" useTemplate="TEMPL_GAMEOBJECT" shrinkIfInvisible="both" alignV="center" alignVWith="center" layer="4" objectId="icon,2,86" handlePointer="false"/>
+            <UiLabel id="LBL_TEMPAREA" dockLeft="OBJ_IMAGE,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_forum" handlePointer="false" tab="-1"/>
+            <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="5,100" sizeType="absolute_mm,relativeToParent" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+          </UiForm>
+          <UiForm id="FRM_SUPPORT" useTemplate="TEMPL_DLGLISTITEM" growToFit="true">
+            <UiGameObject id="OBJ_IMAGE" useTemplate="TEMPL_GAMEOBJECT" shrinkIfInvisible="both" alignV="center" alignVWith="center" layer="4" objectId="icon,2,104" handlePointer="false"/>
+            <UiLabel id="LBL_TEMPAREA" dockLeft="OBJ_IMAGE,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_support" handlePointer="false" tab="-1"/>
+            <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="5,100" sizeType="absolute_mm,relativeToParent" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+          </UiForm>
+          <UiForm id="FRM_DEBUG" useTemplate="TEMPL_DLGLISTITEM" growToFit="true">
+            <UiGameObject id="OBJ_IMAGE" useTemplate="TEMPL_GAMEOBJECT" shrinkIfInvisible="both" alignV="center" alignVWith="center" layer="4" objectId="icon,2,15" handlePointer="false"/>
+            <UiLabel id="LBL_TEMPAREA" dockLeft="OBJ_IMAGE,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_debug" handlePointer="false" tab="-1"/>
+            <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="5,100" sizeType="absolute_mm,relativeToParent" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+          </UiForm>
+          <UiForm id="FRM_LOGOUT" useTemplate="TEMPL_DLGLISTITEM" growToFit="true">
+            <UiGameObject id="OBJ_IMAGE" useTemplate="TEMPL_GAMEOBJECT" shrinkIfInvisible="both" alignV="center" alignVWith="center" layer="4" objectId="icon,2,106" handlePointer="false"/>
+            <UiLabel id="LBL_TEMPAREA" dockLeft="OBJ_IMAGE,right,0" dockRight="LBL_SELECTABLE,left,0" text="id_logout" handlePointer="false" tab="-1"/>
+            <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" shrinkIfInvisible="width" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="5,100" sizeType="absolute_mm,relativeToParent" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+          </UiForm>
+        </UiListContainer>
+      </UiForm>
+      <UiButton id="BTN_CONTINUE" useTemplate="TEMPL_DLGBUTTON_X"/>
+    </UiForm>
+    <!-- /ingame menu dialog -->
+    <!-- debug menu dialog -->
+    <UiForm id="FRM_DEBUG" useTemplate="TEMPL_STDDLGMENULARGEINGAME" visible="false" layer="40">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="id_ingame_menu"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENTFULL">
+        <UiScrollbar id="SCB_LSTMENU" useTemplate="TEMPL_SCROLLBAR"/>
+        <UiListContainer id="LST_MENU" useTemplate="TEMPL_INGAMELIST" verticalScrollbar="SCB_LSTMENU" forwardPointer="true" tab="0" keyNavigationMode="tab">
+          <UiButton id="BTN_DUMPOFFSCREEN" useTemplate="TEMPL_DLGBUTTON" dockLeft="PARENT,left,0" dockRight="PARENT,right,0" text="Dump Offscreen" tab="1"/>
+          <UiButton id="BTN_HIGHLIGHTCTRL" useTemplate="TEMPL_BUTTON" text="Highlight Control" tab="2" anchor="BTN_DUMPOFFSCREEN" alignVWith="bottom" offset="0,-2" offsetType="absolute" size="100,100" sizeType="relative"/>
+          <UiButton id="BTN_DEBUGCTRL" useTemplate="TEMPL_BUTTON" text="Debug Control" tab="3" anchor="BTN_HIGHLIGHTCTRL" alignVWith="bottom" offset="0,-2" offsetType="absolute" size="100,100" sizeType="relative"/>
+          <UiButton id="BTN_CRASH" useTemplate="TEMPL_BUTTON" text="Simulate Crash" tab="4" anchor="BTN_DEBUGCTRL" alignVWith="bottom" offset="0,-2" offsetType="absolute" size="100,100" sizeType="relative"/>
+          <UiButton id="BTN_THROWEXCEPTION" useTemplate="TEMPL_BUTTON" text="Simulate Exception" tab="5" anchor="BTN_CRASH" alignV="bottom" offset="0,2" offsetType="absolute" size="100,100" sizeType="relative"/>
+          <UiButton id="BTN_FREEMEMORYTEST" useTemplate="TEMPL_BUTTON" text="Free Memory" tab="6" anchor="BTN_THROWEXCEPTION" alignV="bottom" offset="0,2" offsetType="absolute" size="100,100" sizeType="relative"/>
+          <UiButton id="BTN_SHOWLOADINGTEST" useTemplate="TEMPL_BUTTON" text="Simulate Loading" tab="7" anchor="BTN_FREEMEMORYTEST" alignV="bottom" offset="0,2" offsetType="absolute" size="100,100" sizeType="relative"/>
+          <UiButton id="BTN_RELOADUIPACK" useTemplate="TEMPL_BUTTON" text="Reload Ui Pack" tab="8" anchor="BTN_SHOWLOADINGTEST" alignV="bottom" offset="0,2" offsetType="absolute" size="100,100" sizeType="relative"/>
+        </UiListContainer>
+      </UiForm>
+      <UiButton id="BTN_CLOSE" useTemplate="TEMPL_DLGBUTTON_X"/>
+    </UiForm>
+    <!-- /debug menu dialog -->
+    <!-- debug control dialog -->
+    <UiForm id="FRM_DEBUGCTRL" useTemplate="TEMPL_STDDLGMENULARGEINGAME" layer="40">
+      <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER" text="Debug Control"/>
+      <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENTFULL">
+        <UiListContainer id="LST_CONTROLS" useTemplate="TEMPL_INGAMELIST">
+          <UiForm id="LSE_TEMPLATE" template="true" useTemplate="TEMPL_DLGLISTITEM">
+            <UiButton id="BTN_NAME" text="id_name" handlePointer="false"/>
+          </UiForm>
+        </UiListContainer>
+      </UiForm>
+      <UiButton id="BTN_CLOSE" useTemplate="TEMPL_DLGBUTTON_X"/>
+    </UiForm>
+    <!-- /debug control dialog -->
+    <!-- game view -->
+    <UiForm id="FRM_VIEW" opaque="true" layer="1">
+      <!-- game view area -->
+      <UiGameViewArea id="FRM_VIEWAREA" size="-1,100" sizeType="relativeToParent" dockLeft="PARENT,left,0" dockRight="FRM_CONSOLE,left,0" opaque="true" instantDirty="true" fadeEffect="color-blend" fadeColor="#000000FF" handleFlipH="true" fadeDuration="800" fadeOutIsInvisible="false" layer="1">
+        <!-- creature template -->
+        <UiGameCreature id="FRM_CREATURE_TMPL" template="true" useTemplate="TEMPL_CREATURE" useLayout="false" layer="10"/>
+        <!-- directional marker -->
+        <!-- layout by code -->
+        <UiGameObject id="OBJ_DIRECTIONALMARKER" objectId="icon,2,82"/>
+        <!-- layout by code -->
+        <UiGameObject id="OBJ_NPCMARKER" objectId="icon,2,82"/>
+        <UiGameObject id="OBJ_DIRECTIONALMARKERAREA" alignH="center" alignHWith="center" alignV="center" alignVWith="center" size="400,400" sizeType="relativeToTile" visible="false" handlePointer="false"/>
+        <!-- talk templates -->
+        <!-- NOTE: layout and size is ignored -->
+        <UiTemplate id="LBL_TALK_TMPL" fitHeightToText="true" textOutline="true" textItalic="true" textAlignH="center" layer="10050"/>
+        <UiLabel id="LBL_PLAYERTALK_TMPL" template="true" useTemplate="LBL_TALK_TMPL" foregroundColor="#FFFF40FF"/>
+        <UiLabel id="LBL_GUILDTALK_TMPL" template="true" useTemplate="LBL_TALK_TMPL" foregroundColor="#00FFFFFF"/>
+        <UiLabel id="LBL_PRIVATETALK_TMPL" template="true" useTemplate="LBL_TALK_TMPL" foregroundColor="#FFFFFFFF"/>
+        <!-- boss monster energy bar -->
+        <UiForm id="FRM_CREATUREENERGY" template="true" layer="10099" rect="0,0,105,14" rectFixed="true">
+          <UiProgressBar id="PBA_CREATUREHEALTH" backgroundColor="#000000FF" foregroundColorEmpty="#808080FF" foregroundColor="#00FF00FF" borderSize="1,1,1,1" alignV="bottom" alignVWith="bottom" alignH="center" alignHWith="center" direction="right" size="35,4" sizeType="absolute" layer="15" offset="0,5" offsetType="absolute" visible="false"/>
+          <UiProgressBar id="PBA_CREATUREMANA" backgroundColor="#000000FF" foregroundColorEmpty="#808080FF" foregroundColor="#0000FFFF" borderSize="1,1,1,1" alignV="bottom" alignVWith="bottom" alignH="center" alignHWith="center" direction="right" size="35,4" sizeType="absolute" layer="15" visible="false"/>
+          <UiProgressBar id="PBA_CREATUREXPTONEXTLEVEL" backgroundColor="#000000FF" foregroundColorEmpty="#808080FF" foregroundColor="#F4E109FF" borderSize="1,1,1,1" alignV="bottom" alignVWith="bottom" alignH="center" alignHWith="center" direction="right" size="35,4" sizeType="absolute" layer="15" visible="false"/>
+          <UiImage id="PIC_SATISFACTION1" backgroundImage="%UIPATH%/creaturesymbolsicons.png,0,0*14,0,1*14,14;scaleType:multipleCenter" offset="18,0" offsetType="absolute" size="14,14" sizeType="absolute" layer="15" alignH="left" alignHWith="center" alignV="bottom" alignVWith="bottom" visible="false"/>
+          <UiImage id="PIC_SATISFACTION2" backgroundImage="%UIPATH%/creaturesymbolsicons.png,0,1*14,0,2*14,14;scaleType:multipleCenter" offset="18,0" offsetType="absolute" size="14,14" sizeType="absolute" layer="15" alignH="left" alignHWith="center" alignV="bottom" alignVWith="bottom" visible="false"/>
+          <UiImage id="PIC_SATISFACTION3" backgroundImage="%UIPATH%/creaturesymbolsicons.png,0,2*14,0,3*14,14;scaleType:multipleCenter" offset="18,0" offsetType="absolute" size="14,14" sizeType="absolute" layer="15" alignH="left" alignHWith="center" alignV="bottom" alignVWith="bottom" visible="false"/>
+          <UiImage id="PIC_SATISFACTION4" backgroundImage="%UIPATH%/creaturesymbolsicons.png,0,3*14,0,4*14,14;scaleType:multipleCenter" offset="18,0" offsetType="absolute" size="14,14" sizeType="absolute" layer="15" alignH="left" alignHWith="center" alignV="bottom" alignVWith="bottom" visible="false"/>
+        </UiForm>
+        <!-- view area cursor -->
+        <UiGameObject id="OBJ_CURSOR" useTemplate="TEMPL_GAMEOBJECT" visible="false" objectId="icon,2,84" autohide="200"/>
+        <!-- direction indicator -->
+        <UiIf os="android|ios|web|s60v5">
+          <UiDirectionIndicator id="IND_DIRECTIONINDICATOR" visible="false" alignH="center" alignHWith="center" alignV="center" alignVWith="center" size="100,100" sizeType="relativeToTile" pointerObjectId="icon,2,83" directionObjectId="icon,2,85" layer="5"/>
+        </UiIf>
+      </UiGameViewArea>
+      <!-- player info -->
+      <UiForm id="FRM_GOLD" backgroundImage="%UIPATH%/9grid_goldplatinum_status.png,0,0,0,0,0;scaleType:9grid,3x3,18x18,multipleStretched" anchor="FRM_VIEWAREA" alignH="center" alignHWith="center" size="21,6" sizeType="absolute_mm" offset="-11,-2" offsetType="absolute_mm" layer="2">
+        <UiLabel id="LBL_GOLD_HEADER" useTemplate="TEMPL_DLGLABEL" text="" textAlignV="bottom" size="100,100" sizeType="relativeToParent"/>
+        <UiLabel id="LBL_GOLD" alignH="right" alignHWith="right" useTemplate="TEMPL_DLGLABEL" text="0" textOutline="true" textAlignH="right" offset="-1,0" offsetType="absolute_mm" size="18,100" sizeType="absolute_mm,relativeToParent"/>
+      </UiForm>
+      <UiForm id="FRM_CIPCREDITS" backgroundImage="%UIPATH%/9grid_goldplatinum_status.png,0,0,0,0,0;scaleType:9grid,3x3,18x18,multipleStretched" anchor="FRM_VIEWAREA" alignH="center" alignHWith="center" size="21,6" sizeType="absolute_mm" offset="19,-2" offsetType="absolute_mm" layer="2">
+        <UiLabel id="LBL_CIPCREDITS_HEADER" useTemplate="TEMPL_DLGLABEL" textAlignV="bottom" text="" size="100,100" sizeType="relativeToParent"/>
+        <UiLabel id="LBL_CIPCREDITS" alignH="right" alignHWith="right" useTemplate="TEMPL_DLGLABEL" text="0" textOutline="true" textAlignH="right" offset="-1,0" offsetType="absolute_mm" size="18,100" sizeType="absolute_mm,relativeToParent"/>
+      </UiForm>
+      <UiButton id="BTN_BUYCIPCREDITS" anchor="FRM_CIPCREDITS" useTemplate="TEMPL_BUTTON_BASE" foregroundImage="%UIPATH%/PlatinumBuy_Foreground_Idle.png;scaleType:multipleDockLeftTop" onPressedForegroundImage="%UIPATH%/PlatinumBuy_Foreground_Active.png;scaleType:multipleDockLeftTop" alignH="left" alignHWith="right" alignV="center" alignVWith="center" offset="1,0" offsetType="absolute_mm" layer="3" tooltip="id_buycipcredits_tooltip"/>
+      <!-- player bars -->
+      <UiForm id="FRM_PLAYERBARS" backgroundImage="%UIPATH%/background_playerstatus.png,0,0,0,0,0;scaleType:multipleCenter" dockLeft="OBJ_PLAYERPORTRAIT,right,0,absolute_mm" dockTop="OBJ_PLAYERPORTRAIT,top,-2,absolute_mm" offset="0,0" offsetType="absolute_mm" size="132,50" sizeType="absolute" layer="2" scalingMode="onlyDensityFactor">
+        <UiAnimatedImage id="ANI_HEALTHICON" offset="1,-4" offsetType="absolute" frameImage1="%UIPATH%/backdrop_heart.png,0,0,0,9,9;scaleType:multipleCenter" frameImage2="%UIPATH%/backdrop_heart.png,0,9,0,18,9;scaleType:multipleCenter" size="18,9" sizeType="absolute" animationStarted="false" frameDuration="500" scalingMode="onlyDensityFactor"/>
+        <UiProgressBar id="PBA_PLAYERHEALTH" backgroundImage="%UIPATH%/statusbar_health.png,0,0,0,0,0;scaleType:multipleCenter" direction="right" offset="24,-5" offsetType="absolute" size="83,8" sizeType="absolute" layer="16" isAnimated="true" scalingMode="onlyDensityFactor"/>
+        <UiLabel id="LBL_PLAYERHEALTH" anchor="PBA_PLAYERHEALTH" layer="17" scalingMode="onlyDensityFactor"/>
+        <UiAnimatedImage id="ANI_MANAICON" offset="1,-17" offsetType="absolute" frameImage1="%UIPATH%/backdrop_mana.png,0,0,0,9,9;scaleType:multipleCenter" frameImage2="%UIPATH%/backdrop_mana.png,0,9,0,18,9;scaleType:multipleCenter" size="18,9" sizeType="absolute" animationStarted="false" frameDuration="500" scalingMode="onlyDensityFactor"/>
+        <UiProgressBar id="PBA_PLAYERMANA" direction="right" offset="24,-20" offsetType="absolute" size="75,8" sizeType="absolute" isAnimated="true" scalingMode="onlyDensityFactor"/>
+        <UiLabel id="LBL_PLAYERMANA" anchor="PBA_PLAYERMANA" layer="17" scalingMode="onlyDensityFactor"/>
+        <UiImage id="PIC_MANABARNORMAL" visible="false" backgroundImage="%UIPATH%/statusbar_mana.png,0,0,0,0,0;scaleType:multipleCenter" scalingMode="onlyDensityFactor"/>
+        <UiImage id="PIC_MANABARCOOLDOWN" visible="false" backgroundImage="%UIPATH%/statusbar_grey.png,0,0,0,0,0;scaleType:multipleCenter" scalingMode="onlyDensityFactor"/>
+        <UiProgressBar id="PBA_PLAYERXP" backgroundImage="%UIPATH%/statusbar_xp.png,0,0,0,0,0;scaleType:multipleCenter" offset="24,-36" offsetType="absolute" size="62,8" sizeType="absolute" direction="right" isAnimated="true" scalingMode="onlyDensityFactor"/>
+        <UiLabel id="LBL_PLAYERXP" anchor="PBA_PLAYERXP" layer="17" scalingMode="onlyDensityFactor"/>
+        <UiLabel id="LBL_PLAYERLEVEL" size="44,23" sizeType="absolute" textAlignH="center" textAlignV="center" text="1" layer="17" offset="89,-30" offsetType="absolute" scalingMode="onlyDensityFactor"/>
+        <UiButton id="BTN_AOLBACKGROUND" size="14,14" sizeType="absolute" backgroundImage="%UIPATH%/background_sidebar_aolindicator.png;scaleType:multipleCenter;" onPressedImage="%UIPATH%/background_sidebar_aolindicator.png;scaleType:multipleCenter;" alignH="right" alignHWith="right" alignV="top" alignVWith="top" offset="-6,-5" offsetType="absolute" layer="2" handlePointer="false" tooltip="id_aolindicator_tooltip" scalingMode="onlyDensityFactor"/>
+        <UiImage id="PIC_AOLINDICATOR" visible="false" backgroundImage="%UIPATH%/statussymbolsicons.png,0,6*14,0,7*14,14;scaleType:multipleCenter" anchor="BTN_AOLBACKGROUND" offset="1,0" offsetType="absolute" layer="3" handlePointer="true" tooltip="id_aolindicator_exist_tooltip" scalingMode="onlyDensityFactor"/>
+      </UiForm>
+      <!-- monster bar -->
+      <UiForm id="FRM_MONSTERHEALTH" visible="false" anchor="FRM_VIEWAREA" alignH="right" alignHWith="right" backgroundImage="%UIPATH%/backdrop_monsterstatus.png,0,0,0,0,0;scaleType:multipleCenter" autohide="1000" offset="0,-2" offsetType="absolute_mm" size="113,44" sizeType="absolute" fadeEffect="fly" fadeDuration="1000" fadeInFrom="top" fadeOutTo="top" layer="2" confineChildrenToParentRect="false" scalingMode="onlyDensityFactor">
+        <UiLabel id="LBL_MONSTERNAME" useTemplate="TEMPL_LABEL" size="95,13" sizeType="absolute" offset="9,-5" offsetType="absolute" textAlignH="center" textAlignV="center" scalingMode="onlyDensityFactor"/>
+        <UiProgressBar id="PBA_MONSTERHEALTH" backgroundImage="%UIPATH%/statusbar_monster.png,0,0,0,0,0;scaleType:multipleCenter" direction="right" size="83,8" sizeType="absolute" offset="15,-30" offsetType="absolute" scalingMode="onlyDensityFactor" isAnimated="true"/>
+      </UiForm>
+      <!-- player portrait -->
+      <UiItemSlot id="OBJ_PLAYERPORTRAIT" useTemplate="TEMPL_GAMEOBJECT" onPressedImage="%UIPATH%/9grid_background_active.png;scaleType:9grid,5x5,30x30,multipleTiled" dockLeft="FRM_VIEWAREA,left,0" dockTop="FRM_VIEWAREA,top,0" shrinkIfInvisible="both" layer="2" visibilityFilter="key_and_touch|touch" tooltip="id_characterportrait_tooltip"/>
+      <UiIf input="key_and_touch|touch">
+        <UiGameObject id="OBJ_PLAYERPORTRAIT_UPDATEINDICATOR" anchor="OBJ_PLAYERPORTRAIT" layer="3" handlePointer="false"/>
+      </UiIf>
+      <!-- Boost Indicator -->
+      <!--<UiButton id="BTN_BOOSTBACKGROUND" anchor="OBJ_PLAYERPORTRAIT" alignHWith="left" alignH="left" size="15,15" sizeType="absolute" backgroundImage="%UIPATH%/9grid_background_active.png;scaleType:9grid,1x1,19x19,multipleStretched" onPressedImage="%UIPATH%/9grid_background_active.png;scaleType:9grid,1x1,19x19,multipleStretched" foregroundImage="%UIPATH%/background_sidebar_boostindicator.png;scaleType:multipleCenter;" sizeType="absolute" offset="5,1" offsetType="absolute" alignV="top" alignVWith="bottom" layer="3" handlePointer="false" tooltip="id_boostindicator_tooltip"/>-->
+      <UiImage id="PIC_EPBOOSTINDICATOR" anchor="OBJ_PLAYERPORTRAIT" size="14,14" alignHWith="left" alignH="left" offset="7,-5" offsetType="absolute" visible="false" backgroundImage="%UIPATH%/statussymbolsicons.png,0,3*14,0,4*14,14;scaleType:multipleCenter" alignV="top" alignVWith="bottom" layer="3" handlePointer="false" tooltip="id_boostindicator_ep_tooltip" scalingMode="onlyDensityFactor"/>
+      <UiImage id="PIC_GOLDBOOSTINDICATOR" anchor="OBJ_PLAYERPORTRAIT" size="14,14" alignHWith="left" alignH="left" offset="7,-5" offsetType="absolute" visible="false" backgroundImage="%UIPATH%/statussymbolsicons.png,0,4*14,0,5*14,14;scaleType:multipleCenter" alignV="top" alignVWith="bottom" layer="3" handlePointer="false" tooltip="id_boostindicator_gold_tooltip" scalingMode="onlyDensityFactor"/>
+      <UiImage id="PIC_EPGOLDBOOSTINDICATOR" anchor="OBJ_PLAYERPORTRAIT" size="14,14" alignHWith="left" alignH="left" offset="7,-5" offsetType="absolute" visible="false" backgroundImage="%UIPATH%/statussymbolsicons.png,0,5*14,0,6*14,14;scaleType:multipleCenter" alignV="top" alignVWith="bottom" layer="3" handlePointer="false" tooltip="id_boostindicator_epgold_tooltip" scalingMode="onlyDensityFactor"/>
+      <UiProgressBar id="PBA_EPBOOST" backgroundColor="#000000FF" foregroundColorEmpty="#808080FF" foregroundColor="#00C8FFFF" borderSize="1,1,1,1" anchor="PIC_EPBOOSTINDICATOR" alignV="top" alignVWith="top" alignH="center" alignHWith="center" direction="right" size="9,2" sizeType="absolute_mm" offset="7,0" offsetType="absolute_mm" layer="4" tooltip="id_boostindicator_ep_tooltip"/>
+      <UiProgressBar id="PBA_GOLDBOOST" backgroundColor="#000000FF" foregroundColorEmpty="#808080FF" foregroundColor="#FFC800FF" borderSize="1,1,1,1" anchor="PBA_EPBOOST" alignV="bottom" alignVWith="bottom" alignH="center" alignHWith="center" direction="right" size="100,2" sizeType="relative,absolute_mm" offset="0,-2" offsetType="absolute_mm" layer="4" tooltip="id_boostindicator_gold_tooltip"/>
+      <!-- letter indicator -->
+      <UiItemSlot id="ITM_UNREADLETTER" useTemplate="TEMPL_GAMEOBJECT" objectId="icon,2,95" onPressedImage="%UIPATH%/9grid_background_active.png;scaleType:9grid,5x5,30x30,multipleTiled" anchor="OBJ_PLAYERPORTRAIT" alignVWith="bottom" offset="0,-5" offsetType="absolute_mm" layer="2" visibilityFilter="key_and_touch|touch" tooltip="id_letterindicator_unread_tooltip"/>
+      <UiImage id="PIC_ZONEBACKGROUND" anchor="FRM_VIEWAREA" size="27,27" sizeType="absolute" backgroundImage="%UIPATH%/background_sidebar_zoneindicator.png;scaleType:multipleCenter;" alignH="center" alignHWith="center" alignV="top" alignVWith="top" offset="4,-2" offsetType="absolute_mm" layer="2" handlePointer="false" tooltip="id_zoneindicator_tooltip" scalingMode="onlyDensityFactor"/>
+      <UiImage id="PIC_PROTECTIONZONE" visible="false" backgroundImage="%UIPATH%/statussymbolsicons.png,0,0,0,1*14,14;scaleType:multipleCenter" anchor="PIC_ZONEBACKGROUND" layer="3" handlePointer="false" tooltip="id_zoneindicator_protection_tooltip" scalingMode="onlyDensityFactor"/>
+      <UiImage id="PIC_PVPFIGHTINGZONE" visible="false" backgroundImage="%UIPATH%/statussymbolsicons.png,0,1*14,0,2*14,14;scaleType:multipleCenter" anchor="PIC_ZONEBACKGROUND" layer="3" handlePointer="false" tooltip="id_zoneindicator_pvpfighting_tooltip" scalingMode="onlyDensityFactor"/>
+      <UiImage id="PIC_PVPARENA" visible="false" backgroundImage="%UIPATH%/statussymbolsicons.png,0,2*14,0,3*14,14;scaleType:multipleCenter" anchor="PIC_ZONEBACKGROUND" layer="3" handlePointer="false" tooltip="id_zoneindicator_pvparena_tooltip" scalingMode="onlyDensityFactor"/>
+      <UiImage id="PIC_PVPGUILD" visible="false" backgroundImage="%UIPATH%/statussymbolsicons.png,0,7*14,0,8*14,14;scaleType:multipleCenter" anchor="PIC_ZONEBACKGROUND" layer="3" handlePointer="false" tooltip="id_zoneindicator_pvpguild_tooltip" scalingMode="onlyDensityFactor"/>
+      <!-- pending dialog -->
+      <UiForm id="FRM_PENDINGDIALOG" anchor="FRM_VIEWAREA" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" offset="0,20" offsetType="absolute_mm" size="50,15" sizeType="absolute_mm" layer="4" visibilityFilter="key_and_touch|touch" visible="false">
+        <UiGameObject id="OBJ_OPENPENDINGDIALOG" useTemplate="TEMPL_GAMEOBJECT" objectId="icon,2,95" alignV="center" alignVWith="center" alignH="left" alignHWith="left" offset="1,0" offsetType="absolute_mm" scaleOffset="false" layer="2" handlePointer="false"/>
+        <UiButton id="BTN_OPENPENDINGDIALOG" useTemplate="TEMPL_PAYMENTBTN" size="100,100" sizeType="relative"/>
+        <UiLabel id="LBL_OPENPENDINGDIALOG" text="id_open_pending_dialog" dockLeft="OBJ_OPENPENDINGDIALOG,right,1,absolute_mm" dockRight="PARENT,right,1,absolute_mm" scaleOffset="false" layer="2" handlePointer="false"/>
+      </UiForm>
+      <!-- rewarded video -->
+      <UiForm id="FRM_REWARDEDVIDEODIALOG" anchor="FRM_VIEWAREA" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" offset="0,20" offsetType="absolute_mm" size="50,15" sizeType="absolute_mm" layer="3" visibilityFilter="key_and_touch|touch" visible="false">
+        <UiGameObject id="OBJ_OPENREWARDEDVIDEODIALOG" useTemplate="TEMPL_GAMEOBJECT" objectId="icon,2,95" alignV="center" alignVWith="center" alignH="left" alignHWith="left" offset="1,0" offsetType="absolute_mm" scaleOffset="false" layer="2" handlePointer="false"/>
+        <UiButton id="BTN_OPENREWARDEDVIDEODIALOG" useTemplate="TEMPL_PAYMENTBTN" size="100,100" sizeType="relative"/>
+        <UiLabel id="LBL_OPENREWARDEDVIDEODIALOG" text="id_open_rewardedvideo_dialog" dockLeft="OBJ_OPENREWARDEDVIDEODIALOG,right,1,absolute_mm" dockRight="PARENT,right,1,absolute_mm" scaleOffset="false" layer="2" handlePointer="false"/>
+      </UiForm>
+      <!-- offerwall -->
+      <UiForm id="FRM_OFFERWALLDIALOG" anchor="FRM_VIEWAREA" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" offset="0,20" offsetType="absolute_mm" size="50,15" sizeType="absolute_mm" layer="2" visibilityFilter="key_and_touch|touch" visible="false">
+        <UiGameObject id="OBJ_OPENOFFERWALLDIALOG" useTemplate="TEMPL_GAMEOBJECT" objectId="icon,2,95" alignV="center" alignVWith="center" alignH="left" alignHWith="left" offset="1,0" offsetType="absolute_mm" scaleOffset="false" layer="2" handlePointer="false"/>
+        <UiButton id="BTN_OPENOFFERWALLDIALOG" useTemplate="TEMPL_PAYMENTBTN" size="100,100" sizeType="relative"/>
+        <UiLabel id="LBL_OPENOFFERWALLDIALOG" text="id_open_offerwall_dialog" dockLeft="OBJ_OPENOFFERWALLDIALOG,right,1,absolute_mm" dockRight="PARENT,right,1,absolute_mm" scaleOffset="false" layer="2" handlePointer="false"/>
+      </UiForm>
+      <!-- view area swipe control for touch or key and touch devices only -->
+      <UiIf input="touch|key_and_touch">
+        <UiSwipeControl id="CTL_SWIPE" anchor="FRM_VIEWAREA" size="100,100" sizeType="relative" layer="2" minDistance="30"/>
+      </UiIf>
+      <!-- object description dialog -->
+      <UiForm id="FRM_OBJECTINFO" visible="false" autohide="5000" backgroundImage="%UIPATH%/9grid_backdrop_smallbox.png;scaleType:9grid,1x1,19x19,multipleStretched" anchor="FRM_VIEWAREA" alignH="center" alignHWith="center" alignV="center" alignVWith="center" size="100,15" sizeType="absolute_mm" offset="0,-20" offsetType="absolute_mm" growToFit="true" handlePointer="false" layer="41">
+        <!-- objectinfo is built up bottom to top because that's how we want the form to expand -->
+        <UiLabel id="LBL_DESCRIPTION" useTemplate="TEMPL_DLGLABEL" dockLeft="OBJ_ITEM,right,1,absolute_mm" dockRight="PARENT,right,-2,absolute_mm" dockBottom="PARENT,bottom,2,absolute_mm" size="-1,5" sizeType="absolute_mm" shrinkIfInvisible="none" fitHeightToText="true"/>
+        <UiLabel id="LBL_TYPESYMBOLS" useTemplate="TEMPL_DLGLABEL" anchor="LBL_NAME" alignH="right" alignHWith="right" textAlignV="top" textAlignH="right" offset="0,-1" offsetType="absolute_mm"/>
+        <UiGameObject id="OBJ_ITEM" useTemplate="TEMPL_GAMEOBJECT" alignV="center" alignVWith="center" offset="2,0" offsetType="absolute_mm" handlePointer="false"/>
+        <UiLabel id="LBL_NAME" useTemplate="TEMPL_DLGLABEL" dockLeft="LBL_DESCRIPTION,left,0" dockBottom="LBL_DESCRIPTION,top,2,absolute_mm" dockRight="LBL_DESCRIPTION,right,0" textAlignV="top"/>
+      </UiForm>
+      <UiImage id="PIC_WALKLOCK" visible="false" backgroundImage="%UIPATH%/AnalogStick_LockMarker.png,0,0,0,0,0;scaleType:multipleCenter" anchor="CTL_VIRTUALDIRECTION" alignH="center" alignHWith="center" alignV="center" alignVWith="center" size="10,10" sizeType="absolute_mm" layer="3" handleFlipH="true" handlePointer="false" scalingMode="onlyDensityFactor"/>
+      <UiAnalogStick id="CTL_VIRTUALDIRECTION" type="absolute" offset="3,325" offsetType="absolute_mm,relativeToTile" alignH="left" alignHWith="left" alignV="bottom" alignVWith="bottom" size="30,30" hitSize="0,0" sizeType="absolute_mm" layer="2" imageIdle="%UIPATH%/AnalogStick.png,0,0,0,112,112;scaleType:multipleCenter" imageNeutral="%UIPATH%/AnalogStick.png,0,0,0,112,112;scaleType:multipleCenter" imageUp="%UIPATH%/AnalogStick.png,0,336,0,448,112;scaleType:multipleCenter" imageDown="%UIPATH%/AnalogStick.png,0,112,0,224,112;scaleType:multipleCenter" imageLeft="%UIPATH%/AnalogStick.png,0,224,0,336,112;scaleType:multipleCenter" imageRight="%UIPATH%/AnalogStick.png,0,448,0,560,112;scaleType:multipleCenter" handleFlipH="true"/>
+      <!-- console view -->
+      <UiForm id="FRM_CONSOLE" backgroundImage="%UIPATH%/backdrop_interface.png;scaleType:9grid;8x8,45x45,multipleTiled" alignH="right" alignHWith="right" size="320,100" sizeType="relativeToTile,relativeToParent" handleFlipH="true" handleFlipHContent="true" layer="6" keyAccessMode="all">
+        <!-- sidebar (minimap, zone indicator, ...) -->
+        <UiForm id="FRM_CONSOLETOP" size="100,210" sizeType="relativeToParent,relativeToTile" opaque="true" layer="8" handleFlipH="true" handleFlipHContent="true" offset="0,-5" offsetType="relativeToTile">
+          <!-- letter indicator -->
+          <!-- minimap -->
+          <UiImage id="PIC_BACKGROUND" backgroundImage="%UIPATH%/backdrop_minimap.png,0,0,0,0,0;scaleType:9grid,3x3,32x32,multipleStretched" dockLeft="MIM_MINIMAP,left,-2" dockTop="MIM_MINIMAP,top,2" dockRight="MIM_MINIMAP,right,2" dockBottom="MIM_MINIMAP,bottom,-2" handleFlipHContent="true" layer="3"/>
+          <UiMiniMap id="MIM_MINIMAP" alignH="right" alignHWith="right" alignV="center" alignVWith="center" layer="4" size="200,200" sizeType="relativeToTile" offset="-10,0" offsetType="relativeToTile" handleFlipH="true"/>
+          <!-- analog stick -->
+          <UiButton id="BTN_SHOWMENU" useTemplate="TEMPL_INGAMEBUTTON" dockTop="PIC_BACKGROUND,top,0,absolute_mm" foregroundImage="%UIPATH%/tile_button_menu_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_menu_active.png;scaleType:multipleCenter" alignH="left" alignHWith="left" alignV="top" alignVWith="top" offset="5,0" offsetType="relativeToTile" layer="1" handleFlipH="true" tooltip="id_showmenu_tooltip"/>
+          <UiButton id="BTN_DISMISS_ACTION" useTemplate="TEMPL_INGAMEBUTTON" foregroundImage="%UIPATH%/tile_button_close_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_close_active.png;scaleType:multipleCenter" anchor="BTN_SHOWMENU" alignH="center" alignHWith="center" alignV="center" alignVWith="center" visible="false" hotkey="bindingcommand_navigatecancel" scalingMode="auto"/>
+          <!--UiLabel id="LBL_SEPARATOR" dockLeft="PARENT,left,0" dockRight="PARENT,right,0" dockBottom="PARENT,bottom,0" size="-1,1" sizeType="absolute" backgroundColor="#B78F40FF" handleFlipH="true" scalingMode="none"/-->
+          <!--UiLabel id="LBL_SEPARATORV" dockLeft="PARENT,left,0" dockTop="PARENT,top,-2" dockBottom="PARENT,bottom,0" size="1,-1" sizeType="absolute" backgroundColor="#B78F40FF" handleFlipH="true" scaleOffset="false" scalingMode="none"/-->
+          <!-- cycle button -->
+          <UiButton id="BTN_SHOWMARKETPLACE" hotkey="bindingcommand_outfitshop" anchor="BTN_SHOWMENU" dockBottom="PIC_BACKGROUND,bottom,0,absolute_mm" alignH="left" alignHWith="left" alignV="top" alignVWith="bottom" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_marketplace_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_marketplace_active.png;scaleType:multipleCenter" offset="0,-5" offsetType="relativeToTile" handleFlipH="true" tooltip="id_showmarketplace_tooltip"/>
+        </UiForm>
+        <UiForm id="FRM_QUESTLOG" backgroundImage="%UIPATH%/9grid_QuestLog.png;scaleType:9grid;31x26,69x32,multipleTiled" dockLeft="PARENT,left,5,relativeToTile" dockRight="PARENT,right,-5,relativeToTile" dockTop="FRM_CONSOLETOP,bottom,0,absolute_mm" dockBottom="FRM_CONSOLECONTENT,top,0,absolute_mm" size="100,-1" sizeType="relativeToParent" handleFlipH="true">
+          <!--s60v5|web-->
+          <UiIf os="web">
+            <UiTemplate id="TEMPL_QUESTLOGTEXT" dockLeft="PARENT,left,2,absolute_mm" dockRight="PARENT,right,-8,absolute_mm"/>
+          </UiIf>
+          <!--else-->
+          <UiIf os="ios|android|windowsphone">
+            <UiTemplate id="TEMPL_QUESTLOGTEXT" dockLeft="PARENT,left,2,absolute_mm" dockRight="PARENT,right,-4,absolute_mm"/>
+          </UiIf>
+          <UiScrollbar id="SCB_QUESTLOGTEXTV" useTemplate="TEMPL_SCROLLBAR" tab="0"/>
+          <UiListContainer id="LST_QUESTLOGTEXT" useTemplate="TEMPL_INGAMELIST,TEMPL_QUESTLOGTEXT" dockTop="PARENT,top,-2,absolute_mm" dockBottom="PARENT,bottom,3,absolute_mm" verticalScrollbar="SCB_QUESTLOGTEXTV" keyNavigationMode="none" layer="2">
+            <UiLabel id="LBL_QUESTLOGTEXT" useTemplate="TEMPL_DLGLABEL" foregroundColor="#000000FF" fitHeightToText="true" textAlignH="center" textAlignV="center"/>
+          </UiListContainer>
+        </UiForm>
+        <UiButton id="BTN_QUESTLOG_FALLBACK" backgroundImage="%UIPATH%/9grid_QuestLog.png;scaleType:9grid;31x26,69x32,multipleTiled" onPressedImage="%UIPATH%/9grid_QuestLog.png;scaleType:9grid;31x26,69x32,multipleTiled" dockLeft="PARENT,left,5,relativeToTile" dockRight="PARENT,right,-5,relativeToTile" dockTop="FRM_CONSOLETOP,bottom,0,absolute_mm" dockBottom="FRM_CONSOLECONTENT,top,0,absolute_mm" size="-1,-1" sizeType="relativeToParent" text="id_questlog_button" textAlignH="center" foregroundColor="#000000FF" fontSize="3" fontSizeType="absolute_mm"/>
+        <UiForm id="FRM_CONSOLECONTENT" alignV="bottom" alignVWith="bottom" size="100,723" sizeType="relativeToParent,relativeToTile" offset="0,5" offsetType="relativeToTile">
+          <UiTemplate id="TEMPL_INVENTORYBASE" useTemplate="TEMPL_INVENTORY_SIZE" keyNavigationMode="location" handleFlipH="true" handlePointer="false"/>
+          <!-- backpack -->
+          <UiForm id="FRM_BACKPACK" dockBottom="FRM_SKILLS,top,2,relativeToTile" alignH="center" alignHWith="center" useTemplate="TEMPL_INVENTORYBASE,TEMPL_BACKPACK" handleFlipH="true"/>
+          <!-- equipment -->
+          <UiForm id="FRM_EQUIPMENT" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" useTemplate="TEMPL_INVENTORYBASE,TEMPL_EQUIPMENT" offset="0,2" offsetType="relativeToTile" handleFlipH="true"/>
+          <UiForm id="FRM_SKILLS" anchor="FRM_EQUIPMENT" size="206,104" sizeType="relativeToTile,relativeToTile" offset="0,2" offsetType="relativeToTile" alignH="center" alignHWith="center" alignV="bottom" alignVWith="top" handleFlipH="true">
+            <!-- skill controls -->
+            <UiTemplate id="TEMPL_SKILLOBJ" useTemplate="TEMPL_GAMEOBJECT" backgroundImage="%UIPATH%/9grid_background_idle.png;scaleType:9grid,5x5,30x30,multipleTiled" onPressedImage="%UIPATH%/9grid_background_active.png;scaleType:9grid,5x5,30x30,multipleTiled" layer="2" minTouchTimeBeforeContextMenuOpens="1000" scalingMode="tile"/>
+            <UiTemplate id="TEMPL_SKILLPBA" backgroundColor="#000000FF" foregroundColorEmpty="#808080FF" layer="4" isAnimated="true" handlePointer="false" direction="right" size="90,10" sizeType="relative" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" offset="0,2" offsetType="absolute" scaleOffset="false" borderSize="1,1,1,1"/>
+            <!-- controls for skill 1 -->
+            <UiItemSlot id="OBJ_SKILL_1" hotkey="bindingcommand_skill1" useTemplate="TEMPL_SKILLOBJ" tooltip="id_skill1_tooltip" alignH="center" alignHWith="center" offset="-50,-2" offsetType="relativeToTile" foregroundImage="%UIPATH%/tile_button_SkillAttack_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_SkillAttack_active.png;scaleType:multipleCenter"/>
+            <UiProgressBar id="PBA_INACTIVE_SKILL_1" useTemplate="TEMPL_SKILLPBA" anchor="OBJ_SKILL_1" foregroundColor="#FF2020FF"/>
+            <UiProgressBar id="PBA_ACTIVE_SKILL_1" useTemplate="TEMPL_SKILLPBA" anchor="OBJ_SKILL_1" foregroundColor="#20FF20FF"/>
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_SKILL_1_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_skill1" anchor="OBJ_SKILL_1"/>
+            </UiIf>
+            <!-- controls for skill 2 -->
+            <UiItemSlot id="OBJ_SKILL_2" hotkey="bindingcommand_skill2" useTemplate="TEMPL_SKILLOBJ" alignH="center" alignHWith="center" offset="50,-2" offsetType="relativeToTile" tooltip="id_skill2_tooltip" foregroundImage="%UIPATH%/tile_button_SkillDefense_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_SkillDefense_active.png;scaleType:multipleCenter"/>
+            <UiProgressBar id="PBA_INACTIVE_SKILL_2" useTemplate="TEMPL_SKILLPBA" anchor="OBJ_SKILL_2" foregroundColor="#FF2020FF"/>
+            <UiProgressBar id="PBA_ACTIVE_SKILL_2" useTemplate="TEMPL_SKILLPBA" anchor="OBJ_SKILL_2" foregroundColor="#20FF20FF"/>
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_SKILL_2_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_skill2" anchor="OBJ_SKILL_2"/>
+            </UiIf>
+            <!-- /skill controls -->
+          </UiForm>
+          <UiItemSlot id="BTN_SHOWEXTENDEDINVENTORY" anchor="FRM_EQUIPMENT" alignH="center" alignHWith="center" alignV="bottom" alignVWith="bottom" offset="0,2" offsetType="relativeToTile" useTemplate="TEMPL_ITEMSLOT" foregroundImage="%UIPATH%/tile_button_inventory_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_inventory_active.png;scaleType:multipleCenter" layer="3" tooltip="id_showextendedinventory_tooltip"/>
+          <UiForm id="FRM_WEAPON" useTemplate="TEMPL_ITEMSLOT_SIZE" anchor="FRM_EQUIPMENT" hotkey="bindingcommand_weapon" alignH="center" alignHWith="center" alignV="top" alignVWith="top" offset="0,-2" offsetType="relativeToTile" handleFlipH="true" keyNavigationMode="location" layer="2">
+            <UiItemSlot id="ITM_WEAPON" hotkey="bindingcommand_weapon" useTemplate="TEMPL_ITEMSLOT" alignH="center" alignHWith="center" foregroundImage="%UIPATH%/tile_button_equipped_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_equipped_active.png;scaleType:multipleCenter" tooltip="id_equipment_weapon_tooltip"/>
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_WEAPON_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_weapon" anchor="ITM_WEAPON"/>
+            </UiIf>
+          </UiForm>
+        </UiForm>
+        <!-- /equipment -->
+      </UiForm>
+      <UiButton id="BTN_SHOWCHAT" useTemplate="TEMPL_INGAMEBUTTON" foregroundImage="%UIPATH%/tile_button_ShowChat_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_ShowChat_active.png;scaleType:multipleCenter" alignH="left" alignHWith="left" alignV="bottom" alignVWith="bottom" offset="1,1" offsetType="absolute_mm" layer="3" handleFlipH="true" tooltip="id_showchat_tooltip"/>
+      <!-- chat console -->
+      <UiForm id="FRM_CHATCONSOLE" backgroundImage="%UIPATH%/backdrop_chat.png;scaleType:9grid;3x3,50x50,multipleStretched" dockLeft="BTN_SHOWCHAT,right,1,absolute_mm" dockRight="FRM_VIEWAREA,right,-1,absolute_mm" dockTop="CTL_VIRTUALDIRECTION,bottom,-5,relativeToTile" dockBottom="FRM_VIEWAREA,bottom,5,relativeToTile" size="-1,-1" sizeType="relativeToParent,absolute" handleFlipH="true" layer="3" keyNavigationMode="tab" handlePointer="false" visible="false">
+        <!-- chat room menu -->
+        <UiForm id="FRM_CHATMENU" size="110,100" sizeType="relativeToTile,relativeToParent" handleFlipH="true" handleFlipHContent="true">
+          <UiButton id="BTN_CHATWORLD" useTemplate="TEMPL_INGAMEBUTTON" foregroundImage="%UIPATH%/tile_button_chat-global_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_chat-global_active.png;scaleType:multipleCenter" hotkey="bindingcommand_worldchat" handleFlipH="true" offset="1,-1" offsetType="absolute_mm" tooltip="id_worldchat_tooltip"/>
+          <UiButton id="BTN_CHATPLAYER" useTemplate="TEMPL_INGAMEBUTTON" anchor="BTN_CHATWORLD" alignVWith="bottom" foregroundImage="%UIPATH%/tile_button_chat-private_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_chat-private_active.png;scaleType:multipleCenter" hotkey="bindingcommand_privatechat" handleFlipH="true" offset="0,0" offsetType="absolute_mm" tooltip="id_privatechat_tooltip"/>
+          <UiButton id="BTN_CHATGUILD" useTemplate="TEMPL_INGAMEBUTTON" anchor="BTN_CHATPLAYER" alignVWith="bottom" foregroundImage="%UIPATH%/tile_button_chat-guild_idle.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_chat-guild_active.png;scaleType:multipleCenter" hotkey="bindingcommand_guildchat" handleFlipH="true" offset="0,0" offsetType="absolute" tooltip="id_guildchat_tooltip"/>
+          <!--UiLabel id="LBL_SEPARATOR" dockLeft="PARENT,right,1" dockRight="PARENT,right,-1" dockBottom="PARENT,bottom,0" size="-1,1" sizeType="absolute" backgroundColor="#B78F40FF" handleFlipH="true" scalingMode="none"/-->
+          <!--UiLabel id="LBL_SEPARATORV" dockLeft="BTN_CHATGUILD,right,0" dockTop="PARENT,top,-2" dockBottom="PARENT,bottom,0" size="1,-1" sizeType="absolute" backgroundColor="#B78F40FF" handleFlipH="true" scalingMode="none" /-->
+        </UiForm>
+        <!-- /chat room menu -->
+        <!-- chat history -->
+        <UiTemplate id="TEMPL_CHATAREA_SIZE" dockTop="PARENT,top,-1,absolute_mm" dockLeft="FRM_CHATMENU,right,1,absolute_mm" dockRight="PARENT,right,-1,absolute_mm" dockBottom="PARENT,bottom,1,absolute_mm" size="-1,-1" sizeType="absolute"/>
+        <UiForm id="FRM_CHATAREA" useTemplate="TEMPL_CHATAREA_SIZE" size="-1,-1" sizeType="absolute" handleFlipH="true">
+          <UiScrollbar id="SCB_CHATHISTORY" useTemplate="TEMPL_SCROLLBAR"/>
+          <UiListContainer id="LST_CHATHISTORY" verticalScrollbar="SCB_CHATHISTORY" autoHideVerticalScrollBar="never" directionVertical="down" directionHorizontal="right" fillDirection="cols" maxCols="1" enableVerticalSpring="true">
+            <UiLabel id="LSE_HISTORYITEM" template="true" useTemplate="TEMPL_DLGLABEL" fitHeightToText="true" scrollingEnabled="false"/>
+          </UiListContainer>
+        </UiForm>
+      </UiForm>
+      <!-- chat dialog -->
+      <UiIf os="web">
+        <UiTemplate id="TEMPL_CHATPOS" anchor="FRM_CHATCONSOLE" alignV="bottom" size="100,25" sizeType="relative,absolute_mm" layer="8"/>
+      </UiIf>
+      <UiIf os="android|ios|windowsphone">
+        <UiTemplate id="TEMPL_CHATPOS" backgroundImage="%UIPATH%/backdrop_chat.png;scaleType:9grid;3x3,50x50,multipleStretched" anchor="FRM_VIEWAREA" size="100,400" sizeType="relative,relativeToTile" layer="8"/>
+      </UiIf>
+      <UiForm id="FRM_CHAT" useTemplate="TEMPL_CHATPOS" visible="false" handleFlipH="true">
+        <!-- alternative chat history -->
+        <!-- optional alternative chat history which is only displayed while one of the text boxes is focused, because then LST_CHATHISTORY is covered by the keyboard
+         please note that the high sweep distance effectively disables scrolling -->
+        <UiIf os="android|ios|windowsphone">
+          <UiListContainer id="LST_ALTCHATHISTORY" useTemplate="TEMPL_INGAMELIST" visible="false" dockLeft="PARENT,left,1,absolute_mm" dockRight="PARENT,right,-1,absolute_mm" dockBottom="FRM_CHATNAMESELECT,top,0" dockTop="PARENT,top,-1,absolute_mm" minSwipeDistanceToScroll="1000" handleFlipH="true">
+            <UiLabel id="LSE_HISTORYITEM" template="true" useTemplate="TEMPL_DLGLABEL" fitHeightToText="true" scrollingEnabled="false"/>
+          </UiListContainer>
+          <!-- change private player control -->
+        </UiIf>
+        <UiForm id="FRM_CHATNAMESELECT" visible="false" useTemplate="TEMPL_LISTITEMBASE" dockLeft="FRM_CHATMESSAGE,left,0" dockRight="FRM_CHATMESSAGE,right,0" dockBottom="FRM_CHATMESSAGE,top,0,absolute_mm" shrinkIfInvisible="height">
+          <UiLabel id="LBL_NAMESELECT" useTemplate="TEMPL_DLGLABEL,TEMPL_DLGOPTION_LEFT" text="id_chat_with"/>
+          <UiButton id="BTN_NAMESELECT" useTemplate="TEMPL_BUTTON,TEMPL_DLGOPTION_RIGHT"/>
+        </UiForm>
+        <!-- chat message input box -->
+        <UiForm id="FRM_CHATMESSAGE" useTemplate="TEMPL_TEXTBOX_SIZE" dockLeft="PARENT,left,1,absolute_mm" dockRight="PARENT,right,-1,absolute_mm" dockBottom="PARENT,bottom,1,absolute_mm" visible="false">
+          <UiTextBox id="TXT_CHATMESSAGE" useTemplate="TEMPL_TEXTBOX" emptyText="id_enter_message" dockLeft="PARENT,left,0" dockRight="BTN_SENDCHATMESSAGE,left,0" buttonType="send" maxCharacters="40"/>
+          <UiButton id="BTN_SENDCHATMESSAGE" useTemplate="TEMPL_BUTTON_CHATOK" alignH="right" alignHWith="right" alignV="center" alignVWith="center" layer="1" shrinkIfInvisible="width" visibilityFilter="s60v5|web|windowsphone|android"/>
+        </UiForm>
+        <!-- player name input box -->
+        <UiForm id="FRM_PLAYERNAME" useTemplate="TEMPL_TEXTBOX_SIZE" dockLeft="FRM_CHATMESSAGE,left,0" dockRight="FRM_CHATMESSAGE,right,0" dockBottom="PARENT,bottom,1,absolute_mm" visible="false">
+          <UiTextBox id="TXT_PLAYERNAME" emptyText="id_enter_name" useTemplate="TEMPL_TEXTBOX" dockLeft="PARENT,left,0" dockRight="BTN_SETPLAYERNAME,left,0" buttonType="next" maxCharacters="40"/>
+          <UiButton id="BTN_SETPLAYERNAME" useTemplate="TEMPL_BUTTON_CHATOK" alignH="right" alignHWith="right" alignV="center" alignVWith="center" layer="1" shrinkIfInvisible="width" visibilityFilter="s60v5|web|windowsphone|android"/>
+        </UiForm>
+      </UiForm>
+      <!-- context menus -->
+      <!-- NOTE: For Icon Context Menues, the tab order also specifies the order in which the context options will appear -->
+      <UiIf input="touch|key_and_touch">
+        <UiIconContextMenu id="CTX_VIEWAREA" useTemplate="TEMPL_CONTEXTMENU" visible="false">
+          <UiImage id="PIC_MARKER" useTemplate="TEMPL_CONTEXTMENU_MARKER"/>
+          <UiButton id="BTN_ATTACK" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_attack.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_attack.png;scaleType:multipleCenter" tab="3"/>
+          <UiButton id="BTN_TALK" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_talk.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_talk.png;scaleType:multipleCenter" tab="4"/>
+          <UiButton id="BTN_TAKE" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_take.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_take.png;scaleType:multipleCenter" tab="5"/>
+          <UiButton id="BTN_GO" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_go.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_go.png;scaleType:multipleCenter" tab="6"/>
+          <UiButton id="BTN_LOOK" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_lookmagnifier.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_lookmagnifier.png;scaleType:multipleCenter" tab="7"/>
+        </UiIconContextMenu>
+        <UiIconContextMenu id="CTX_SKILLS" useTemplate="TEMPL_CONTEXTMENU" visible="false">
+          <UiImage id="PIC_MARKER" useTemplate="TEMPL_CONTEXTMENU_MARKER"/>
+          <UiButton id="BTN_DROP" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_drop.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_drop.png;scaleType:multipleCenter" tab="1"/>
+          <UiButton id="BTN_LOOK" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_lookmagnifier.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_lookmagnifier.png;scaleType:multipleCenter" tab="2"/>
+          <UiButton id="BTN_USE" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_useequip.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_useequip.png;scaleType:multipleCenter" tab="3"/>
+          <UiButton id="BTN_TAKE" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_take.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_take.png;scaleType:multipleCenter" tab="4"/>
+        </UiIconContextMenu>
+        <UiIconContextMenu id="CTX_INVENTORY" useTemplate="TEMPL_CONTEXTMENU" visible="false" processPointerEventsWhileFading="true">
+          <UiImage id="PIC_MARKER" useTemplate="TEMPL_CONTEXTMENU_MARKER"/>
+          <UiItemSlot id="OBJ_ITEM" useTemplate="TEMPL_CONTEXTMENU_ITEM" backgroundImage="%UIPATH%/9grid_background_idle.png;scaleType:9grid,5x5,30x30,multipleTiled" layer="50" tab="0" handlePointer="false"/>
+          <UiButton id="BTN_DROP" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_drop.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_drop.png;scaleType:multipleCenter" tab="1"/>
+          <UiButton id="BTN_LOOK" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_lookmagnifier.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_lookmagnifier.png;scaleType:multipleCenter" tab="2"/>
+          <UiButton id="BTN_USE" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_useequip.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_useequip.png;scaleType:multipleCenter" tab="3"/>
+          <UiButton id="BTN_TAKE" useTemplate="TEMPL_CONTEXTMENU_BUTTON" foregroundImage="%UIPATH%/tile_button_contextmenu_take.png;scaleType:multipleCenter" onPressedForegroundImage="%UIPATH%/tile_button_contextmenu_take.png;scaleType:multipleCenter" tab="4"/>
+        </UiIconContextMenu>
+      </UiIf>
+      <!-- /context menus -->
+      <!-- npc talk dialog -->
+      <UiForm id="FRM_NPCTALK" useTemplate="TEMPL_STDDLGMENULARGEINGAME" visible="false" modal="true" layer="8" keyNavigationMode="direct" keyNavigationTarget="FRM_CONTENT">
+        <!-- npc talk title -->
+        <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER"/>
+        <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENTFULL" keyNavigationMode="direct" keyNavigationTarget="LST_ANSWERS">
+          <UiScrollbar id="SCB_SENTENCESV" useTemplate="TEMPL_SCROLLBAR" tab="0"/>
+          <UiListContainer id="LST_SENTENCES" useTemplate="TEMPL_INGAMELIST" backgroundImage="%UIPATH%/9grid_conversation_backdrop.png;scaleType:9grid;7x7,32x31,multipleTiled" dockBottom="SCB_LSTANSWERS,top,1,absolute_mm" verticalScrollbar="SCB_SENTENCESV" keyNavigationMode="none">
+            <UiLabel id="LBL_SENTENCES" useTemplate="TEMPL_DLGLABEL" size="100,100" sizeType="relativeToParent" fitHeightToText="true" textAlignH="center" textAlignV="center"/>
+          </UiListContainer>
+          <UiScrollbar id="SCB_LSTANSWERS" useTemplate="TEMPL_SCROLLBAR"/>
+          <UiListContainer id="LST_ANSWERS" useTemplate="TEMPL_INGAMELIST" alignV="bottom" alignVWith="bottom" size="100,35" sizeType="relativeToParent,absolute_mm" verticalScrollbar="SCB_LSTANSWERS" keyNavigationMode="tab" tab="0" hasFocusOnKeyOnly="true" autoSelectFirstVisibleElementOnFocusOnKeyOnly="true">
+            <UiForm id="LSE_ANSWER" template="true" useTemplate="TEMPL_DLGLISTITEM" growToFit="true">
+              <UiLabel id="LBL_ANSWER" text="" handlePointer="false" fitHeightToText="true"/>
+            </UiForm>
+          </UiListContainer>
+        </UiForm>
+        <UiButton id="BTN_LEAVE" useTemplate="TEMPL_DLGBUTTON_X"/>
+        <!-- swipe controls -->
+      </UiForm>
+      <!-- /npc talk dialog -->
+      <UiTemplate id="TEMPL_ACTIONS" anchor="FRM_CONSOLE"/>
+      <UiForm id="FRM_ACTIONS" useTemplate="TEMPL_ACTIONS" visible="false" alignH="center" alignHWith="center" alignV="center" alignVWith="center" size="98,98" sizeType="relative" keyNavigationMode="tab" processKeyEventsWhileFading="true" layer="9">
+        <UiScrollbar id="SCB_ACTIONSMAIN" useTemplate="TEMPL_SCROLLBAR" visible="false"/>
+        <!-- main actions -->
+        <UiListContainer id="LST_ACTIONSMAIN" useTemplate="TEMPL_INGAMELIST" visible="false" verticalScrollbar="SCB_ACTIONSMAIN" tab="0" hasFocus="true" autoSelectFirstVisibleElementOnFocus="true" scrollbarsAreOutside="false">
+          <UiForm id="FRM_TAKE" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actiontake">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actiontake"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_take" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_USE" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actionuse">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actionuse"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_use" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_DROP" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actiondrop">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actiondrop"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_drop" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_LOOK" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actionlook">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actionlook"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_look" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_TALK" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actiontalk">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actiontalk"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_world_chat" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_CHATROOM" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actionchatroom">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actionchatroom"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_chat_select" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_INFO" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actioninfo">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actioninfo"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_info" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_STORE" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actionmarketplace">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actionmarketplace"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_store" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_CIPSOFTMESSAGE" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actioncipsoftmessage" visible="false">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actioncipsoftmessage"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_cipsoft_message" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_EXIT" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_actionexit">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" dyntext="bindingcommand_actionexit"/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_exit" textAlignH="center"/>
+          </UiForm>
+          <UiForm id="FRM_BACK" useTemplate="TEMPL_DLGLISTITEM" growToFit="true" hotkey="bindingcommand_navigatecancel">
+            <UiIf input="key|key_and_touch">
+              <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY" text=""/>
+            </UiIf>
+            <UiLabel id="LBL_ACTION" useTemplate="TEMPL_LABEL" text="id_back" textAlignH="center"/>
+          </UiForm>
+        </UiListContainer>
+      </UiForm>
+      <!-- /action menu -->
+      <UiForm id="FRM_DEPOT" useTemplate="TEMPL_STDDLGMENULARGEINGAME" size="800,100" sizeType="relativeToTile,relativeToParent" visible="false" layer="4">
+        <!-- depot title -->
+        <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER"/>
+        <UiSwipe id="SWP_NEXTORBACK" useTemplate="TEMPL_STDDLGMENUCONTENT">
+          <UiScrollbar id="SCB_LSTITEMS" useTemplate="TEMPL_SCROLLBAR"/>
+          <UiListContainer id="LST_ITEMS" useTemplate="TEMPL_INGAMELIST" dockLeft="" dockRight="" verticalScrollbar="SCB_LSTITEMS" size="700,100" sizeType="relativeToTile,relativeToParent" alignH="center" alignHWith="center" fillDirection="cols" maxCols="7" scrollbarsAreOutside="true" keyNavigationMode="none">
+            <UiItemSlot id="ITM_DEPOT" template="true" useTemplate="TEMPL_ITEMSLOT"/>
+            <UiItemSlot id="ITM_DEPOT_LOCKED" template="true" useTemplate="TEMPL_ITEMSLOT_LOCKED"/>
+          </UiListContainer>
+        </UiSwipe>
+        <!-- page number and left / right buttons -->
+        <UiLabel id="LBL_PAGENUMBER" useTemplate="TEMPL_LABEL" dockLeft="BTN_PREVIOUS,right,0" dockRight="BTN_NEXT,left,0" dockTop="BTN_PREVIOUS,top,0" dockBottom="BTN_PREVIOUS,bottom,0" textAlignH="center" layer="1"/>
+        <UiButton id="BTN_PREVIOUS_FAST" useTemplate="TEMPL_DLGBUTTON_LEFT" alignV="bottom" alignVWith="bottom" offset="2,2" offsetType="absolute_mm"/>
+        <UiButton id="BTN_PREVIOUS" useTemplate="TEMPL_DLGBUTTON_LEFT" backgroundImage="%UIPATH%/singlearrow_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/singlearrow_active.png;scaleType:multipleCenter" hotkey="bindingcommand_navigateleft" anchor="BTN_PREVIOUS_FAST" alignHWith="right" offset="2,0" offsetType="absolute_mm"/>
+        <UiButton id="BTN_NEXT_FAST" useTemplate="TEMPL_DLGBUTTON_RIGHT" alignV="bottom" alignVWith="bottom" offset="-2,2" offsetType="absolute_mm"/>
+        <UiButton id="BTN_NEXT" useTemplate="TEMPL_DLGBUTTON_RIGHT" backgroundImage="%UIPATH%/singlearrow_idle.png;scaleType:multipleCenter" onPressedImage="%UIPATH%/singlearrow_active.png;scaleType:multipleCenter" imageTransformation="flipH" hotkey="bindingcommand_navigateright" anchor="BTN_NEXT_FAST" alignH="right" alignHWith="left" offset="-2,0" offsetType="absolute_mm"/>
+        <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_X"/>
+        <!-- depot inventory -->
+      </UiForm>
+      <UiForm id="FRM_DIALOG" useTemplate="TEMPL_STDDLGMENULARGEINGAME" visible="false" layer="40" keyNavigationMode="direct" keyNavigationTarget="FRM_DIALOGCONSOLE">
+        <!-- dialog title -->
+        <UiLabel id="LBL_TITLE" useTemplate="TEMPL_DLGHEADER"/>
+        <UiLabel id="LBL_PAYMENTTITLE" useTemplate="TEMPL_PAYMENTHEADER" visible="false"/>
+        <UiButton id="BTN_BACK" useTemplate="TEMPL_DLGBUTTON_BACK"/>
+        <UiButton id="BTN_EXIT" useTemplate="TEMPL_DLGBUTTON_X"/>
+        <!-- dialog content -->
+        <UiForm id="FRM_CONTENT" useTemplate="TEMPL_STDDLGMENUCONTENT" shrinkIfInvisible="both" dockBottom="FRM_DIALOGCONSOLE,top,1,absolute_mm" size="-1,65" sizeType="relative" keyNavigationMode="tab" tab="0">
+          <!-- input dialog -->
+          <UiForm id="FRM_DIALOGINPUT" visible="false" keyNavigationMode="tab" tab="0">
+            <UiIf os="ios">
+              <UiTextBox id="TXT_INPUTMULTI" visible="false" useTemplate="TEMPL_DLGTEXTBOX" offset="0,-4" offsetType="absolute" size="100,118" sizeType="relativeToParent,absolute" multiline="true" buttonType="send" hasFocus="true" tab="0"/>
+            </UiIf>
+            <UiIf os="windowsphone">
+              <UiTextBox id="TXT_INPUTMULTI" visible="false" useTemplate="TEMPL_DLGTEXTBOX" offset="0,-5" offsetType="absolute" size="100,50" sizeType="relativeToParent" multiline="true" buttonType="none" hasFocus="true" tab="0"/>
+            </UiIf>
+            <UiIf os="android|s60v5|web">
+              <UiTextBox id="TXT_INPUTMULTI" visible="false" useTemplate="TEMPL_DLGTEXTBOX" offset="0,-5" offsetType="absolute" size="100,70" sizeType="relativeToParent" multiline="true" buttonType="none" hasFocus="true" tab="0"/>
+            </UiIf>
+            <UiTextBox id="TXT_INPUTSINGLE" visible="false" useTemplate="TEMPL_DLGTEXTBOX" offset="0,-5" offsetType="absolute" buttonType="send" hasFocus="true" tab="1"/>
+            <UiIf os="android|windowsphone|s60v5|web">
+              <UiButton id="BTN_TEXTSEND" useTemplate="TEMPL_DLGBUTTON_OK" text="id_ok"/>
+            </UiIf>
+            <UiLabel id="LBL_DESCRIPTION" useTemplate="TEMPL_LABEL" dockLeft="TXT_INPUTSINGLE,left,0" dockRight="TXT_INPUTSINGLE,right,0" dockTop="TXT_INPUTSINGLE,bottom,-2" dockBottom="PARENT,bottom,4" textAlignV="top" textAlignH="center"/>
+          </UiForm>
+          <!-- list dialog -->
+          <UiForm id="FRM_DIALOGLIST" visible="false" keyNavigationMode="tab" tab="0">
+            <!-- list header -->
+            <UiForm id="FRM_HEADER" useTemplate="TEMPL_DLGLISTHEADER" shrinkIfInvisible="both" growToFit="true">
+              <UiLabel id="LBL_IMAGE" useTemplate="TEMPL_LABEL" size="100,100" sizeType="relativeToTile,relativeToParent" shrinkIfInvisible="both"/>
+              <UiLabel id="LBL_TEMPAREA" dockLeft="LBL_IMAGE,right,0" dockRight="LBL_SELECTABLE,left,0" handlePointer="false" tab="-1"/>
+              <UiLabel id="LBL_LEFT" useTemplate="TEMPL_LABEL" anchor="LBL_TEMPAREA" fitHeightToText="true" textAlignH="left" size="100,100" sizeType="relative"/>
+              <UiLabel id="LBL_MIDDLE" useTemplate="TEMPL_LABEL" anchor="LBL_TEMPAREA" fitHeightToText="true" dockLeft="LBL_LEFT,right,0" textAlignH="center" size="0,100" sizeType="relative"/>
+              <UiLabel id="LBL_RIGHT" useTemplate="TEMPL_LABEL" anchor="LBL_TEMPAREA" fitHeightToText="true" dockLeft="LBL_MIDDLE,right,0" textAlignH="right" size="0,100" sizeType="relative"/>
+              <UiLabel id="LBL_SELECTABLE" dockRight="PARENT,right,0" size="5,1" sizeType="absolute" shrinkIfInvisible="width"/>
+            </UiForm>
+            <!-- list -->
+            <UiScrollbar id="SCB_LSTLIST" useTemplate="TEMPL_SCROLLBAR"/>
+            <UiListContainer id="LST_LIST" useTemplate="TEMPL_INGAMELIST" dockTop="FRM_HEADER,bottom,0" dockBottom="LBL_FOOTER,top,0" verticalScrollbar="SCB_LSTLIST" forwardPointer="true" hasFocus="true" keyNavigationMode="tab" tab="0">
+              <!-- scroll button template -->
+              <UiButton id="BTN_SCROLL" template="true" useTemplate="TEMPL_LISTITEMBTN" textAlignV="center" textAlignH="center" dockLeft="PARENT,left,0" dockRight="PARENT,right,0"/>
+              <UiTemplate id="TEMPL_ROW" template="true" growToFit="true">
+                <UiGameObject id="OBJ_IMAGE" useTemplate="TEMPL_GAMEOBJECT" shrinkIfInvisible="both" alignV="center" alignVWith="center" layer="4" handlePointer="false"/>
+                <UiLabel id="LBL_TEMPAREA" dockLeft="OBJ_IMAGE,right,0" dockRight="LBL_SELECTABLE,left,0" handlePointer="false" tab="-1"/>
+                <UiLabel id="LBL_LEFT" useTemplate="TEMPL_LABEL" anchor="LBL_TEMPAREA" fitHeightToText="true" alignV="center" alignVWith="center" textAlignV="center" size="100,100" sizeType="relative" borderSize="0,5,0,5"/>
+                <UiLabel id="LBL_MIDDLE" useTemplate="TEMPL_LABEL" anchor="LBL_TEMPAREA" fitHeightToText="true" dockLeft="LBL_LEFT,right,0" borderSize="5,5,0,5" alignV="center" alignVWith="center" textAlignV="center" textAlignH="center" size="0,100" sizeType="relative"/>
+                <UiLabel id="LBL_RIGHT" useTemplate="TEMPL_LABEL" anchor="LBL_TEMPAREA" fitHeightToText="true" dockLeft="LBL_MIDDLE,right,0" borderSize="5,5,0,5" alignV="center" alignVWith="center" textAlignV="center" textAlignH="right" size="0,100" sizeType="relative"/>
+                <UiImage id="LBL_SELECTABLE" dockRight="PARENT,right,0" size="5,100" sizeType="absolute_mm,relativeToParent" shrinkIfInvisible="width"/>
+                <UiLabel id="CTL_GRAYEDOUT" backgroundColor="#A0A0A0A0" layer="10" visible="false"/>
+              </UiTemplate>
+              <UiForm id="LSE_DIALOGTABLEROW" template="true" useTemplate="TEMPL_DLGLISTITEM,TEMPL_ROW"/>
+              <UiForm id="LSE_DIALOGTABLEROWSELECTABLE" template="true" useTemplate="TEMPL_DLGLISTITEM,TEMPL_ROW">
+                <UiImage id="LBL_SELECTABLE" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="5,100" sizeType="absolute_mm,relativeToParent" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+              </UiForm>
+              <UiForm id="LSE_DIALOGTABLEROW_HIGHLIGHTED" template="true" useTemplate="TEMPL_DLGLISTITEM_HIGHLIGHTED,TEMPL_ROW"/>
+              <UiForm id="LSE_DIALOGTABLEROWSELECTABLE_HIGHLIGHTED" template="true" useTemplate="TEMPL_DLGLISTITEM_HIGHLIGHTED,TEMPL_ROW">
+                <UiImage id="LBL_SELECTABLE" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="5,100" sizeType="absolute_mm,relativeToParent" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" visibilityFilter="touch|key_and_touch"/>
+              </UiForm>
+            </UiListContainer>
+            <!-- list footer -->
+            <UiLabel id="LBL_FOOTER" useTemplate="TEMPL_DLGLISTFOOTER" shrinkIfInvisible="both" dockBottom="PARENT,bottom,0"/>
+          </UiForm>
+        </UiForm>
+        <!-- dialog console -->
+        <UiForm id="FRM_DIALOGCONSOLE" useTemplate="TEMPL_STDDLGMENUCONTENTFULL" shrinkIfInvisible="both" dockTop="FRM_CONTENT,bottom,-1,absolute_mm" size="-1,35" sizeType="relative" keyNavigationMode="tab" tab="0">
+          <UiForm id="FRM_DIALOGINVENTORY" useTemplate="TEMPL_INVENTORY_SIZE" shrinkIfInvisible="both" visible="false" alignH="right" alignHWith="right" alignV="center" alignVWith="center" keyNavigationMode="location" tab="1">
+            <!-- backpack -->
+            <UiForm id="FRM_BACKPACK" useTemplate="TEMPL_INVENTORY_SIZE,TEMPL_BACKPACK"/>
+            <!-- equipment -->
+            <UiForm id="FRM_EQUIPMENT" useTemplate="TEMPL_INVENTORY_SIZE,TEMPL_EQUIPMENT"/>
+          </UiForm>
+          <!-- dialog menu -->
+          <UiForm id="FRM_DIALOGMENU" shrinkIfInvisible="both" dockLeft="PARENT,left,0" dockRight="FRM_DIALOGINVENTORY,left,0" dockTop="PARENT,top,0" dockBottom="PARENT,bottom,0" keyNavigationMode="tab" tab="0">
+            <!-- menu list -->
+            <UiScrollbar id="SCB_LSTMENU" useTemplate="TEMPL_SCROLLBAR"/>
+            <UiListContainer id="LST_MENU" useTemplate="TEMPL_INGAMELIST" verticalScrollbar="SCB_LSTMENU" autoHideVerticalScrollBar="iffits" autoHideScrollbars="true" keyNavigationMode="tab" tab="0" forwardPointer="false">
+              <UiForm id="FRM_ELEMENT" useTemplate="TEMPL_DLGLISTITEM" template="true">
+                <UiIf input="key|key_and_touch">
+                  <UiLabel id="LBL_HOTKEY" useTemplate="TEMPL_HOTKEY"/>
+                </UiIf>
+                <UiLabel id="LBL_ELEMENT" useTemplate="TEMPL_LABEL" textAlignH="center"/>
+                <UiImage id="LBL_SELECTABLE" visible="true" backgroundImage="%UIPATH%/indicator_listitemarrow.png;scaleType:multipleCenter" size="7,18" sizeType="absolute" alignV="center" alignVWith="center" alignH="right" alignHWith="right" handlePointer="false" layer="1" offset="-1,0" offsetType="absolute_mm"/>
+              </UiForm>
+            </UiListContainer>
+          </UiForm>
+        </UiForm>
+      </UiForm>
+    </UiForm>
+  </UiIf>
+</UiDescription>

@@ -1,0 +1,1876 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+
+Ambient Loops:
+  ambience_city_loop
+  ambience_countryside_loop
+  ambience_desert_loop
+  ambience_dungeon_building_loop
+  ambience_dungeon_cave_loop
+  ambience_dungeon_lava_loop
+  ambience_jungle_loop
+  ambience_snow_loop
+  ambience_woods_loop
+
+Ambient Effects:
+  ambience_city_sfx_01, ambience_city_sfx_02, ambience_city_sfx_03, ambience_city_sfx_04
+  ambience_countryside_sfx_01, ambience_countryside_sfx_02, ambience_countryside_sfx_03, ambience_countryside_sfx_04
+  ambience_desert_sfx_01, ambience_desert_sfx_02, ambience_desert_sfx_03, ambience_desert_sfx_04
+  ambience_dungeon_building_sfx_01, ambience_dungeon_building_sfx_02, ambience_dungeon_building_sfx_03, ambience_dungeon_building_sfx_04
+  ambience_dungeon_cave_sfx_01, ambience_dungeon_cave_sfx_02, ambience_dungeon_cave_sfx_03, ambience_dungeon_cave_sfx_04
+  ambience_dungeon_lava_sfx_01, ambience_dungeon_lava_sfx_02, ambience_dungeon_lava_sfx_03, ambience_dungeon_lava_sfx_04
+  ambience_jungle_sfx_01, ambience_jungle_sfx_02, ambience_jungle_sfx_03, ambience_jungle_sfx_04
+  ambience_snow_sfx_01, ambience_snow_sfx_02, ambience_snow_sfx_03, ambience_snow_sfx_04
+  ambience_woods_sfx_01, ambience_woods_sfx_02, ambience_woods_sfx_03, ambience_woods_sfx_04
+
+Music:
+  cs_01_maintheme_v3
+  cs_02_asian_theme
+  cs_03_ghost_theme
+  cs_04_fighting_theme
+  cs_05_dramatic_theme
+  cs_06_happy_theme
+  cs_07_sad_theme
+  cs_08_fairy_tales
+  cs_09_long_way
+
+-->
+
+<sounds>
+
+
+  <setting id="1"> <!-- main theme -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_01_maintheme_v3" fadeInDuration="10" volume="50" />
+      </channel>
+    </client>
+  </setting>
+
+  
+  <setting id="2"> <!-- silent ambient -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="86400" repetitions="infinite" />      
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <break length="86400" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="86400" repetitions="infinite" />
+      </channel>
+
+    </client>
+  </setting>
+
+  
+  <!-- Music settings for the different dungeons -->
+  
+  <setting id="10"> <!-- small dungeon buildings, short stay (e.g. Saepira House) -->
+    <client channels="1">
+        <channel priority="50">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_building_sfx_02" volume="50-100" probability="25" />
+            <sound file="ambience_dungeon_building_sfx_03" volume="50-100" probability="25" />
+            <break length="15-35" probability="50" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="11"> <!-- small standard caves, short stay -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+  </setting>
+
+  <setting id="12"> <!-- standard cave dungeon, with swamps, stalagmite, not too difficult, longer stay -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5-15" />
+        <sound file="cs_09_long_way" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_dungeon_cave_loop" volume="50-100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_dungeon_cave_loop" volume="50-100" latencyallowed="false" repetitions="infinite" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="100" latencyallowed="false" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_09_long_way" fadeInDuration="10" volume="60-80" />
+        <break length="5-10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_cave_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="100" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_03" volume="100" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_04" volume="100" probability="25" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_09_long_way" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="5-15" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="13"> <!-- standard lava, dust dungeon -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_dungeon_lava_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_lava_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_lava_sfx_01" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_03" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_04" volume="30-100" probability="25" />
+          </randomize>
+          <break length="5-35" />
+        </list>
+      </channel>
+    </client>
+  </setting> 
+  
+  
+  <setting id="14"> <!-- standard lava, building dungeon -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_lava_sfx_01" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_03" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_04" volume="30-100" probability="25" />
+          </randomize>
+          <break length="5-35" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+  
+  <setting id="15"> <!-- standard ice dungeon -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_snow_sfx_01" volume="60-100" probability="25" />
+            <sound file="ambience_snow_sfx_02" volume="60-100" probability="25" />
+            <break length="5-35" probability="50" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="16"> <!-- Bossmonster dungeon, dungeon cave -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_04_fighting_theme" fadeInDuration="10" volume="60-100" />
+        <break length="5-15" />
+        <sound file="ambience_dungeon_cave_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <sound file="cs_04_fighting_theme" fadeInDuration="10" volume="60-100" />
+        <break length="5-15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_cave_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="100" probability="20" />
+            <sound file="ambience_dungeon_cave_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_dungeon_cave_sfx_04" volume="100" probability="20" />
+            <break length="5-15" probability="20" />
+          </randomize>
+          <break length="10-20" />
+          <randomize>
+            <sound file="cs_05_dramatic_theme" fadeInDuration="10" volume="30-60" probability="15" />
+              <break length="10-20" probability="85" />
+          </randomize>
+        </list> 
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="17"> <!-- House Dungeons, with monsters, longer stay -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_building_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_dungeon_building_sfx_02" volume="100" probability="20" />
+            <sound file="ambience_dungeon_building_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_dungeon_building_sfx_04" volume="100" probability="20" />
+            <break length="15" probability="20" />
+          </randomize>
+          <break length="5-10" />
+        </list>
+      </channel>
+
+    </client>
+  </setting>
+  
+
+  <setting id="18"> <!-- spooky building -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5-15" />
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_dungeon_building_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5-10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_building_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_dungeon_building_sfx_02" volume="100" probability="25" />
+            <sound file="ambience_dungeon_building_sfx_03" volume="100" probability="25" />
+            <sound file="ambience_dungeon_building_sfx_04" volume="100" probability="25" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="5-15" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="19"> <!-- spooky dungeon -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5-15" />
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_dungeon_cave_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5-10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_cave_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="100" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_03" volume="100" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_04" volume="100" probability="25" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="5-15" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+    
+  <setting id="20"> <!-- jungle dungeon -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_jungle_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_jungle_sfx_02" volume="100" probability="25" />
+            <sound file="ambience_jungle_sfx_03" volume="100" probability="25" />
+            <sound file="ambience_jungle_sfx_04" volume="100" probability="25" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="21"> <!-- standard cold building -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_snow_sfx_01" volume="60-100" probability="25" />
+            <sound file="ambience_snow_sfx_02" volume="60-100" probability="25" />
+            <break length="5-15" probability="50" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="22"> <!-- aurea castle -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <sound file="cs_01_maintheme_v3" fadeInDuration="10" volume="50" />
+          <break length="20-30" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="23"> <!-- taverns and other happy stuff -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="3" />
+        <sound file="cs_06_happy_theme" fadeInDuration="10" volume="50" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_city_loop" fadeInDuration="2" volume="100" probability="90" />
+            <sound file="cs_06_happy_theme" fadeInDuration="10" volume="50" probability="10" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_city_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <break length="3" />
+        <list repetitions="infinite">
+          <sound file="cs_06_happy_theme" fadeInDuration="0" volume="50" />
+          <break length="10-50" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="24"> <!-- silent beach -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <sound file="ambience_woods_sfx_03" volume="50"  />
+          <break length="5" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <!-- Music settings for the different islands -->
+  
+  <setting id="50"> <!-- saepira countryside (tutorial start) -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_07_sad_theme" fadeInDuration="10" volume="60-100" />
+        <break length="5" />
+        <sound file="ambience_countryside_loop" volume="70" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_countryside_loop" volume="70" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels ="2">
+      <channel priority="50">
+        <sound file="ambience_countryside_loop" volume="50-70" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <sound file="cs_07_sad_theme" fadeInDuration="10" volume="60-100" />
+        <break length="10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_woods_sfx_03" volume="100" probability="25" />
+            <sound file="ambience_countryside_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_countryside_sfx_02" volume="100" probability="25" />
+          </randomize>
+          <break length="5-30" />
+        </list>
+      </channel>
+    </client>      
+  </setting>
+  
+
+  <setting id="51"> <!-- aurea city -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_01_maintheme_v3" fadeInDuration="10" volume="20" />
+        <break length="2" />
+        <sound file="ambience_city_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_city_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_city_loop" volume="100" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="10-25" />
+        <sound file="cs_01_maintheme_v3" fadeInDuration="10" volume="20" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_city_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_city_sfx_02" volume="100" probability="20" />
+            <sound file="ambience_city_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_city_sfx_04" volume="100" probability="20" />
+            <break length="15" probability="20" />
+          </randomize>
+          <break length="10-20" />
+          <randomize>
+            <sound file="cs_01_maintheme_v3" fadeInDuration="10" volume="20" probability="20" />
+            <break length="15-30" probability="80" />
+          </randomize>
+          <break length="10-25" />
+        </list>
+      </channel>
+
+    </client>
+  </setting>
+
+
+  <setting id="52"> <!-- aurea countryside -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_countryside_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_countryside_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_countryside_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_02" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_04" volume="100" probability="20" />
+            <break length="15" probability="20" />
+          </randomize>
+          <break length="5-10" />
+          <randomize>
+            <sound file="cs_01_maintheme_v3" fadeInDuration="10" volume="20" probability="20" />
+            <break length="15-30" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+
+    </client>
+  </setting>
+
+
+  <setting id="53"> <!-- arena -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <sound file="cs_04_fighting_theme" fadeInDuration="10" volume="60-100" />
+          <break length="30-90" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="54"> <!-- aurea magic academy --> 
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <sound file="cs_09_long_way" fadeInDuration="10" volume="60-100" />
+          <break length="20-40" />
+          <sound file="cs_09_long_way" fadeInDuration="10" volume="20" />
+          <break length="20-40" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="55"> <!-- dark forests, but no undead, eg gloomshadow -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_07_sad_theme" fadeInDuration="10" volume="30-60" />
+        <break length="5" />
+        <sound file="ambience_woods_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_woods_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_woods_loop" volume="50" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <sound file="cs_07_sad_theme" fadeInDuration="10" volume="30-60" />
+        <break length="5-15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_01" volume="100" probability="10" />
+            <sound file="ambience_woods_sfx_02" volume="100" probability="10" />
+            <sound file="ambience_woods_sfx_03" volume="100" probability="40" />
+            <sound file="ambience_woods_sfx_04" volume="100" probability="40" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_07_sad_theme" fadeInDuration="10" volume="30-60" probability="15" />
+            <break length="10-25" probability="85" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="56"> <!-- friendly alien city, pirate city, lybera, st nivalis, limmerland, fabulara, very quiet ambient loop, little noise -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_city_loop" volume="50" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_city_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_city_loop" volume="50" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_city_sfx_02" volume="70" probability="50" />
+            <sound file="ambience_city_sfx_03" volume="70" probability="50" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="10-25" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="57"> <!-- standard snow surface, e.g. St.Nivalis -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_snow_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_snow_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_snow_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_snow_sfx_02" volume="100" probability="25" />
+            <sound file="ambience_snow_sfx_03" volume="100" probability="25" />
+            <sound file="ambience_snow_sfx_04" volume="100" probability="25" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="58"> <!-- standard jungle surface, e.g. Banuna -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_jungle_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_jungle_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_jungle_sfx_01" volume="100" probability="22" />
+            <sound file="ambience_jungle_sfx_02" volume="100" probability="22" />
+            <sound file="ambience_jungle_sfx_03" volume="100" probability="22" />
+            <sound file="ambience_jungle_sfx_04" volume="100" probability="22" />
+          </randomize>
+          <randomize>
+            <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-100" probability="20" />
+            <break length="5-15" probability="80" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="59"> <!-- standard desert surface, e.g. Solahmar -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_desert_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_desert_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_desert_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_desert_sfx_02" volume="100" probability="20" />
+            <sound file="ambience_desert_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_desert_sfx_04" volume="100" probability="20" />
+            <break length="5-15" probability="20" />
+          </randomize>
+          <randomize>
+            <sound file="cs_09_long_way" fadeInDuration="10" volume="60-100" probability="15" />
+            <break length="5-15" probability="85" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="60"> <!-- Fabulara surface -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_countryside_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_countryside_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_04" volume="100" probability="20" />
+            <sound file="ambience_woods_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_04" volume="100" probability="20" />
+            <break length="5-15" probability="20" />
+          </randomize>
+          <randomize>
+            <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="60-100" probability="15" />
+            <break length="5-15" probability="85" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+
+  <setting id="61"> <!-- Yabutu surface -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-100" />
+        <break length="5-20" />
+        <sound file="ambience_desert_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_desert_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_desert_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <break length="5-20" />
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_04" volume="100" probability="20" />
+            <sound file="ambience_woods_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_04" volume="100" probability="20" />
+            <break length="5-15" probability="20" />
+          </randomize>
+          <randomize>
+            <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-100" probability="15" />
+            <break length="5-15" probability="85" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="62"> <!-- Lybera countryside -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5" />
+        <sound file="cs_06_happy_theme" fadeInDuration="5" volume="30-60" />
+        <break length="5" />
+        <sound file="ambience_countryside_loop" volume="50" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_countryside_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_countryside_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_countryside_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_02" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_04" volume="100" probability="20" />
+            <break length="15" probability="20" />
+          </randomize>
+          <break length="5-10" />
+          <randomize>
+            <sound file="cs_06_happy_theme" fadeInDuration="10" volume="30-60" probability="20" />
+            <break length="15-25" probability="80" />     
+          </randomize>
+        </list>
+      </channel>
+
+    </client>
+  </setting>  
+  
+  <setting id="63"> <!-- St.Nivalis city -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_city_loop" volume="50" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_city_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_city_loop" volume="50" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_snow_sfx_01" volume="70" probability="25" />
+            <sound file="ambience_snow_sfx_02" volume="70" probability="25" />
+            <sound file="ambience_snow_sfx_03" volume="70" probability="25" />
+            <sound file="ambience_snow_sfx_04" volume="70" probability="25" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="15-25" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="64"> <!-- jungle, desert mix -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_desert_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_desert_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_jungle_sfx_01" volume="50-70" probability="20" />
+            <sound file="ambience_desert_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_jungle_sfx_02" volume="50-70" probability="20" />
+            <sound file="ambience_jungle_sfx_03" volume="50-70" probability="20" />
+            <sound file="ambience_jungle_sfx_04" volume="50-70" probability="20" />
+          </randomize>
+          <randomize>
+            <sound file="cs_09_long_way" fadeInDuration="10" volume="60-100" probability="20" />
+            <break length="15-25" probability="80" />
+          </randomize>
+          <break length="10-20" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+  
+  
+    <setting id="65"> <!-- snow woods, e.g. St.Nivalis -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_snow_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_snow_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_snow_sfx_02" volume="100" probability="20" />
+            <sound file="ambience_snow_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_woods_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_woods_sfx_04" volume="100" probability="20" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="66"> <!-- Circusia surface -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="60-100"/>
+        <break length="5-15" />
+        <sound file="ambience_countryside_loop" volume="50-70" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_countryside_loop" volume="50-70" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_countryside_loop" volume="50-70" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <break length="5-15" />
+        <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="60-100"/>
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_04" volume="70" probability="20" />
+            <sound file="ambience_woods_sfx_03" volume="70" probability="20" />
+            <sound file="ambience_countryside_sfx_03" volume="70" probability="20" />
+            <sound file="ambience_countryside_sfx_04" volume="70" probability="20" />
+            <break length="5-15" probability="20" />
+          </randomize>
+          <randomize>
+            <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="60-100" probability="15" />
+            <break length="15-25" probability="85" />
+          </randomize>
+          <break length="10-20" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="67"> <!-- pvp island -->
+    <client channels="1">
+        <channel priority="50">
+        <sound file="cs_05_dramatic_theme" fadeInDuration="10" volume="60-100" />
+        <break length="20" />
+        <list repetitions="infinite">
+          <sound file="cs_05_dramatic_theme" fadeInDuration="10" volume="30" />
+          <break length="10-60" />
+        </list>
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_countryside_loop" volume="30-40" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <break length="5-15" />
+        <sound file="cs_05_dramatic_theme" fadeInDuration="10" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_04" volume="70" probability="20" />
+            <sound file="ambience_woods_sfx_03" volume="70" probability="20" />
+            <sound file="ambience_countryside_sfx_03" volume="70" probability="20" />
+            <sound file="ambience_countryside_sfx_04" volume="70" probability="20" />
+            <break length="5-15" probability="20" />
+          </randomize>
+          <randomize>
+            <sound file="cs_05_dramatic_theme" fadeInDuration="10" volume="60-100" probability="10" />
+            <sound file="cs_04_fighting_theme" fadeInDuration="10" volume="60-100" probability="20" />
+            <break length="10-20" probability="70" />
+          </randomize>
+          <break length="5-10" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="68"> <!-- Ashmor city -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5-15" />
+        <sound file="ambience_desert_loop" volume="50" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_desert_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_desert_loop" volume="50" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-15" />
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_cave_sfx_01" volume="70" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="70" probability="25" />
+            <sound file="ambience_woods_sfx_03" volume="70" probability="25" />
+            <sound file="ambience_woods_sfx_04" volume="70" probability="25" />
+          </randomize>
+          <randomize>
+            <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="15-25" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="69"> <!-- Ashmor ghost city -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5-15" />
+        <sound file="ambience_desert_loop" volume="50" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_desert_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_desert_loop" volume="50" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-15" />
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_desert_sfx_02" volume="70" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="70" probability="25" />
+            <sound file="ambience_woods_sfx_03" volume="70" probability="25" />
+            <sound file="ambience_desert_sfx_04" volume="70" probability="25" />
+          </randomize>
+          <randomize>
+            <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="15-25" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting> 
+  
+  
+  <setting id="70"> <!-- Solahmar city -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_desert_loop" volume="50" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_desert_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_desert_loop" volume="70" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_city_sfx_02" volume="70" probability="25" />
+            <sound file="ambience_city_sfx_03" volume="70" probability="25" />
+            <sound file="ambience_desert_sfx_02" volume="70" probability="25" />
+            <sound file="ambience_desert_sfx_04" volume="70" probability="25" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="10-25" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  
+  <setting id="71"> <!-- Yabutu harbour and city -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-100" />
+        <break length="5" />
+        <sound file="ambience_city_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_city_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_city_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <break length="5-20" />
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_04" volume="100" probability="20" />
+            <sound file="ambience_woods_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_03" volume="100" probability="20" />
+            <sound file="ambience_countryside_sfx_04" volume="100" probability="20" />
+            <break length="5-15" probability="20" />
+          </randomize>
+          <randomize>
+            <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-100" probability="15" />
+            <break length="5-15" probability="85" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="72"> <!-- Ashmor Swamp, pirate dark waters ok -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_jungle_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_jungle_sfx_04" volume="100" probability="20" />
+            <sound file="ambience_dungeon_lava_sfx_01" volume="100" probability="20" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="100" probability="20" />
+            <sound file="ambience_woods_sfx_01" volume="100" probability="20" />
+          </randomize>
+          <break length="5-25" />
+        </list>
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <break length="30-60" />
+          <sound file="cs_09_long_way" volume="5" fadeInDuration="5" />
+        </list>
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_jungle_sfx_01" volume="30-100" probability="15" />
+            <sound file="ambience_jungle_sfx_04" volume="30-100" probability="15" />
+            <sound file="ambience_dungeon_lava_sfx_01" volume="30-100" probability="15" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="30-100" probability="15" />
+            <sound file="ambience_woods_sfx_01" volume="30-100" probability="15" />
+            <break length="10-15" probability="25" />
+          </randomize>
+          <break length="10" />
+        </list> 
+      </channel>
+    </client>
+
+  </setting>
+
+
+  <setting id="73"> <!-- Ashmor Northern / Normal, ok -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_woods_sfx_02" volume="100" probability="25" />
+            <sound file="ambience_countryside_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_countryside_sfx_02" volume="100" probability="25" />
+          </randomize>
+        </list> 
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_desert_loop" volume="50" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_01" volume="50-100" probability="20" />
+            <sound file="ambience_woods_sfx_02" volume="50-100" probability="20" />
+            <sound file="ambience_countryside_sfx_01" volume="50-100" probability="20" />
+            <sound file="ambience_countryside_sfx_02" volume="50-100" probability="20" />
+            <break length="5-15" probability="20" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+
+    </client>
+  </setting>
+
+
+  <setting id="74"> <!-- Ashmor Surface Evil Castle, ok -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <break length="3-10" />
+          <randomize>
+            <sound file="ambience_dungeon_cave_sfx_01" volume="25-100" probability="10" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="25-100" probability="10" />
+            <sound file="ambience_dungeon_cave_sfx_03" volume="25-100" probability="10" />
+            <sound file="ambience_dungeon_cave_sfx_04" volume="25-100" probability="10" />
+            <sound file="ambience_dungeon_lava_sfx_01" volume="25-100" probability="10" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="25-100" probability="10" />
+            <sound file="ambience_dungeon_lava_sfx_03" volume="25-100" probability="10" />
+            <sound file="ambience_dungeon_lava_sfx_04" volume="25-100" probability="10" />
+            <break length="5-15" probability="20" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting> 
+
+
+  <setting id="75"> <!-- Ashmor Dungeon Evil Castle, ok -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_04_fighting_theme" volume="100" fadeInDuration="0" />
+        <list repetitions="infinite">
+          <break length="3-10" />
+          <randomize>
+            <sound file="cs_04_fighting_theme" volume="25-100" fadeInDuration="0" probability="11" />
+            <sound file="ambience_dungeon_cave_sfx_01" volume="25-100" probability="8" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="25-100" probability="8" />
+            <sound file="ambience_dungeon_cave_sfx_03" volume="25-100" probability="8" />
+            <sound file="ambience_dungeon_cave_sfx_04" volume="25-100" probability="8" />
+            <sound file="ambience_dungeon_lava_sfx_01" volume="25-100" probability="8" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="25-100" probability="8" />
+            <sound file="ambience_dungeon_lava_sfx_03" volume="25-100" probability="8" />
+            <sound file="ambience_dungeon_lava_sfx_04" volume="25-100" probability="8" />
+            <break length="5-15" probability="25" />
+          </randomize>
+        </list>        
+      </channel>
+    </client>
+  </setting> 
+
+
+  <setting id="76"> <!-- Ashmor cult site -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_04_fighting_theme" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_desert_loop" volume="50" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_desert_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_desert_loop" volume="50" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="3" />
+        <sound file="cs_04_fighting_theme" fadeInDuration="0" volume="60-100" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_desert_sfx_02" volume="70" probability="15" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="70" probability="15" />
+            <sound file="ambience_woods_sfx_03" volume="70" probability="15" />
+            <sound file="ambience_desert_sfx_04" volume="70" probability="15" />
+            <sound file="cs_04_fighting_theme" fadeInDuration="5" volume="60-100" probability="10" />
+            <break length="15-35" probability="30" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting> 
+
+
+  <setting id="77"> <!-- gloomshadow forest at night-->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_08_fairy_tales" volume="40" />
+        <break length="5" />
+        <sound file="ambience_woods_loop" volume="20" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_woods_loop" volume="20" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_woods_loop" volume="20" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="40" />
+        <break length="5-15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_01" volume="30" probability="10" />
+            <sound file="ambience_woods_sfx_02" volume="30" probability="10" />
+            <sound file="ambience_woods_sfx_03" volume="30" probability="10" />
+            <sound file="ambience_woods_sfx_04" volume="30" probability="10" />
+            <sound file="ambience_desert_sfx_03" volume="80" probability="60" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_08_fairy_tales" volume="20" probability="15" />
+            <break length="10-25" probability="85" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="78"> <!-- Solahmar Pyramids -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_04_fighting_theme" fadeInDuration="5" volume="100" />
+        <break length="5" />
+        <sound file="ambience_desert_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_desert_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_desert_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <sound file="cs_04_fighting_theme" fadeInDuration="5" volume="100" />
+        <break length="15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_desert_sfx_01" volume="100" probability="15" />
+            <sound file="ambience_desert_sfx_02" volume="100" probability="15" />
+            <sound file="ambience_desert_sfx_03" volume="100" probability="15" />
+            <sound file="ambience_desert_sfx_04" volume="100" probability="15" />
+            <break length="5-15" probability="30" />
+            <sound file="cs_09_long_way" fadeInDuration="5" volume="60-100" probability="10" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="79"> <!-- Fabulara Silvermoor -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_lava_sfx_01" volume="60-100" probability="30" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="60-100" probability="30" />
+            <sound file="cs_05_dramatic_theme" fadeInDuration="5" volume="60-100" probability="10" />
+            <break length="5-15" probability="30" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="80"> <!-- Banuna Temples -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_08_fairy_tales" fadeInDuration="0" volume="40" />
+        <break length="5" />
+        <sound file="ambience_jungle_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_jungle_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_jungle_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <sound file="cs_08_fairy_tales" fadeInDuration="0" volume="40" />
+        <break length="15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_jungle_sfx_01" volume="100" probability="15" />
+            <sound file="ambience_jungle_sfx_02" volume="100" probability="15" />
+            <sound file="ambience_jungle_sfx_03" volume="100" probability="15" />
+            <sound file="ambience_jungle_sfx_04" volume="100" probability="15" />
+            <break length="5-15" probability="30" />
+            <sound file="cs_08_fairy_tales" fadeInDuration="0" volume="40" probability="10" />
+          </randomize>
+          <break length="10-25" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="81"> <!-- Banuna Jungle Dry Dungeon Building -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_jungle_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_jungle_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+
+      <channel priority="70">
+        <sound file="cs_07_sad_theme" fadeInDuration="0" volume="80" />
+        <break length="10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_building_sfx_01" volume="100" probability="15" />
+            <sound file="ambience_dungeon_building_sfx_02" volume="100" probability="15" />
+            <sound file="ambience_dungeon_building_sfx_03" volume="100" probability="15" />
+            <sound file="ambience_dungeon_building_sfx_04" volume="100" probability="15" />
+            <sound file="cs_07_sad_theme" fadeInDuration="0" volume="80" probability="10" />
+            <break length="10-30" probability="30" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+  <setting id="82"> <!-- Banuna Jungle Watery Dungeon -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_jungle_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_jungle_loop" volume="50" repetitions="infinite" latencyallowed="false" />
+      </channel>
+
+      <channel priority="70">
+        <sound file="cs_07_sad_theme" fadeInDuration="0" volume="80" />
+        <break length="10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_cave_sfx_01" volume="100" probability="15" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="100" probability="15" />
+            <sound file="ambience_dungeon_cave_sfx_03" volume="100" probability="15" />
+            <sound file="ambience_dungeon_cave_sfx_04" volume="100" probability="15" />
+            <sound file="cs_07_sad_theme" fadeInDuration="0" volume="80" probability="10" />
+            <break length="10-30" probability="30" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="83"> <!-- Yabutu Zen Gardens, very quiet -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_desert_sfx_01" volume="30" probability="20" />
+            <sound file="ambience_desert_sfx_02" volume="30" probability="20" />
+            <break length="10-25" probability="60" />
+          </randomize>
+          <break length="5-15" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="84"> <!-- Yabutu temple city -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5" />
+        <sound file="cs_04_fighting_theme" fadeInDuration="0" volume="100" />
+        <break length="5" />
+        <sound file="ambience_city_loop" volume="40" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_city_loop" volume="40" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+         <sound file="ambience_city_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <break length="5" />
+        <sound file="cs_04_fighting_theme" fadeInDuration="0" volume="100" />
+        <break length="5" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_04" volume="100" probability="15" />
+            <sound file="ambience_woods_sfx_03" volume="100" probability="15" />
+            <sound file="ambience_countryside_sfx_03" volume="100" probability="15" />
+            <sound file="ambience_countryside_sfx_04" volume="100" probability="15" />
+            <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-100" probability="10" />
+            <break length="15-25" probability="30" />
+          </randomize>
+          <break length="5-15" />
+        </list> 
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="85"> <!-- Yabutu water city, beach ambient -->
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <sound file="ambience_woods_sfx_03" volume="50"  />
+          <break length="2" />
+        </list>
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <sound file="ambience_woods_sfx_03" volume="50"  />
+          <break length="2" />
+        </list>
+      </channel>
+      
+      <channel priority="70">
+        <break length="15-35" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="cs_02_asian_theme" fadeInDuration="10" volume="100" probability="20" />
+            <break length="15-25" probability="80" />
+          </randomize>
+        </list> 
+      </channel>
+    </client>
+  </setting>
+
+  <setting id="86"> <!-- yabutu swamp dungeon, spooky -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5-15" />
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_dungeon_cave_loop" volume="60" latencyallowed="false" fadeInDuration="10" />
+        <sound file="ambience_dungeon_cave_loop" volume="60" latencyallowed="false" repetitions="infinite" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="100" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5-10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_jungle_sfx_01" volume="100" probability="10" />
+            <sound file="ambience_jungle_sfx_02" volume="100" probability="10" />
+            <sound file="ambience_jungle_sfx_03" volume="100" probability="10" />
+            <sound file="ambience_jungle_sfx_04" volume="100" probability="10" />
+            <sound file="ambience_dungeon_lava_sfx_01" volume="100" probability="10" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="100" probability="10" />
+            <sound file="cs_09_long_way" fadeInDuration="10" volume="30" probability="5" />
+            <sound file="cs_03_ghost_theme" fadeInDuration="10" volume="30" probability="5" />
+            <break length="15-35" probability="30" />
+          </randomize>
+          <break length="5-25" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="87"> <!-- starrfish dream -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="40" />
+        <break length="5-15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_jungle_sfx_03" volume="30" probability="10" />
+            <sound file="ambience_countryside_sfx_01" volume="30" probability="10" />
+            <sound file="ambience_countryside_sfx_02" volume="30" probability="10" />
+            <sound file="ambience_woods_sfx_03" volume="30" probability="10" />
+            <sound file="ambience_woods_sfx_04" volume="30" probability="10" />
+            <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="20" probability="5" />
+            <sound file="cs_09_long_way" fadeInDuration="10" volume="20" probability="5" />
+            <break length="5-25" probability="40" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+
+  <setting id="88"> <!-- starrfish ship dungeon -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_05_dramatic_theme" fadeInDuration="10" volume="100" />
+        <break length="5-15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_woods_sfx_03" volume="80" probability="20" />
+            <sound file="ambience_woods_sfx_04" volume="80" probability="20" />
+            <sound file="cs_05_dramatic_theme" fadeInDuration="10" volume="20" probability="5" />
+            <break length="5-25" probability="55" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="89"> <!-- happy mood indoor sound --> 
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <sound file="cs_06_happy_theme" fadeInDuration="10" volume="60-100" />
+          <break length="20-40" />
+          <sound file="cs_06_happy_theme" fadeInDuration="10" volume="20" />
+          <break length="20-40" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="90"> <!-- sad mood indoor sound --> 
+    <client channels="1">
+      <channel priority="50">
+        <list repetitions="infinite">
+          <sound file="cs_07_sad_theme" fadeInDuration="10" volume="60-100" />
+          <break length="20-40" />
+          <sound file="cs_07_sad_theme" fadeInDuration="10" volume="20" />
+          <break length="20-40" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="91"> <!-- Yabutu Night Sound -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="100" />
+        <break length="5-15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_city_sfx_04" volume="80" probability="20" />
+            <sound file="ambience_desert_sfx_01" volume="80" probability="20" />
+            <break length="5-25" probability="55" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+    <setting id="92"> <!-- Yabutu Prison -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="cs_07_sad_theme" fadeInDuration="10" volume="100" />
+        <break length="5-15" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_building_sfx_01" volume="80" probability="15" />
+            <sound file="ambience_dungeon_building_sfx_02" volume="80" probability="15" />
+            <sound file="ambience_dungeon_building_sfx_03" volume="80" probability="15" />
+            <sound file="ambience_dungeon_building_sfx_04" volume="80" probability="15" />
+            <break length="5-25" probability="55" />
+          </randomize>
+          <break length="5-15" />
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="93"> <!-- Yabutu Sewers -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5-15" />
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_dungeon_cave_loop" volume="50-100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_dungeon_cave_loop" volume="50-100" latencyallowed="false" repetitions="infinite" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_cave_loop" volume="100" latencyallowed="false" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5-10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_cave_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_dungeon_cave_sfx_02" volume="100" probability="25" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="5-15" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+  <setting id="94"> <!-- Yabutu House Dungeons -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5-15" />
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_dungeon_building_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-80" />
+        <break length="5-10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_building_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_dungeon_building_sfx_02" volume="100" probability="25" />
+            <sound file="ambience_dungeon_building_sfx_03" volume="100" probability="25" />
+            <sound file="ambience_dungeon_building_sfx_04" volume="100" probability="25" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_02_asian_theme" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="5-15" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+
+ <setting id="95"> <!-- Underground City -->
+    <client channels="1">
+      <channel priority="50">
+        <break length="5-15" />
+        <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="60-80" />
+        <break length="5" />
+        <sound file="ambience_dungeon_building_loop" volume="100" fadeInDuration="10" latencyallowed="false" />
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_building_loop" volume="100" repetitions="infinite" />
+      </channel>
+
+      <channel priority="70">
+        <break length="5-25" />
+        <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="60-80" />
+        <break length="5-10" />
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_cave_sfx_03" volume="100" probability="25" />
+			<sound file="ambience_dungeon_cave_sfx_01" volume="100" probability="25" />
+            <sound file="ambience_dungeon_cave_loop" volume="100" probability="25" />
+          </randomize>
+          <break length="5-15" />
+          <randomize>
+            <sound file="cs_08_fairy_tales" fadeInDuration="10" volume="60-80" probability="20" />
+            <break length="5-15" probability="80" />
+          </randomize>
+        </list>
+      </channel>
+    </client>
+  </setting>
+  
+ <setting id="96"> <!-- Vulcano Mine -->
+    <client channels="1">
+      <channel priority="50">
+        <sound file="ambience_dungeon_lava_loop" volume="100" repetitions="infinite" latencyallowed="false" />
+      </channel>
+    </client>
+    
+    <client channels="2">
+      <channel priority="50">
+        <sound file="ambience_dungeon_lava_loop" volume="100" repetitions="infinite" />
+      </channel>
+      
+      <channel priority="70">
+        <list repetitions="infinite">
+          <randomize>
+            <sound file="ambience_dungeon_lava_sfx_01" volume="30-100" probability="25" />
+			<sound file="ambience_city_sfx_01" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_02" volume="30-100" probability="25" />
+			<sound file="ambience_city_sfx_01" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_03" volume="30-100" probability="25" />
+            <sound file="ambience_dungeon_lava_sfx_04" volume="30-100" probability="25" />
+          </randomize>
+          <break length="5-35" />
+        </list>
+      </channel>
+    </client>
+  </setting> 
+  
+</sounds>

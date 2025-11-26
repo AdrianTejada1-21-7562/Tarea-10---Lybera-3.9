@@ -1,0 +1,652 @@
+[gd_scene load_steps=53 format=3 uid="uid://ds8tqx5ibk81f"]
+
+[ext_resource type="Script" uid="uid://rjh0fk21pafm" path="res://scenes/hud/HUD.gd" id="1_p2m82"]
+[ext_resource type="Texture2D" uid="uid://defrs3kuvi5jo" path="res://assets/ui/background_playerstatus_100.png" id="1_xvj7f"]
+[ext_resource type="Texture2D" uid="uid://b3ggwfmmt62ka" path="res://assets/ui/statusbar_health_100.png" id="2_arwy5"]
+[ext_resource type="Texture2D" uid="uid://jyb0lb6ktanp" path="res://assets/ui/statusbar_mana_100.png" id="3_arwy5"]
+[ext_resource type="Texture2D" uid="uid://18vkv6ue5cwr" path="res://assets/ui/backdrop_heart_100.png" id="3_dui1j"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="3_yixhj"]
+[ext_resource type="Texture2D" uid="uid://bhojvdpq8xd04" path="res://assets/ui/statusbar_xp_100.png" id="5_dui1j"]
+[ext_resource type="Texture2D" uid="uid://bdj8nr7uwwuym" path="res://assets/ui/backdrop_mana_100.png" id="5_se64a"]
+[ext_resource type="Texture2D" uid="uid://bjixhmgtjdqti" path="res://assets/ui/backdrop_monsterstatus_100.png" id="7_oxkr6"]
+[ext_resource type="Texture2D" uid="uid://cu7tebbq80t2u" path="res://assets/ui/statusbar_monster_100.png" id="8_yixhj"]
+[ext_resource type="Texture2D" uid="uid://caf7wfwtystls" path="res://assets/ui/background_sidebar_zoneindicator.png" id="11_guyu8"]
+[ext_resource type="Texture2D" uid="uid://bxs2bc4sax373" path="res://assets/packs/pack1/backdrop_interface.png" id="12_13mgd"]
+[ext_resource type="Texture2D" uid="uid://b6ieefdfm4f7j" path="res://assets/ui/9grid_background_idle.png" id="13_iqsn6"]
+[ext_resource type="Texture2D" uid="uid://djty0r78g4p38" path="res://assets/ui/9grid_menu_idle.png" id="13_jhdw1"]
+[ext_resource type="Texture2D" uid="uid://14mklx34ytx6" path="res://assets/packs/pack10/atlas_12.4/156.png" id="13_mlalp"]
+[ext_resource type="Script" uid="uid://ds3iwxr7qvrgk" path="res://data/items/InventorySlot.gd" id="13_wjayd"]
+[ext_resource type="Texture2D" uid="uid://c6rwtolm7dl4j" path="res://assets/ui/9grid_menu_active.png" id="14_13mgd"]
+[ext_resource type="Texture2D" uid="uid://dj15k3q0tbis6" path="res://assets/ui/9grid_background_active.png" id="14_ef4of"]
+[ext_resource type="Texture2D" uid="uid://byh6wen65r2cg" path="res://assets/ui/9grid_marketplace_idle.png" id="15_pwxfm"]
+[ext_resource type="Texture2D" uid="uid://d1fuyf5t3xa77" path="res://assets/ui/9grid_marketplace_active.png" id="16_xtx03"]
+[ext_resource type="Texture2D" uid="uid://dei4lo4bvch2k" path="res://assets/ui/9grid_QuestLog.png" id="17_rplo3"]
+[ext_resource type="Texture2D" uid="uid://ckmijxbtjrhsw" path="res://assets/ui/9grid_skill_attack_idle.png" id="20_1tnxo"]
+[ext_resource type="Texture2D" uid="uid://cw6bydrjel8e2" path="res://assets/ui/9grid_skill_attack_active.png" id="21_sqb6t"]
+[ext_resource type="Texture2D" uid="uid://cipt02up3dpk5" path="res://assets/ui/9grid_skill_defense_idle.png" id="22_mlalp"]
+[ext_resource type="Texture2D" uid="uid://bbgg5uprbqbff" path="res://assets/ui/9grid_skill_defense_active.png" id="23_wjayd"]
+[ext_resource type="Texture2D" uid="uid://b5bssyl7we3r4" path="res://assets/ui/9grid_wpn_idle.png" id="24_a8wcg"]
+[ext_resource type="Texture2D" uid="uid://uqgl757kl5o4" path="res://assets/ui/9grid_wpn_active.png" id="25_cnx6a"]
+[ext_resource type="Texture2D" uid="uid://dlv5qcm28uwdt" path="res://assets/ui/9grid_helmet_idle - copia.png" id="26_fw4pi"]
+[ext_resource type="Texture2D" uid="uid://bpstlaayamcxj" path="res://assets/ui/9grid_helmet_active - copia.png" id="27_85s8k"]
+[ext_resource type="Texture2D" uid="uid://bgm3hlofvpt30" path="res://assets/ui/9grid_shield_idle - copia.png" id="28_c0cns"]
+[ext_resource type="Texture2D" uid="uid://crldw5u5igq41" path="res://assets/ui/9grid_shield_active - copia.png" id="29_tj8d7"]
+[ext_resource type="Texture2D" uid="uid://dm7hmgx7wcu44" path="res://assets/ui/9grid_legs_idle - copia.png" id="30_nm5is"]
+[ext_resource type="Texture2D" uid="uid://c2akns7uqfyds" path="res://assets/ui/9grid_legs_active - copia.png" id="31_equvq"]
+[ext_resource type="Texture2D" uid="uid://b1y3k4mhakswd" path="res://assets/ui/9grid_amulet_idle.png" id="32_ayd3t"]
+[ext_resource type="Texture2D" uid="uid://b06fcg62wkbd2" path="res://assets/ui/9grid_amulet_active.png" id="33_u2uxm"]
+[ext_resource type="Texture2D" uid="uid://c7xdmpo7uxv4u" path="res://assets/ui/9grid_armor_idle.png" id="34_qenqv"]
+[ext_resource type="Texture2D" uid="uid://qip0mu01o1mg" path="res://assets/ui/9grid_armor_active.png" id="35_ear6n"]
+[ext_resource type="Texture2D" uid="uid://5gb08vyhbruf" path="res://assets/ui/9grid_ring_idle.png" id="36_c8t7i"]
+[ext_resource type="Texture2D" uid="uid://b468lr7qg5mvh" path="res://assets/packs/pack2/atlas_5.4.png" id="36_sqb6t"]
+[ext_resource type="Texture2D" uid="uid://csmn5thgdqcfa" path="res://assets/ui/9grid_ring_active - copia.png" id="37_pytpg"]
+[ext_resource type="Texture2D" uid="uid://clqmkg4qfhtpf" path="res://assets/ui/9grid_inventory_idle - copia.png" id="38_tih0i"]
+[ext_resource type="Texture2D" uid="uid://cn8bxroxpp2qa" path="res://assets/ui/9grid_inventory_active.png" id="39_qy6py"]
+[ext_resource type="Texture2D" uid="uid://dvx8ktbrfjavs" path="res://assets/packs/pack1/9grid_goldplatinum_status.png" id="40_xtx03"]
+[ext_resource type="Texture2D" uid="uid://bakwch0ncim16" path="res://assets/packs/pack1/symbols_100.png" id="41_1tnxo"]
+[ext_resource type="PackedScene" uid="uid://nj1fv4bmxnyi" path="res://scenes/Menu/Game Menu/Menu/Menu.tscn" id="42_xtx03"]
+[ext_resource type="PackedScene" uid="uid://e6kx0t7ea6r3" path="res://scenes/Menu/Game Menu/Marketplace/Marketplace.tscn" id="43_1tnxo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pwxfm"]
+texture = ExtResource("12_13mgd")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 10.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sqb6t"]
+atlas = ExtResource("41_1tnxo")
+region = Rect2(196, 0, 13, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xtx03"]
+atlas = ExtResource("41_1tnxo")
+region = Rect2(31, 18, 14, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlalp"]
+atlas = ExtResource("36_sqb6t")
+region = Rect2(1, 433, 64, 59)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oxkr6"]
+atlas = ExtResource("3_dui1j")
+region = Rect2(9, 0, 9, 9)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yixhj"]
+atlas = ExtResource("5_se64a")
+region = Rect2(10, 1, 7, 7)
+
+[node name="Hud" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_p2m82")
+
+[node name="UIRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TargetPanel" type="Control" parent="UIRoot"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Monster_Barra" type="TextureProgressBar" parent="UIRoot/TargetPanel"]
+layout_mode = 0
+offset_left = 887.0
+offset_top = 3.0
+offset_right = 1003.0
+offset_bottom = 51.0
+texture_under = ExtResource("7_oxkr6")
+texture_progress = ExtResource("8_yixhj")
+texture_progress_offset = Vector2(19, 31)
+
+[node name="Monster_Label" type="Label" parent="UIRoot/TargetPanel"]
+layout_mode = 0
+offset_left = 892.0
+offset_top = 6.0
+offset_right = 1009.0
+offset_bottom = 29.0
+theme_override_fonts/font = ExtResource("3_yixhj")
+
+[node name="Equipament UI" type="Control" parent="UIRoot"]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -283.0
+offset_right = -149.66675
+offset_bottom = -487.0141
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(2.13, 2.13)
+
+[node name="PanelContainer" type="PanelContainer" parent="UIRoot/Equipament UI"]
+layout_mode = 0
+offset_right = 104.0
+offset_bottom = 20.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_pwxfm")
+
+[node name="GridContainer" type="GridContainer" parent="UIRoot/Equipament UI/PanelContainer"]
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="UIRoot/Equipament UI/PanelContainer/GridContainer"]
+layout_mode = 2
+columns = 2
+
+[node name="Menu_Button" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("13_jhdw1")
+texture_pressed = ExtResource("14_13mgd")
+
+[node name="Minimap" type="Control" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/GridContainer"]
+layout_mode = 2
+
+[node name="SubViewport" type="SubViewport" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/GridContainer/Minimap"]
+
+[node name="Marketplace_Button" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("15_pwxfm")
+texture_pressed = ExtResource("16_xtx03")
+
+[node name="TextureButton" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer"]
+layout_mode = 2
+texture_normal = ExtResource("17_rplo3")
+stretch_mode = 3
+
+[node name="Inventory 3x3" type="GridContainer" parent="UIRoot/Equipament UI/PanelContainer/GridContainer"]
+layout_mode = 2
+columns = 3
+
+[node name="Inventory slot 1" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 1
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 1"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+texture = ExtResource("13_mlalp")
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Inventory slot 2" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 2
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 2"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Inventory slot 3" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 3
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 3"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 3/icon"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Inventory slot 4" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 4
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 4"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Inventory slot 5" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 5
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 5"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Inventory slot 6" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 6
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 6"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Inventory slot 7" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 7
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 7"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Inventory slot 8" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 8
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 8"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Inventory slot 9" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3"]
+layout_mode = 2
+texture_normal = ExtResource("13_iqsn6")
+texture_pressed = ExtResource("14_ef4of")
+script = ExtResource("13_wjayd")
+slot_index = 9
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Inventory 3x3/Inventory slot 9"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Skills buttons" type="GridContainer" parent="UIRoot/Equipament UI/PanelContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+columns = 2
+
+[node name="Skill_attack" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Skills buttons"]
+layout_mode = 2
+texture_normal = ExtResource("20_1tnxo")
+texture_pressed = ExtResource("21_sqb6t")
+
+[node name="Skill_defense" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Skills buttons"]
+layout_mode = 2
+texture_normal = ExtResource("22_mlalp")
+texture_pressed = ExtResource("23_wjayd")
+
+[node name="Equipament slots" type="GridContainer" parent="UIRoot/Equipament UI/PanelContainer/GridContainer"]
+layout_mode = 2
+columns = 3
+
+[node name="Slots_helmet_1" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+texture_normal = ExtResource("26_fw4pi")
+texture_pressed = ExtResource("27_85s8k")
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots/Slots_helmet_1"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="WPN_Slot" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+texture_normal = ExtResource("24_a8wcg")
+texture_pressed = ExtResource("25_cnx6a")
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots/WPN_Slot"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Slots_amulet_4" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+texture_normal = ExtResource("32_ayd3t")
+texture_pressed = ExtResource("33_u2uxm")
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots/Slots_amulet_4"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Slots_shield_2" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+texture_normal = ExtResource("28_c0cns")
+texture_pressed = ExtResource("29_tj8d7")
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots/Slots_shield_2"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Slot_playerView" type="Control" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+
+[node name="Slots_armor_5" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+texture_normal = ExtResource("34_qenqv")
+texture_pressed = ExtResource("35_ear6n")
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots/Slots_armor_5"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Slots_legs_3" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+texture_normal = ExtResource("30_nm5is")
+texture_pressed = ExtResource("31_equvq")
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots/Slots_legs_3"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Backpack_Button" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+texture_normal = ExtResource("38_tih0i")
+texture_pressed = ExtResource("39_qy6py")
+
+[node name="Slots_ring_6" type="TextureButton" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots"]
+layout_mode = 2
+texture_normal = ExtResource("36_c8t7i")
+texture_pressed = ExtResource("37_pytpg")
+
+[node name="icon" type="TextureRect" parent="UIRoot/Equipament UI/PanelContainer/GridContainer/Equipament slots/Slots_ring_6"]
+layout_mode = 0
+offset_left = 2.6760254
+offset_top = 1.9906006
+offset_right = 31.784058
+offset_bottom = 31.098587
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="EconomyBar" type="HBoxContainer" parent="UIRoot"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -95.0
+offset_right = 95.0
+offset_bottom = 20.0
+grow_horizontal = 2
+theme_override_constants/separation = 10
+
+[node name="Gold Panel" type="NinePatchRect" parent="UIRoot/EconomyBar"]
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+texture = ExtResource("40_xtx03")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+axis_stretch_horizontal = 1
+
+[node name="Gold Content" type="HBoxContainer" parent="UIRoot/EconomyBar/Gold Panel"]
+layout_mode = 0
+offset_left = 14.0
+offset_right = 81.0
+offset_bottom = 19.0
+theme_override_constants/separation = 8
+
+[node name="Gold Icon" type="TextureRect" parent="UIRoot/EconomyBar/Gold Panel/Gold Content"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_sqb6t")
+expand_mode = 5
+stretch_mode = 3
+
+[node name="Gold Label" type="Label" parent="UIRoot/EconomyBar/Gold Panel/Gold Content"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_yixhj")
+text = "10000"
+
+[node name="ZoneIndicator" type="TextureRect" parent="UIRoot/EconomyBar"]
+layout_mode = 2
+texture = ExtResource("11_guyu8")
+expand_mode = 2
+
+[node name="Platinium Pane" type="NinePatchRect" parent="UIRoot/EconomyBar"]
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+texture = ExtResource("40_xtx03")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+axis_stretch_horizontal = 1
+
+[node name="Platinium Content" type="HBoxContainer" parent="UIRoot/EconomyBar/Platinium Pane"]
+layout_mode = 0
+offset_left = 14.0
+offset_right = 81.0
+offset_bottom = 19.0
+theme_override_constants/separation = 8
+
+[node name="Platinium Icon" type="TextureRect" parent="UIRoot/EconomyBar/Platinium Pane/Platinium Content"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_xtx03")
+expand_mode = 5
+stretch_mode = 3
+
+[node name="Platinium Label" type="Label" parent="UIRoot/EconomyBar/Platinium Pane/Platinium Content"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_yixhj")
+text = "10000"
+
+[node name="MarginContainer" type="MarginContainer" parent="UIRoot"]
+layout_mode = 1
+offset_right = 68.0
+offset_bottom = 59.0
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 4
+
+[node name="Status player organization" type="HBoxContainer" parent="UIRoot/MarginContainer"]
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="UIRoot/MarginContainer/Status player organization"]
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_mlalp")
+
+[node name="Status_player" type="Container" parent="UIRoot/MarginContainer/Status player organization"]
+layout_mode = 2
+
+[node name="HealthContainer" type="Control" parent="UIRoot/MarginContainer/Status player organization/Status_player"]
+layout_mode = 2
+
+[node name="HealthBar" type="TextureProgressBar" parent="UIRoot/MarginContainer/Status player organization/Status_player/HealthContainer"]
+layout_mode = 0
+offset_right = 132.0
+offset_bottom = 51.0
+value = 100.0
+texture_under = ExtResource("1_xvj7f")
+texture_progress = ExtResource("2_arwy5")
+texture_progress_offset = Vector2(23.5, 3)
+
+[node name="Health_Label" type="Label" parent="UIRoot/MarginContainer/Status player organization/Status_player/HealthContainer/HealthBar"]
+layout_mode = 0
+offset_left = 27.0
+offset_top = -2.0
+offset_right = 80.0
+offset_bottom = 21.0
+theme_override_fonts/font = ExtResource("3_yixhj")
+text = "100/100"
+horizontal_alignment = 1
+
+[node name="Health_icon" type="TextureRect" parent="UIRoot/MarginContainer/Status player organization/Status_player/HealthContainer"]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 15.0
+offset_bottom = 15.0
+texture = SubResource("AtlasTexture_oxkr6")
+
+[node name="ManaContainer" type="Control" parent="UIRoot/MarginContainer/Status player organization/Status_player"]
+layout_mode = 2
+
+[node name="ManaBar" type="TextureProgressBar" parent="UIRoot/MarginContainer/Status player organization/Status_player/ManaContainer"]
+layout_mode = 0
+offset_left = 23.5
+offset_top = 20.0
+offset_right = 108.5
+offset_bottom = 30.0
+value = 100.0
+texture_progress = ExtResource("3_arwy5")
+
+[node name="Mana_Label" type="Label" parent="UIRoot/MarginContainer/Status player organization/Status_player/ManaContainer/ManaBar"]
+layout_mode = 0
+offset_left = 1.5
+offset_top = -5.0
+offset_right = 54.5
+offset_bottom = 18.0
+theme_override_fonts/font = ExtResource("3_yixhj")
+text = "100/100"
+horizontal_alignment = 1
+
+[node name="Mana_Icon" type="TextureRect" parent="UIRoot/MarginContainer/Status player organization/Status_player/ManaContainer"]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 20.0
+offset_right = 14.0
+offset_bottom = 27.0
+texture = SubResource("AtlasTexture_yixhj")
+
+[node name="ExpContainer" type="Control" parent="UIRoot/MarginContainer/Status player organization/Status_player"]
+layout_mode = 2
+
+[node name="ExpBar" type="TextureProgressBar" parent="UIRoot/MarginContainer/Status player organization/Status_player/ExpContainer"]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 36.0
+offset_right = 90.0
+offset_bottom = 47.0
+texture_progress = ExtResource("5_dui1j")
+
+[node name="Exp_Label" type="Label" parent="UIRoot/MarginContainer/Status player organization/Status_player/ExpContainer/ExpBar"]
+layout_mode = 0
+offset_left = -2.0
+offset_top = -5.0
+offset_right = 63.0
+offset_bottom = 18.0
+theme_override_fonts/font = ExtResource("3_yixhj")
+text = "100"
+horizontal_alignment = 1
+
+[node name="LevelContainer" type="Control" parent="UIRoot/MarginContainer/Status player organization/Status_player"]
+layout_mode = 2
+
+[node name="Level_Label" type="Label" parent="UIRoot/MarginContainer/Status player organization/Status_player/LevelContainer"]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 28.0
+offset_right = 134.0
+offset_bottom = 51.0
+horizontal_alignment = 1
+
+[node name="menus" type="Node" parent="."]
+
+[node name="Menu" parent="menus" instance=ExtResource("42_xtx03")]
+visible = false
+
+[node name="Marketplace" parent="menus" instance=ExtResource("43_1tnxo")]
+visible = false
+
+[connection signal="pressed" from="UIRoot/Equipament UI/PanelContainer/GridContainer/GridContainer/Menu_Button" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="UIRoot/Equipament UI/PanelContainer/GridContainer/GridContainer/Marketplace_Button" to="." method="_on_marketplace_button_pressed"]
+[connection signal="pressed" from="UIRoot/MarginContainer/Status player organization/TextureButton" to="." method="_on_texture_button_pressed"]

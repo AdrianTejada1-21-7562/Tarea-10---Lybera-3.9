@@ -1,0 +1,135 @@
+[gd_scene load_steps=15 format=3 uid="uid://d1yacacubot5w"]
+
+[ext_resource type="Texture2D" uid="uid://ctba4qsaxlyax" path="res://assets/packs/pack22/630.png" id="1_8gqys"]
+[ext_resource type="Script" uid="uid://xlsx5el64p1r" path="res://assets/effects/fire_burst.gd" id="1_w0uew"]
+[ext_resource type="PackedScene" uid="uid://dt6lw6hqlx0h2" path="res://vfx/Fire Hit Effect/FireHitEffect.tscn" id="2_t88hr"]
+[ext_resource type="Texture2D" uid="uid://3k3lqgh665nb" path="res://assets/packs/pack22/631.png" id="2_w0uew"]
+[ext_resource type="Texture2D" uid="uid://dn86j7fcer8hk" path="res://assets/packs/pack22/632.png" id="3_t88hr"]
+[ext_resource type="Texture2D" uid="uid://40q5uorvkws2" path="res://assets/packs/pack22/633.png" id="4_tkgto"]
+[ext_resource type="Texture2D" uid="uid://dpyyl6w5e0mmf" path="res://assets/packs/pack2/output/atlas_1.2/7.png" id="5_plcbd"]
+[ext_resource type="Texture2D" uid="uid://rafuet643qr5" path="res://assets/packs/pack2/output/atlas_1.2/8.png" id="6_v8da0"]
+[ext_resource type="Texture2D" uid="uid://bi5ich0vc0nd0" path="res://assets/packs/pack2/output/atlas_1.2/9.png" id="7_8u4e3"]
+[ext_resource type="Texture2D" uid="uid://ck8omchr8opsq" path="res://assets/packs/pack2/output/atlas_1.2/10.png" id="8_hohwg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aaoui"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8gqys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_w0uew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t88hr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tkgto")
+}],
+"loop": true,
+"name": &"fire_animation",
+"speed": 7.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_60lo0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_plcbd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_v8da0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8u4e3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hohwg")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tkgto"]
+size = Vector2(81, 81)
+
+[sub_resource type="LabelSettings" id="LabelSettings_w0uew"]
+font_color = Color(1, 0, 0, 1)
+
+[node name="FireBurst" type="Node2D"]
+script = ExtResource("1_w0uew")
+damage_per_tick = 2
+fire_hit_effect_scene = ExtResource("2_t88hr")
+
+[node name="fire_center" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_aaoui")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="fire_center"]
+self_modulate = Color(2.1074393, 0.8052734, 0.46767488, 0.23137255)
+sprite_frames = SubResource("SpriteFrames_60lo0")
+autoplay = "default"
+
+[node name="Hitbox" type="Area2D" parent="fire_center"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="fire_center/Hitbox"]
+shape = SubResource("RectangleShape2D_tkgto")
+
+[node name="fire_down" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, 83)
+sprite_frames = SubResource("SpriteFrames_aaoui")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="fire_down"]
+self_modulate = Color(2.1074393, 0.8052734, 0.46767488, 0.23137255)
+sprite_frames = SubResource("SpriteFrames_60lo0")
+autoplay = "default"
+
+[node name="Hitbox" type="Area2D" parent="fire_down"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="fire_down/Hitbox"]
+shape = SubResource("RectangleShape2D_tkgto")
+
+[node name="fire_left" type="AnimatedSprite2D" parent="."]
+position = Vector2(-83, 0)
+sprite_frames = SubResource("SpriteFrames_aaoui")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="fire_left"]
+self_modulate = Color(2.1074393, 0.8052734, 0.46767488, 0.23137255)
+sprite_frames = SubResource("SpriteFrames_60lo0")
+autoplay = "default"
+
+[node name="Hitbox" type="Area2D" parent="fire_left"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="fire_left/Hitbox"]
+shape = SubResource("RectangleShape2D_tkgto")
+
+[node name="fire_right" type="AnimatedSprite2D" parent="."]
+position = Vector2(83, 0)
+sprite_frames = SubResource("SpriteFrames_aaoui")
+animation = &"fire_animation"
+autoplay = "fire_animation"
+
+[node name="glow" type="AnimatedSprite2D" parent="fire_right"]
+self_modulate = Color(2.1074393, 0.8052734, 0.46767488, 0.23137255)
+sprite_frames = SubResource("SpriteFrames_60lo0")
+autoplay = "default"
+
+[node name="Hitbox" type="Area2D" parent="fire_right"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="fire_right/Hitbox"]
+shape = SubResource("RectangleShape2D_tkgto")
+
+[node name="BoomLabel" type="Label" parent="."]
+visible = false
+offset_left = -37.0
+offset_top = -53.0
+offset_right = 36.0
+offset_bottom = -30.0
+text = "*BOOM!*"
+label_settings = SubResource("LabelSettings_w0uew")

@@ -1,0 +1,112 @@
+[gd_scene load_steps=9 format=3 uid="uid://drpay3upusagd"]
+
+[ext_resource type="Script" uid="uid://dg4rc780ymyl5" path="res://scenes/Menu/History/Capitulo 1 - Inicio/scene_2.gd" id="1_kfttt"]
+[ext_resource type="Texture2D" uid="uid://jc3xmfe3aiga" path="res://assets/packs/pack1/9grid_textfield_listitem_idle.png" id="2_kfttt"]
+[ext_resource type="FontFile" uid="uid://bh0hdnx4ss8tt" path="res://assets/packs/pack1/times.ttf" id="3_q0mt2"]
+[ext_resource type="Texture2D" uid="uid://cepiooymodk2x" path="res://assets/packs/pack1/backdrop_comicpanels_2_100.png" id="4_iqlf8"]
+[ext_resource type="Texture2D" uid="uid://u0tyl0ywdmbj" path="res://assets/packs/pack1/button_back_idle_100.png" id="5_kwjoo"]
+[ext_resource type="Texture2D" uid="uid://cn6ybkpxqiwol" path="res://assets/packs/pack1/button_back_active_100.png" id="6_bei3p"]
+[ext_resource type="Texture2D" uid="uid://bl6328ca7iv7y" path="res://assets/packs/pack1/button_back_right_idle_100.png" id="7_5rdhy"]
+[ext_resource type="Texture2D" uid="uid://0751el01jbic" path="res://assets/packs/pack1/button_back_right_active_100.png" id="8_13l57"]
+
+[node name="Scene 2" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kfttt")
+
+[node name="background2" type="NinePatchRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -722.0
+offset_top = 68.0
+offset_right = 722.0
+offset_bottom = 372.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_kfttt")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="Label" type="Label" parent="background2"]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 88.0
+offset_right = 1275.0
+offset_bottom = 280.0
+theme_override_fonts/font = ExtResource("3_q0mt2")
+theme_override_font_sizes/font_size = 32
+text = "Tras completar la formación en la academia de aventurería, soñabas con gloria y propósito. Con el corazón lleno de esperanza, atendiste la llamada del rey, sin saber que aquel viaje marcaría tu destino… y sellaría el fin de tu inocencia."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="background2"]
+layout_mode = 0
+offset_left = 196.0
+offset_top = 5.0
+offset_right = 1275.0
+offset_bottom = 88.0
+theme_override_fonts/font = ExtResource("3_q0mt2")
+theme_override_font_sizes/font_size = 48
+text = "El o la aventurera"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Scene picture" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -194.0
+offset_top = -342.0
+offset_right = 138.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_iqlf8")
+
+[node name="Character_info_left_buton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 12.0
+offset_top = -20.0
+offset_right = 52.0
+offset_bottom = 20.0
+grow_vertical = 2
+scale = Vector2(2, 2)
+texture_normal = ExtResource("5_kwjoo")
+texture_pressed = ExtResource("6_bei3p")
+
+[node name="Character_info_right_buton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -98.0
+offset_top = -20.0
+offset_right = -58.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+scale = Vector2(2, 2)
+texture_normal = ExtResource("7_5rdhy")
+texture_pressed = ExtResource("8_13l57")
+
+[connection signal="pressed" from="Character_info_left_buton" to="." method="_on_character_info_left_buton_pressed"]
+[connection signal="pressed" from="Character_info_right_buton" to="." method="_on_character_info_right_buton_pressed"]

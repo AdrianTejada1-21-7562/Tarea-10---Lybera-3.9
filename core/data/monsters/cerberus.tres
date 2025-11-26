@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="MonsterData" load_steps=2 format=3 uid="uid://cbmlwerychguw"]
+
+[ext_resource type="Script" uid="uid://cea8aibb4x0qs" path="res://core/data/monsters/MonsterData.gd" id="1_o5sl0"]
+
+[resource]
+script = ExtResource("1_o5sl0")
+metadata/_custom_type_script = "uid://cea8aibb4x0qs"
